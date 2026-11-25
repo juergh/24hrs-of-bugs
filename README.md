@@ -22,7 +22,7 @@ This repository maintains a two-branch architecture:
 
 ## How it works
 
-1. **Scheduled Scan**: A daily Forgejo Action (01:00 UTC) checks out `main` and mounts the `tools` branch as a git worktree.
+1. **Scheduled Scan**: A daily Forgejo Action (23:00 UTC) checks out `main` and mounts the `tools` branch as a git worktree.
 2. **Fetch**: `fetch-bugs.py` scans Launchpad incrementally since the last run (with a 15-minute overlap to absorb clock skew) across all Ubuntu kernel targets, tagging newly opened bugs.
 3. **Render**: `render-html.py` rebuilds all static HTML pages purely from the local JSON store (no network requests).
 4. **Publish**: State changes and generated HTML files are committed back to `main`.
