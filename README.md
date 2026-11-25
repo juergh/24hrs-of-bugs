@@ -5,8 +5,7 @@ render static HTML reports for the last **24 hours**, **7 days**, **30 days**
 and **90 days**.
 
 This is a rewrite of the original `kteam-tools/stable/24hrs-of-bugs` email
-reporter. It runs as a time-triggered [Forgejo](https://forgejo.org/) action
-and publishes the rendered pages to GitHub Pages.
+reporter. It runs as a time-triggered [Forgejo](https://forgejo.org/) action.
 
 ## Components
 
@@ -22,13 +21,11 @@ The tooling is split into two scripts plus a shared module:
 - **`tools`** (this branch) — the tooling: `fetch-bugs.py`, `render-html.py`,
   `common.py`, the vendored `cktools_data` package, and `requirements.txt`.
 - **`main`** — the generated output and persistent state: `index.html` plus one
-  page per window, `last-run.json`, `bugs/<id>.json`, the Forgejo workflow and
-  `.nojekyll`.
+  page per window, `last-run.json`, `bugs/<id>.json`, and the Forgejo workflow.
 
 The workflow (on `main`) checks the `tools` branch out as a git worktree, runs
 the fetcher then the renderer against the `main` working tree, commits the
-refreshed pages and state, and pushes `main` to both Forgejo and the GitHub
-Pages repository.
+refreshed pages and state, and pushes `main` back to the Forgejo repository.
 
 ## How it works
 
