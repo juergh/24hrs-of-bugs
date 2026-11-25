@@ -2,7 +2,7 @@
 
 Static dashboard tracking newly opened Ubuntu kernel bugs filed on Launchpad across the last **24 hours**, **7 days**, **30 days**, and **90 days**.
 
-This project is a modern replacement for the legacy `kteam-tools/stable/24hrs-of-bugs` email reporter. It runs automatically via Forgejo Actions and publishes the generated reports to GitHub Pages.
+This project is a modern replacement for the legacy `kteam-tools/stable/24hrs-of-bugs` email reporter. It runs automatically via Forgejo Actions.
 
 ## Branches
 
@@ -25,7 +25,7 @@ This repository maintains a two-branch architecture:
 1. **Scheduled Scan**: A daily Forgejo Action (01:00 UTC) checks out `main` and mounts the `tools` branch as a git worktree.
 2. **Fetch**: `fetch-bugs.py` scans Launchpad incrementally since the last run (with a 15-minute overlap to absorb clock skew) across all Ubuntu kernel targets, tagging newly opened bugs.
 3. **Render**: `render-html.py` rebuilds all static HTML pages purely from the local JSON store (no network requests).
-4. **Publish**: State changes and generated HTML files are committed back to `main` and pushed to GitHub Pages.
+4. **Publish**: State changes and generated HTML files are committed back to `main`.
 
 ## Developing & Testing
 
