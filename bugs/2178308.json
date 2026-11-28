@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2178308,
+  "last_seen": "2026-11-28T23:00:47.235466+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-11-28T13:39:33.288195+00:00",
+      "importance": "Undecided",
+      "name": "linux-meta",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "linux 7.0 kernels crash with heavy I/O when running as xen dom0"
+}

@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2178321,
+  "last_seen": "2026-11-28T23:00:47.235466+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-11-28T17:44:48.723502+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "mt7925e: Wi-Fi uplink nearly dead (AP receives client at ~-90 dBm, DHCP fails) after update to 7.0.0-44-generic; 7.0.0-31-generic works"
+}
