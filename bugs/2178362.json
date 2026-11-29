@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2178362,
+  "last_seen": "2026-11-29T23:00:39.454233+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-11-29T16:00:07.646926+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Repeated NVMe I/O timeouts and system slowdown on ASUS Zenbook with Micron 2500 SSD (Intel VMD) \u2013 Kernel 7.0.0-44"
+}

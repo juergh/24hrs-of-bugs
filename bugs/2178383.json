@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2178383,
+  "last_seen": "2026-11-29T23:00:39.454233+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-11-29T20:49:53.229594+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "amdgpu/amdkfd: refcount_t underflow / use-after-free in amdgpu_amdkfd_gpuvm_destroy_cb on Vega 20 (Kernel 7.0.0-44-generic)"
+}

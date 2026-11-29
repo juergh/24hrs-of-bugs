@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2115148,
+  "id": 2178340,
+  "last_seen": "2026-11-29T23:00:39.454233+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-11-29T01:54:31.192105+00:00",
+      "importance": "Undecided",
+      "name": "linux-restricted-modules-hwe-7.0",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "package linux-modules-nvidia-550-generic-hwe-24.04 7.0.0-44.44~24.04.1 failed to install/upgrade: \u4f9d\u5b58\u95a2\u4fc2\u306e\u554f\u984c - \u8a2d\u5b9a\u3092\u898b\u9001\u308a\u307e\u3059"
+}
