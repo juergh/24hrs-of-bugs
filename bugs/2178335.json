@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2178335,
+  "last_seen": "2026-11-29T01:00:46.722299+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-11-28T21:26:45.291548+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Ubuntu 6.17.0-41 guest oops in VirtualBox 7.2.2: \"ENTRY_TRAMPOLINE stack guard page was hit\", then a page-fault loop in irqentry_enter"
+}

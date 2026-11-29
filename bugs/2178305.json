@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2115148,
+  "id": 2178305,
+  "last_seen": "2026-11-29T01:00:46.722299+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-11-28T12:17:39.975948+00:00",
+      "importance": "Undecided",
+      "name": "linux-restricted-modules-hwe-7.0",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "package linux-modules-nvidia-550-generic-hwe-24.04 7.0.0-43.43~24.04.1 failed to install/upgrade: problemas de depend\u00eancia - deixando desconfigurado"
+}

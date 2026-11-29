@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2178307,
+  "last_seen": "2026-11-29T01:00:46.722299+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-11-28T13:29:03.274758+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Intermittent Bluetooth initialisation failure with Realtek RTL8852B on Ubuntu 24.04"
+}
