@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2178376,
+  "last_seen": "2026-11-30T01:00:45.916814+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-11-29T19:45:58.781174+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "S3 (deep) suspend resume fails on Dell Precision 5510 after linux-image-7.0.0-44-generic; 7.0.0-43-generic is reliable"
+}

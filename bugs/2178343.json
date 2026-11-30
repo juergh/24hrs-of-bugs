@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2178343,
+  "last_seen": "2026-11-30T01:00:45.916814+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-11-29T03:30:43.587228+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[ASUS Vivobook S16 M3607GA] No internal speakers/mic on 7.0 kernel; needs RT721/ACP70 backports"
+}
