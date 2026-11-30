@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2175509,
-  "last_seen": "2026-11-28T23:00:47.235466+00:00",
+  "last_seen": "2026-11-30T23:00:45.669046+00:00",
   "targets": [
     {
       "assignee": "Canonical Kernel Team",
@@ -9,7 +9,7 @@
       "importance": "Medium",
       "name": "linux",
       "series": "",
-      "status": "Confirmed",
+      "status": "Triaged",
       "type": "package"
     }
   ],

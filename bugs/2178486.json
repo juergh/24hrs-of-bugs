@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2178486,
+  "last_seen": "2026-11-30T23:00:45.669046+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-11-30T22:53:57.306106+00:00",
+      "importance": "Undecided",
+      "name": "linux-hwe-7.0",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Razer Blade 14 (RZ09-0482): built-in speakers silent with Realtek ALC298 (1a58:2020)"
+}

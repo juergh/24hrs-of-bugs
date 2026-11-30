@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2178411,
+  "last_seen": "2026-11-30T23:00:45.669046+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-11-30T09:24:28.491729+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Kernel 6.8.0-149: double free of struct dst_entry in L2TP TX path (rcuref - imbalanced put()) causes silent memory corruption and hard hang"
+}
