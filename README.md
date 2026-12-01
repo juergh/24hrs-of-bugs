@@ -19,7 +19,7 @@ The tooling is split into two scripts plus a shared module:
 ## Branches
 
 - **`tools`** (this branch) — the tooling: `fetch-bugs.py`, `render-html.py`,
-  `common.py`, the vendored `cktools_data` package, and `requirements.txt`.
+  `common.py`, and `requirements.txt`.
 - **`main`** — the generated output and persistent state: `index.html`,
   `last-run.json`, `bugs/<id>.json`, and the Forgejo workflow.
 
@@ -76,6 +76,7 @@ The store holds raw per-task facts only; the renderer derives the display:
 ## Usage
 
 ```sh
+export PIP_EXTRA_INDEX_URL="https://token:<TOKEN>@kernel.ubuntu.com/forgejo/api/packages/kernel/pypi/simple/"
 pip install -r requirements.txt
 
 # Fetch new bugs into the store, then render the HTML alongside it
@@ -105,4 +106,5 @@ pip install -r requirements.txt
 - Status fields are a snapshot from when a bug was last seen by a scan.
   Incremental runs refresh recently-modified bugs, but a bug untouched since
   ingest keeps its last-seen status.
-- `cktools_data` is vendored; see `VENDORED.md` for provenance and how to refresh.
+- `cktools-data` is hosted on the kernel Forgejo package registry; see
+  Usage above for the required extra index URL.
