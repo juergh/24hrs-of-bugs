@@ -30,6 +30,8 @@ jobs:
           git worktree add tools tools
 
       - name: Install dependencies
+        env:
+          PIP_EXTRA_INDEX_URL: "https://token:${{ secrets.FORGEJO_TOKEN }}@kernel.ubuntu.com/forgejo/api/packages/kernel/pypi/simple/"
         run: |
           python3 -m venv "$RUNNER_TEMP/venv"
           "$RUNNER_TEMP/venv/bin/pip" install --upgrade pip

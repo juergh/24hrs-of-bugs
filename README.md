@@ -17,7 +17,6 @@ This repository maintains a two-branch architecture:
   - `fetch-bugs.py`: Queries Launchpad for kernel bug updates and maintains the JSON store.
   - `render-html.py`: Generates the static HTML report from the JSON store.
   - `common.py`: Shared store definitions, window configurations, and date helpers.
-  - `cktools_data/`: Vendored kernel targets and series metadata from `kteam-tools`.
   - `tests/`: Test suite for store and report rendering logic.
 
 ## How it works
