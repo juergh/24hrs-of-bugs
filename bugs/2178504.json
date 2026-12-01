@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2178504,
+  "last_seen": "2026-12-01T09:20:54.082072+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-01T03:13:05.800878+00:00",
+      "importance": "Undecided",
+      "name": "linux-hwe-7.0",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "package linux-headers-7.0.0-43-generic 7.0.0-43.43~24.04.1 failed to install/upgrade: installed linux-headers-7.0.0-43-generic package post-installation script subprocess returned error exit status 11"
+}

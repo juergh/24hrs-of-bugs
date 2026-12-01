@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2178512,
+  "last_seen": "2026-12-01T09:20:54.082072+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-01T06:37:23.372945+00:00",
+      "importance": "Undecided",
+      "name": "linux-hwe-7.0",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "ath9k_htc (AR9271, 0471:209e) fails to come up on 7.0.0-43; works on 7.0.0-42"
+}

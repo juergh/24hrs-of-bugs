@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2178505,
+  "last_seen": "2026-12-01T09:20:54.082072+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-01T03:33:04.810863+00:00",
+      "importance": "Undecided",
+      "name": "linux-hwe-6.8",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "ath11k: station dump reports positive \"signal avg\" and \"last ack signal\" (noise floor added to a dBm value)"
+}

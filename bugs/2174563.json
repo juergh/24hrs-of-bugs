@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2174563,
-  "last_seen": "2026-11-25T23:00:46.567039+00:00",
+  "last_seen": "2026-12-01T09:20:54.082072+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -27,9 +27,9 @@
       "importance": "Undecided",
       "name": "linux-firmware-mediatek",
       "series": "stonking",
-      "status": "Fix Committed",
+      "status": "In Progress",
       "type": "package"
     }
   ],
-  "title": "MediaTek MT7922 WiFi regulatory domain not self-managed, firmware too old"
+  "title": "MediaTek MT7922 and MT7925 WiFi cards do not use firmware regulatory data"
 }

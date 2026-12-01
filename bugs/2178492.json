@@ -1,0 +1,26 @@
+{
+  "duplicate_of": null,
+  "id": 2178492,
+  "last_seen": "2026-12-01T09:20:54.082072+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-11-30T23:55:15.013457+00:00",
+      "importance": "Undecided",
+      "name": "linux-gcp-7.0",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-11-30T23:56:54.652282+00:00",
+      "importance": "Undecided",
+      "name": "linux-gcp-7.0",
+      "series": "resolute",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "TPU8 enablement for gce"
+}
