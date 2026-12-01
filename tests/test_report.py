@@ -284,6 +284,71 @@ def test_duplicate_of_parsing():
     assert fetch.Scanner._duplicate_of(NoDup()) is None
 
 
+def test_link_id():
+    assert fetch.link_id("https://api.launchpad.net/devel/bugs/2173618") == 2173618
+    assert fetch.link_id("https://api.launchpad.net/devel/bugs/2173618/") == 2173618
+    assert fetch.link_id(None) is None
+    assert fetch.link_id("") is None
+    assert fetch.link_id("not-a-number") is None
+
+
+def test_scan_target_isolates_bug_dereference_failure(monkeypatch, tmp_path):
+    monkeypatch.setattr(fetch.time, "sleep", lambda *_: None)
+    store = common.Store(str(tmp_path))
+    scanner = object.__new__(fetch.Scanner)
+    scanner.store = store
+    scanner.now = NOW
+    scanner.can_tag = False
+    scanner.failures = 0
+    scanner._processed_bugs = set()
+    scanner._tags_cache = {}
+    scanner._monitored_names = {"package": {"linux"}, "project": set()}
+
+    class BrokenTask:
+        bug_link = "https://api.launchpad.net/devel/bugs/1"
+
+        @property
+        def bug(self):
+            raise ConnectionError("LP timeout")
+
+    class GoodTaskItem:
+        target_link = "https://api.launchpad.net/devel/ubuntu/+source/linux"
+        status = "New"
+        importance = "Medium"
+        assignee = None
+        date_created = NOW - timedelta(hours=1)
+
+    class GoodBug:
+        id = 2
+        title = "Good bug"
+        duplicate_of_link = None
+        tags: list[str] = []
+        bug_tasks = [GoodTaskItem()]
+
+    class GoodTask:
+        bug_link = "https://api.launchpad.net/devel/bugs/2"
+
+        @property
+        def bug(self):
+            return GoodBug()
+
+    class FakeEntry:
+        def searchTasks(self, **kwargs):
+            return [BrokenTask(), GoodTask()]
+
+    scanner._entry_for = lambda name, type_: FakeEntry()
+
+    scanner.scan_target("linux", "package", NOW - timedelta(days=1))
+    assert scanner.failures == 1
+    assert 1 not in scanner._processed_bugs
+    assert 2 in scanner._processed_bugs
+    assert store.load_bug(1) is None
+    saved = store.load_bug(2)
+    assert saved is not None
+    assert saved["title"] == "Good bug"
+    assert saved["targets"][0]["name"] == "linux"
+
+
 def test_brief_shared_values():
     record = _bug(1, _target("linux", 1, status="New"), _target("linux-aws", 2, status="New"))
     brief = render._brief(record)

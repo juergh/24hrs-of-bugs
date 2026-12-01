@@ -135,6 +135,16 @@ def retry[T](description: str, func: Callable[[], T]) -> T:
     raise RetryExhausted(f"{description}: failed after {RETRY_ATTEMPTS} attempts")
 
 
+def link_id(link: str | None) -> int | None:
+    """Extract a trailing numeric ID from a Launchpad resource link URL."""
+    if not link:
+        return None
+    try:
+        return int(link.rstrip("/").rsplit("/", 1)[-1])
+    except ValueError:
+        return None
+
+
 def task_target(target_link: str) -> tuple[str, str, str] | None:
     """Extract (name, type, series) from a bug task's target_link URL.
 
@@ -241,13 +251,7 @@ class Scanner:
     @staticmethod
     def _duplicate_of(bug: Any) -> int | None:
         """The id of the bug this one duplicates, or None."""
-        link = bug.duplicate_of_link
-        if not link:
-            return None
-        try:
-            return int(link.rstrip("/").rsplit("/", 1)[-1])
-        except ValueError:
-            return None
+        return link_id(bug.duplicate_of_link)
 
     def _monitored_tasks(self, bug: Any) -> list[dict[str, Any]]:
         """The bug's current tasks on monitored targets, from bug.bug_tasks."""
@@ -297,25 +301,33 @@ class Scanner:
             if task is None:
                 break
 
-            bug = task.bug
-            if bug.id in self._processed_bugs:
+            bug_id = link_id(task.bug_link)
+            if bug_id is None:
+                self.failures += 1
+                log.warning("WW: Task on %s (%s) missing bug link", name, type_)
                 continue
-            self._processed_bugs.add(bug.id)
+
+            if bug_id in self._processed_bugs:
+                continue
+            self._processed_bugs.add(bug_id)
 
             # Isolate per-bug failures: one poisonous bug must not abort the
             # rest of the target's scan. Failures still count, so the last-run
             # stamp is not advanced and the next run re-covers the window.
             try:
+                bug = retry(f"bug {bug_id}", lambda: task.bug)
                 tags = self._bug_tags(bug)
                 if "kernel-release-tracking-bug" in tags:
                     continue
                 self._upsert(bug, tags)
             except RetryExhausted as exc:
                 self.failures += 1
-                log.warning("WW: Bug %s (%s) failed: %s", bug.id, name, exc)
+                self._processed_bugs.discard(bug_id)
+                log.warning("WW: Bug %s (%s) failed: %s", bug_id, name, exc)
             except (LazrHTTPError, UrllibHTTPError) as exc:
                 self.failures += 1
-                log.warning("WW: Bug %s (%s) failed: %s", bug.id, name, exc)
+                self._processed_bugs.discard(bug_id)
+                log.warning("WW: Bug %s (%s) failed: %s", bug_id, name, exc)
 
     def _upsert(self, bug: Any, tags: list[str]) -> None:
         """Reconcile one bug record with its current Launchpad tasks.
