@@ -32,7 +32,7 @@ Every commit must follow these rules:
 
 ## Templates & Front-End Invariants
 
-- **Self-Contained Output**: The rendered HTML pages must remain 100% self-contained single files. `templates/base.html` must inline CSS from `static/style.css` and JavaScript from `static/filter.js`. Do not generate external asset links (`<link rel="stylesheet">` or `<script src="...">`) that require separate file deployment.
+- **Self-Contained Output**: The rendered HTML report must remain a 100% self-contained single file. `templates/base.html` must inline CSS from `static/style.css` and JavaScript from `static/filter.js`. Do not generate external asset links (`<link rel="stylesheet">` or `<script src="...">`) that require separate file deployment.
 - **HTML Escaping**: Be vigilant about raw HTML entities. Do not pass string literals containing entities (e.g. `&mdash;` or `&middot;`) into escaping functions or auto-escaped template variables to prevent double-escaping (`&amp;mdash;`).
 - **Jinja2 Settings**: Always configure Jinja2 with `trim_blocks=True` and `lstrip_blocks=True` to maintain clean whitespace in generated output.
 
@@ -49,6 +49,6 @@ Every commit must follow these rules:
 
 - Always run `pytest` directly from the repository root when working on the `tools` branch.
 - Run `mypy` directly from the repository root to verify static typing across all tooling and test files.
-- Run `ruff check` and `ruff format --check` directly from the repository root to verify code style and formatting (maximum line length 120).
+- Run `ruff check` and `ruff format --check` directly from the repository root to verify code style and formatting (maximum line length 118).
 - Keep `pyproject.toml` and `sys.path` defenses intact so test collection never fails regardless of runner invocation.
 - Do not modify files in `cktools_data/` directly; refer to `VENDORED.md` for instructions on refreshing from upstream `kteam-tools`.

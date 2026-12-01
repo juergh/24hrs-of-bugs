@@ -20,12 +20,12 @@ The tooling is split into two scripts plus a shared module:
 
 - **`tools`** (this branch) — the tooling: `fetch-bugs.py`, `render-html.py`,
   `common.py`, the vendored `cktools_data` package, and `requirements.txt`.
-- **`main`** — the generated output and persistent state: `index.html` plus one
-  page per window, `last-run.json`, `bugs/<id>.json`, and the Forgejo workflow.
+- **`main`** — the generated output and persistent state: `index.html`,
+  `last-run.json`, `bugs/<id>.json`, and the Forgejo workflow.
 
 The workflow (on `main`) checks the `tools` branch out as a git worktree, runs
 the fetcher then the renderer against the `main` working tree, commits the
-refreshed pages and state, and pushes `main` back to the Forgejo repository.
+refreshed report and state, and pushes `main` back to the Forgejo repository.
 
 ## How it works
 
@@ -68,7 +68,7 @@ The store holds raw per-task facts only; the renderer derives the display:
   assignee show the shared value of the active tasks, or `multiple` (with a
   tooltip) when they differ. Inactive targets (closed, invalidated or
   `Removed`) are shown struck through; rows with no active work (including
-  duplicates) are muted and can be hidden with the *Active only* filter.
+  duplicates) are muted and can be hidden with the state filter.
 - **Verbose mode**: each multi-task bug expands into a per-task detail table
   (target, series, status, importance, assignee, creation date). Rows expand
   on click.
