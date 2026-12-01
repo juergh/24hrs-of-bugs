@@ -349,6 +349,24 @@ def test_brief_all_closed_falls_back_to_all_targets():
     assert brief["status"]["value"] == "Invalid"
 
 
+def test_brief_opinion_target_is_treated_as_closed():
+    record = _bug(1, _target("linux", 1, status="Opinion"), _target("linux-aws", 2, status="In Progress"))
+    brief = render._brief(record)
+    assert brief["status"]["value"] == "In Progress"
+    assert render._active_targets(record) == [record["targets"][1]]
+
+    record = _bug(1, _target("linux", 1, status="Opinion"))
+    brief = render._brief(record)
+    assert brief["status"]["value"] == "Opinion"
+    assert render._active_targets(record) == []
+
+
+def test_search_status_covers_closed_statuses():
+    for status in common.CLOSED_STATUSES:
+        if status != "Removed":
+            assert status in fetch.SEARCH_STATUS
+
+
 def test_brief_duplicate_is_status():
     record = _bug(1, _target("linux", 1, status="New"), duplicate_of=42)
     brief = render._brief(record)

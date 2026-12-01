@@ -35,7 +35,7 @@ from common import CLOSED_STATUSES, FUDGE_MINUTES, RETENTION_DAYS, Store, iso, p
 
 log = logging.getLogger("fetch-bugs")
 
-# Bug task statuses we care about (mirrors the original reporter).
+# Bug task statuses we care about.
 SEARCH_STATUS = [
     "New",
     "Incomplete (with response)",
@@ -45,6 +45,10 @@ SEARCH_STATUS = [
     "In Progress",
     "Fix Committed",
     "Invalid",
+    "Won't Fix",
+    "Expired",
+    "Opinion",
+    "Deferred",
     "Fix Released",
 ]
 
