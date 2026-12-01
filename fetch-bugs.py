@@ -70,8 +70,6 @@ class RetryExhausted(Exception):
 
 def _is_retryable(exc: BaseException) -> bool:
     """Return True if the exception should be retried."""
-    if isinstance(exc, RETRYABLE_EXCEPTIONS):
-        return True
     # lazr and urllib HTTP errors: retry on 429 and 5xx, give up on other 4xx.
     code = getattr(exc, "response", None)
     code = getattr(code, "status", None)
@@ -80,7 +78,7 @@ def _is_retryable(exc: BaseException) -> bool:
     if code is not None:
         code = int(code)
         return code == 429 or 500 <= code <= 599
-    return False
+    return isinstance(exc, RETRYABLE_EXCEPTIONS)
 
 
 def _retry_after(exc: BaseException) -> float | None:
@@ -112,9 +110,7 @@ def retry[T](description: str, func: Callable[[], T]) -> T:
         try:
             return func()
         except Exception as exc:  # noqa: BLE001 - we classify below
-            if isinstance(exc, (LazrHTTPError, UrllibHTTPError)) and not _is_retryable(exc):
-                raise
-            if not _is_retryable(exc) and not isinstance(exc, (LazrHTTPError, UrllibHTTPError)):
+            if not _is_retryable(exc):
                 raise
             if attempt == RETRY_ATTEMPTS:
                 raise RetryExhausted(f"{description}: giving up after {attempt} attempts: {exc}") from exc

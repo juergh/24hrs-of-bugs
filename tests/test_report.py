@@ -188,6 +188,42 @@ def test_retry_succeeds_after_failures(monkeypatch):
     assert calls["n"] == 3
 
 
+def test_retry_raises_non_retryable_immediately():
+    calls = {"n": 0}
+
+    def bad():
+        calls["n"] += 1
+        raise ValueError("invalid")
+
+    with pytest.raises(ValueError, match="invalid"):
+        fetch.retry("bad", bad)
+    assert calls["n"] == 1
+
+    http_calls = {"n": 0}
+
+    def bad_http():
+        http_calls["n"] += 1
+        raise fetch.UrllibHTTPError("http://example.com", 404, "Not Found", {}, None)
+
+    with pytest.raises(fetch.UrllibHTTPError):
+        fetch.retry("bad_http", bad_http)
+    assert http_calls["n"] == 1
+
+
+def test_retry_retries_retryable_http_error(monkeypatch):
+    monkeypatch.setattr(fetch.time, "sleep", lambda *_: None)
+    calls = {"n": 0}
+
+    def flaky_http():
+        calls["n"] += 1
+        if calls["n"] < 2:
+            raise fetch.UrllibHTTPError("http://example.com", 503, "Unavailable", {}, None)
+        return "recovered"
+
+    assert fetch.retry("flaky_http", flaky_http) == "recovered"
+    assert calls["n"] == 2
+
+
 def test_task_target_parsing():
     # Unversioned distribution task.
     assert fetch.task_target("https://api.launchpad.net/devel/ubuntu/+source/linux") == ("linux", "package", "")
