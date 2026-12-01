@@ -1,0 +1,35 @@
+{
+  "duplicate_of": null,
+  "id": 2178400,
+  "last_seen": "2026-12-01T01:00:48.744804+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-11-30T05:34:05.796293+00:00",
+      "importance": "Undecided",
+      "name": "linux-firmware",
+      "series": "",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "AceLan Kao",
+      "date_created": "2026-11-30T06:09:07.378191+00:00",
+      "importance": "Undecided",
+      "name": "linux-firmware",
+      "series": "resolute",
+      "status": "In Progress",
+      "type": "package"
+    },
+    {
+      "assignee": "AceLan Kao",
+      "date_created": "2026-11-30T06:09:07.378191+00:00",
+      "importance": "Undecided",
+      "name": "linux-firmware",
+      "series": "stonking",
+      "status": "In Progress",
+      "type": "package"
+    }
+  ],
+  "title": "Audio does not work on Dell Intel NVL-H systems: Cirrus SDCA firmware missing"
+}

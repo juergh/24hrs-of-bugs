@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2178483,
+  "last_seen": "2026-12-01T01:00:48.744804+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-11-30T22:48:30.964781+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "7.0.0-44-generic: oops in iput_final()/list_lru_add_obj() from kswapd0 and from iput() \u2014 corruption in the inode teardown path (2 kdump captures in 8 days)"
+}

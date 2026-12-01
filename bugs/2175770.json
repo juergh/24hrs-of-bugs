@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2175770,
-  "last_seen": "2026-11-25T01:00:43.706558+00:00",
+  "last_seen": "2026-12-01T01:00:48.744804+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -10,6 +10,24 @@
       "name": "linux-hwe-7.0",
       "series": "",
       "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "Canonical Kernel Team",
+      "date_created": "2026-11-30T15:11:25.063398+00:00",
+      "importance": "Medium",
+      "name": "linux-hwe-7.0",
+      "series": "noble",
+      "status": "Triaged",
+      "type": "package"
+    },
+    {
+      "assignee": "Canonical Kernel Team",
+      "date_created": "2026-11-30T15:11:25.063398+00:00",
+      "importance": "Medium",
+      "name": "linux-hwe-7.0",
+      "series": "resolute",
+      "status": "Triaged",
       "type": "package"
     }
   ],
