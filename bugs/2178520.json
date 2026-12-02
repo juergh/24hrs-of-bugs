@@ -1,0 +1,26 @@
+{
+  "duplicate_of": null,
+  "id": 2178520,
+  "last_seen": "2026-12-01T23:55:10.732879+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-01T09:52:13.057533+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "Krystian Kaniewski",
+      "date_created": "2026-12-01T09:52:23.052792+00:00",
+      "importance": "High",
+      "name": "linux",
+      "series": "resolute",
+      "status": "In Progress",
+      "type": "package"
+    }
+  ],
+  "title": "linux-amd-embedded: Provide the I2S clocks from the ACP on ACP 7.x"
+}

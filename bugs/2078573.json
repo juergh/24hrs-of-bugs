@@ -1,0 +1,53 @@
+{
+  "duplicate_of": null,
+  "id": 2078573,
+  "last_seen": "2026-12-01T23:55:10.732879+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2024-08-31T16:40:32.599021+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "Won't Fix",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-11-30T17:12:46.669450+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "noble",
+      "status": "Won't Fix",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-11-30T17:12:46.669450+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "resolute",
+      "status": "Won't Fix",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-11-30T17:12:46.669450+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "stonking",
+      "status": "Won't Fix",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-11-30T17:12:46.669450+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "tenacious",
+      "status": "Won't Fix",
+      "type": "package"
+    }
+  ],
+  "title": "I can no longer boot from my Thunderbolt disk"
+}

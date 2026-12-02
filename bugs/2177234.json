@@ -1,12 +1,12 @@
 {
   "duplicate_of": null,
   "id": 2177234,
-  "last_seen": "2026-11-28T23:00:47.235466+00:00",
+  "last_seen": "2026-12-01T23:55:10.732879+00:00",
   "targets": [
     {
-      "assignee": "unassigned",
+      "assignee": "Canonical Kernel Team",
       "date_created": "2026-11-26T22:32:14.296298+00:00",
-      "importance": "Undecided",
+      "importance": "High",
       "name": "linux",
       "series": "",
       "status": "New",

@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2178549,
+  "last_seen": "2026-12-01T23:55:10.732879+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-01T13:08:56.889964+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[qcom-x1e] fastrpc: circular kref leak on interrupted invoke permanently leaks RAM (~10 GiB) and exhausts compute-cb SMMU IOVA (-ENOMEM)"
+}

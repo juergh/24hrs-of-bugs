@@ -1,0 +1,26 @@
+{
+  "duplicate_of": null,
+  "id": 2178554,
+  "last_seen": "2026-12-01T23:55:10.732879+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-01T14:17:26.171336+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "Javier Carrasco",
+      "date_created": "2026-12-01T14:17:39.370497+00:00",
+      "importance": "Medium",
+      "name": "linux",
+      "series": "focal",
+      "status": "In Progress",
+      "type": "package"
+    }
+  ],
+  "title": "Focal update: v5.4.302 upstream stable release"
+}

@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2178307,
-  "last_seen": "2026-11-29T23:00:39.454233+00:00",
+  "last_seen": "2026-12-01T23:55:10.732879+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -9,7 +9,7 @@
       "importance": "Undecided",
       "name": "linux",
       "series": "",
-      "status": "New",
+      "status": "Incomplete",
       "type": "package"
     }
   ],

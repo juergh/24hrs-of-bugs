@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2178511,
-  "last_seen": "2026-12-01T09:20:54.082072+00:00",
+  "last_seen": "2026-12-01T23:55:10.732879+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -13,5 +13,5 @@
       "type": "package"
     }
   ],
-  "title": "Sound not working on new kernel"
+  "title": "[HP ZBook 15u G4, 103c:828c]  Sound requires module reload on 7.3.x kernel"
 }

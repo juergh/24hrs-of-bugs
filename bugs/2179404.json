@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2179404,
+  "last_seen": "2026-12-01T23:55:10.732879+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-01T21:26:00.728371+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "ahci: ASM1061/62 rejected with \"BAR5 too small for 4 ports\" since new BAR check, SATA disk not detected"
+}
