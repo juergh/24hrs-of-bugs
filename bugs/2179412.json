@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2179412,
+  "last_seen": "2026-12-02T23:01:20.200460+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-02T00:28:00.375602+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[Regression 7.0.0-44-generic] Boot-time DP MST EDID read duplicates Block 0 into Block 1 on Dell WD22TB4 (Synaptics VMM5331), dropping 5120x1440 / CEA / DisplayID modes"
+}

@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2180148,
+  "last_seen": "2026-12-02T23:01:20.200460+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-02T19:00:57.734388+00:00",
+      "importance": "Undecided",
+      "name": "linux-firmware-intel-graphics",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Noble shipping GuC 70.44.1 while its HWE kernel recommends 70.54.0"
+}

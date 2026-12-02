@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2178528,
-  "last_seen": "2026-12-01T23:55:10.732879+00:00",
+  "last_seen": "2026-12-02T23:01:20.200460+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -9,7 +9,16 @@
       "importance": "Undecided",
       "name": "linux-bluefield",
       "series": "",
-      "status": "New",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "Alessio Faina",
+      "date_created": "2026-12-02T08:55:54.233979+00:00",
+      "importance": "Medium",
+      "name": "linux-bluefield",
+      "series": "noble",
+      "status": "In Progress",
       "type": "package"
     }
   ],

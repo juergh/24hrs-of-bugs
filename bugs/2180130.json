@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2180130,
+  "last_seen": "2026-12-02T23:01:20.200460+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-02T16:47:21.052167+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "7.0.0-44 hangs"
+}

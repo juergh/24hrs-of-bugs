@@ -1,15 +1,15 @@
 {
   "duplicate_of": null,
   "id": 2178383,
-  "last_seen": "2026-11-30T23:00:45.669046+00:00",
+  "last_seen": "2026-12-02T23:01:20.200460+00:00",
   "targets": [
     {
       "assignee": "unassigned",
       "date_created": "2026-11-29T20:49:53.229594+00:00",
-      "importance": "Undecided",
+      "importance": "High",
       "name": "linux",
       "series": "",
-      "status": "New",
+      "status": "Incomplete",
       "type": "package"
     }
   ],
