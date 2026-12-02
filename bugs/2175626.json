@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2175626,
-  "last_seen": "2026-12-01T01:00:48.744804+00:00",
+  "last_seen": "2026-12-02T01:01:10.501278+00:00",
   "targets": [
     {
       "assignee": "Edoardo Canepa",
@@ -9,7 +9,7 @@
       "importance": "High",
       "name": "linux",
       "series": "",
-      "status": "In Progress",
+      "status": "Invalid",
       "type": "package"
     },
     {
@@ -18,9 +18,9 @@
       "importance": "High",
       "name": "linux",
       "series": "noble",
-      "status": "In Progress",
+      "status": "Invalid",
       "type": "package"
     }
   ],
-  "title": "[noble] 6.8.0-151-generic can't load certain nftable rulesets with intercal sets"
+  "title": "[noble] 6.8.0-151-generic can't load certain nftable rulesets with interval sets"
 }

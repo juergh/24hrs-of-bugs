@@ -1,15 +1,24 @@
 {
   "duplicate_of": null,
   "id": 2176158,
-  "last_seen": "2026-11-27T01:00:44.881411+00:00",
+  "last_seen": "2026-12-02T01:01:10.501278+00:00",
   "targets": [
     {
-      "assignee": "unassigned",
+      "assignee": "Canonical Kernel Team",
       "date_created": "2026-11-26T07:33:47.440756+00:00",
-      "importance": "Undecided",
+      "importance": "Medium",
       "name": "linux",
       "series": "",
       "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-01T09:32:29.732041+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "noble",
+      "status": "Triaged",
       "type": "package"
     }
   ],
