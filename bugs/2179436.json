@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2179436,
+  "last_seen": "2026-12-03T01:01:17.877807+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-02T06:48:59.900680+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "dm-raid/md RAID1: IRQ stack overflow during fstrim on NVMe"
+}

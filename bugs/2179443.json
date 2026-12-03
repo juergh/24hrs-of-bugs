@@ -1,0 +1,89 @@
+{
+  "duplicate_of": null,
+  "id": 2179443,
+  "last_seen": "2026-12-03T01:01:17.877807+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-02T13:17:45.587184+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-02T13:18:04.908171+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "noble",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "AceLan Kao",
+      "date_created": "2026-12-02T13:28:06.823511+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "resolute",
+      "status": "In Progress",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-02T13:17:05.323934+00:00",
+      "importance": "Undecided",
+      "name": "linux-firmware",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "AceLan Kao",
+      "date_created": "2026-12-02T13:18:04.908171+00:00",
+      "importance": "Undecided",
+      "name": "linux-firmware",
+      "series": "noble",
+      "status": "In Progress",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-02T13:28:06.823511+00:00",
+      "importance": "Undecided",
+      "name": "linux-firmware",
+      "series": "resolute",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-02T08:20:32.370671+00:00",
+      "importance": "High",
+      "name": "linux-hwe-7.0",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-02T08:20:35.836659+00:00",
+      "importance": "Undecided",
+      "name": "linux-hwe-7.0",
+      "series": "noble",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-02T13:28:06.823511+00:00",
+      "importance": "Undecided",
+      "name": "linux-hwe-7.0",
+      "series": "resolute",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[SRU] HP EliteBook 8 G2i 13 inch Fails on wireless test"
+}

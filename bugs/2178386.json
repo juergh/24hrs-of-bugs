@@ -1,15 +1,33 @@
 {
   "duplicate_of": null,
   "id": 2178386,
-  "last_seen": "2026-11-30T01:00:45.916814+00:00",
+  "last_seen": "2026-12-03T01:01:17.877807+00:00",
   "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-11-29T22:24:10.972512+00:00",
+      "importance": "Medium",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-02T12:33:58.391921+00:00",
+      "importance": "Medium",
+      "name": "linux",
+      "series": "noble",
+      "status": "Incomplete",
+      "type": "package"
+    },
     {
       "assignee": "unassigned",
       "date_created": "2026-11-29T22:24:10.972512+00:00",
       "importance": "Undecided",
       "name": "linux-hwe-7.0",
       "series": "",
-      "status": "New",
+      "status": "Removed",
       "type": "package"
     }
   ],

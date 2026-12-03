@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2179481,
+  "last_seen": "2026-12-03T01:01:17.877807+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-02T14:35:50.374750+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Kernel panic / soft lockup in tb_ring_stop during suspend/resume on Lenovo Yoga 7 14IRL8 (Ubuntu 26.04, kernel 7.0.0-44-generic)"
+}

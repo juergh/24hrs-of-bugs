@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2172548,
-  "last_seen": "2026-11-22T09:16:46.343320+00:00",
+  "last_seen": "2026-12-03T01:01:17.877807+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -9,7 +9,7 @@
       "importance": "Undecided",
       "name": "linux-signed-oem-7.0",
       "series": "",
-      "status": "New",
+      "status": "Confirmed",
       "type": "package"
     }
   ],

@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2180156,
+  "last_seen": "2026-12-03T01:01:17.877807+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-02T20:14:44.969574+00:00",
+      "importance": "Undecided",
+      "name": "linux-hwe-7.0",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Realtek RTL8761B USB Bluetooth (0bda:a729): \"command 0xfc61 tx timeout\" + USB reset on every boot since 7.0.0-43 (regression from 7.0.0-42)"
+}

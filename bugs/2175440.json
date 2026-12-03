@@ -1,7 +1,7 @@
 {
-  "duplicate_of": null,
+  "duplicate_of": 2178492,
   "id": 2175440,
-  "last_seen": "2026-11-22T09:16:46.343320+00:00",
+  "last_seen": "2026-12-03T01:01:17.877807+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -9,7 +9,7 @@
       "importance": "Undecided",
       "name": "linux-gcp",
       "series": "",
-      "status": "New",
+      "status": "Invalid",
       "type": "package"
     },
     {
@@ -18,7 +18,7 @@
       "importance": "Undecided",
       "name": "linux-gcp",
       "series": "resolute",
-      "status": "New",
+      "status": "Invalid",
       "type": "package"
     }
   ],

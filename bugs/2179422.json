@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2179422,
+  "last_seen": "2026-12-03T01:01:17.877807+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-02T03:50:11.535576+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Noble 6.8.0-151 (since -150?): freeing HugeTLB pages with hugetlb_free_vmemmap=on gives \"BUG: Bad page state\" and leaks memory"
+}
