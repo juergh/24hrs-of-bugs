@@ -1,0 +1,44 @@
+{
+  "duplicate_of": null,
+  "id": 2180153,
+  "last_seen": "2026-12-04T01:01:11.457335+00:00",
+  "targets": [
+    {
+      "assignee": "Gabriela Bittencourt",
+      "date_created": "2026-12-03T14:07:57.118835+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "Gabriela Bittencourt",
+      "date_created": "2026-12-03T14:10:21.068627+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "resolute",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "Gabriela Bittencourt",
+      "date_created": "2026-12-03T14:10:21.068627+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "stonking",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "Gabriela Bittencourt",
+      "date_created": "2026-12-03T14:10:21.068627+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "tenacious",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Add PVSCSI support for ARM64 architecture"
+}

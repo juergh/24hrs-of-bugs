@@ -1,0 +1,62 @@
+{
+  "duplicate_of": null,
+  "id": 2180226,
+  "last_seen": "2026-12-04T01:01:11.457335+00:00",
+  "targets": [
+    {
+      "assignee": "Krystian Kaniewski",
+      "date_created": "2026-12-03T11:01:39.787266+00:00",
+      "importance": "Medium",
+      "name": "linux-xilinx",
+      "series": "",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "Krystian Kaniewski",
+      "date_created": "2026-12-03T11:02:27.154622+00:00",
+      "importance": "Medium",
+      "name": "linux-xilinx",
+      "series": "jammy",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "Krystian Kaniewski",
+      "date_created": "2026-12-03T11:01:51.781175+00:00",
+      "importance": "Medium",
+      "name": "linux-xilinx",
+      "series": "noble",
+      "status": "In Progress",
+      "type": "package"
+    },
+    {
+      "assignee": "Krystian Kaniewski",
+      "date_created": "2026-12-03T11:02:15.874298+00:00",
+      "importance": "Medium",
+      "name": "linux-xilinx-zynqmp",
+      "series": "",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "Krystian Kaniewski",
+      "date_created": "2026-12-03T11:02:27.154622+00:00",
+      "importance": "Medium",
+      "name": "linux-xilinx-zynqmp",
+      "series": "jammy",
+      "status": "In Progress",
+      "type": "package"
+    },
+    {
+      "assignee": "Krystian Kaniewski",
+      "date_created": "2026-12-03T11:02:15.874298+00:00",
+      "importance": "Medium",
+      "name": "linux-xilinx-zynqmp",
+      "series": "noble",
+      "status": "Invalid",
+      "type": "package"
+    }
+  ],
+  "title": "zynqmp_nvmem: wrong buffer size in eFuse DMA allocation and memcpy"
+}

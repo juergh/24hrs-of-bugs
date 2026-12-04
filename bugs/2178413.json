@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2178413,
-  "last_seen": "2026-12-01T01:00:48.744804+00:00",
+  "last_seen": "2026-12-04T01:01:11.457335+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -13,18 +13,18 @@
       "type": "package"
     },
     {
-      "assignee": "unassigned",
+      "assignee": "Jacob Martin",
       "date_created": "2026-11-30T09:46:22.741356+00:00",
-      "importance": "Undecided",
+      "importance": "Medium",
       "name": "linux-nvidia",
       "series": "noble",
       "status": "New",
       "type": "package"
     },
     {
-      "assignee": "unassigned",
+      "assignee": "Jacob Martin",
       "date_created": "2026-11-30T09:46:22.741356+00:00",
-      "importance": "Undecided",
+      "importance": "Medium",
       "name": "linux-nvidia",
       "series": "resolute",
       "status": "New",
@@ -40,18 +40,18 @@
       "type": "package"
     },
     {
-      "assignee": "unassigned",
+      "assignee": "Jacob Martin",
       "date_created": "2026-11-30T09:47:21.105914+00:00",
-      "importance": "Undecided",
+      "importance": "Medium",
       "name": "linux-nvidia-bos",
       "series": "noble",
       "status": "New",
       "type": "package"
     },
     {
-      "assignee": "unassigned",
+      "assignee": "Jacob Martin",
       "date_created": "2026-11-30T09:47:21.105914+00:00",
-      "importance": "Undecided",
+      "importance": "Medium",
       "name": "linux-nvidia-bos",
       "series": "resolute",
       "status": "New",

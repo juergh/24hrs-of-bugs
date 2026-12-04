@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2180198,
+  "last_seen": "2026-12-04T01:01:11.457335+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T05:07:00.764281+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Motorola Moto Book 60 Pro (83NY) \u2013 Persistent electrical current throttling causes 29% multicore performance loss under Linux"
+}

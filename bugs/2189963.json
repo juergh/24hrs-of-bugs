@@ -1,0 +1,53 @@
+{
+  "duplicate_of": null,
+  "id": 2189963,
+  "last_seen": "2026-12-04T01:01:11.457335+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-04T00:23:00.252023+00:00",
+      "importance": "Undecided",
+      "name": "linux-firmware",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-04T00:23:09.920155+00:00",
+      "importance": "Undecided",
+      "name": "linux-firmware",
+      "series": "noble",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-04T00:23:09.920155+00:00",
+      "importance": "Undecided",
+      "name": "linux-firmware",
+      "series": "resolute",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-04T00:23:09.920155+00:00",
+      "importance": "Undecided",
+      "name": "linux-firmware",
+      "series": "stonking",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-04T00:23:09.920155+00:00",
+      "importance": "Undecided",
+      "name": "linux-firmware",
+      "series": "tenacious",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[SRU][S/R/N] mt7925: Update linux-firmware to latest version"
+}

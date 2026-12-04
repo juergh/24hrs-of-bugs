@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2180215,
+  "last_seen": "2026-12-04T01:01:11.457335+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T08:10:50.061652+00:00",
+      "importance": "Undecided",
+      "name": "linux-nvidia-tegra",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "NVIDIA k6.8 patches Dec 3, 2026"
+}

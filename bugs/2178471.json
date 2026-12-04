@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2178471,
-  "last_seen": "2026-12-01T01:00:48.744804+00:00",
+  "last_seen": "2026-12-04T01:01:11.457335+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -10,6 +10,15 @@
       "name": "linux-nvidia",
       "series": "",
       "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "Jacob Martin",
+      "date_created": "2026-12-03T14:58:53.238167+00:00",
+      "importance": "Medium",
+      "name": "linux-nvidia",
+      "series": "resolute",
+      "status": "Triaged",
       "type": "package"
     }
   ],

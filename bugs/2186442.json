@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2186442,
+  "last_seen": "2026-12-04T01:01:11.457335+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T18:07:21.673377+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[Regression] Silent hard freeze and \"bad pmd\" after updating to 7.0.0-44-generic (7.0.0-43-generic was stable)"
+}
