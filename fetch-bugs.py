@@ -57,6 +57,11 @@ SEARCH_STATUS = [
 # connection blocks forever and never reaches the retry logic.
 LP_TIMEOUT_SECONDS = 60
 
+# Early-stop defaults: the wall-clock budget of a run, and the number of
+# targets failing back to back after which Launchpad is considered down.
+MAX_RUNTIME_MINUTES = 60
+MAX_TARGET_FAILURES = 10
+
 # Retry policy for flaky Launchpad calls.
 RETRY_ATTEMPTS = 5
 RETRY_BASE_SECONDS = 2
@@ -75,6 +80,10 @@ if LazrServerError:
 
 class RetryExhausted(Exception):
     """Raised when a Launchpad operation keeps failing after all retries."""
+
+
+class DeadlineReached(Exception):
+    """Raised mid-target when the run's time budget is used up."""
 
 
 def _http_status(exc: BaseException) -> int | None:
@@ -231,6 +240,10 @@ class Scanner:
         self.args = args
         self.store = store
         self.now = args.now
+        # A limit of 0 disables the corresponding early stop.
+        self.max_runtime = args.max_runtime
+        self.max_target_failures = args.max_target_failures
+        self._deadline = time.monotonic() + args.max_runtime * 60 if args.max_runtime else None
 
         self.can_tag = False
         if args.credentials_file and os.path.exists(args.credentials_file):
@@ -345,6 +358,8 @@ class Scanner:
         # Iterate defensively: each page is a separate HTTP fetch.
         iterator = iter(tasks)
         while True:
+            if self._out_of_time():
+                raise DeadlineReached(f"{type_} {name}")
             task = retry(f"page of {type_} {name}", lambda: next(iterator, None))
             if task is None:
                 break
@@ -383,6 +398,9 @@ class Scanner:
                     self.failures += 1
                     self._processed_bugs.discard(bug_id)
                     log.warning("WW: Bug %s (%s) failed: %s", bug_id, name, _http_summary(exc))
+
+    def _out_of_time(self) -> bool:
+        return self._deadline is not None and time.monotonic() >= self._deadline
 
     def _upsert(self, bug: Any, tags: list[str]) -> None:
         """Reconcile one bug record with its current Launchpad tasks.
@@ -463,6 +481,11 @@ class Scanner:
         is re-covered on the next run (the fudge factor absorbs the overlap).
         Targets are scanned oldest stamp first, so every run makes progress
         on the backlog.
+
+        The scan stops early when the time budget is used up or too many
+        targets fail back to back (Launchpad is likely down). Everything
+        reconciled so far is kept and the checkpoint is still written, so
+        the next run resumes with the targets that were not reached.
         """
         targets = sorted({(t.name, t.type) for t in self._targets})
         if not targets:
@@ -485,28 +508,49 @@ class Scanner:
             iso(since_for(*targets[0])),
         )
 
-        pending = 0
+        done = failed = consecutive = 0
+        stopped = None
         for name, type_ in targets:
+            if self._out_of_time():
+                stopped = f"time budget of {self.max_runtime} minutes used up"
+                break
             failures = self.failures
             try:
                 self.scan_target(name, type_, since_for(name, type_))
+            except DeadlineReached:
+                stopped = f"time budget of {self.max_runtime} minutes used up while scanning {type_} {name}"
+                break
             except RetryExhausted as exc:
                 self.failures += 1
                 log.warning("WW: Target %s (%s) failed: %s", name, type_, exc)
             except (LazrHTTPError, UrllibHTTPError) as exc:
                 self.failures += 1
                 log.warning("WW: Target %s (%s) failed: %s", name, type_, _http_summary(exc))
+            done += 1
             if self.failures == failures:
                 stamps[target_key(name, type_)] = self.now
+                consecutive = 0
             else:
-                pending += 1
+                failed += 1
+                consecutive += 1
+                if self.max_target_failures and consecutive >= self.max_target_failures:
+                    stopped = f"{consecutive} targets failed in a row"
+                    break
 
         self.prune()
 
         if self.skipped:
             log.warning("WW: %d bug(s) skipped due to permanent errors", self.skipped)
-        if pending:
-            log.warning("WW: %d failure(s); %d target(s) keep their previous stamp", self.failures, pending)
+        if stopped:
+            log.warning("WW: Stopping early: %s", stopped)
+        unreached = len(targets) - done
+        if failed or unreached:
+            log.warning(
+                "WW: %d target(s) keep their previous stamp (%d failed, %d not scanned)",
+                failed + unreached,
+                failed,
+                unreached,
+            )
 
         # Stamps of targets no longer monitored are dropped.
         current = {target_key(*t) for t in targets}
@@ -565,6 +609,20 @@ def main() -> None:
         type=int,
         default=FUDGE_MINUTES,
         help="Overlap subtracted from each target's scan stamp on incremental runs.",
+    )
+    parser.add_argument(
+        "--max-runtime",
+        type=int,
+        default=MAX_RUNTIME_MINUTES,
+        metavar="MINUTES",
+        help="Stop scanning after this many minutes; the next run resumes (0: no limit).",
+    )
+    parser.add_argument(
+        "--max-target-failures",
+        type=int,
+        default=MAX_TARGET_FAILURES,
+        metavar="N",
+        help="Stop scanning after N targets fail in a row (0: no limit).",
     )
     parser.add_argument("--datetime", help="Treat this UTC 'YYYY-MM-DD HH:MM' as 'now' (for testing).")
     args = parser.parse_args()

@@ -60,6 +60,11 @@ refreshed report and state, and pushes `main` back to the Forgejo repository.
    so a partial failure is recovered on the next run without holding back the
    other targets. `last_run` always records the start of the latest run and is
    the "data as of" time of the report.
+9. Stop early when the time budget (`--max-runtime`, default 60 minutes) is
+   used up or `--max-target-failures` (default 10) targets fail in a row,
+   which usually means Launchpad is down. Bugs reconciled so far are kept and
+   the checkpoint is written as usual; unreached targets keep their stamps
+   and, being the oldest, are scanned first by the next run.
 
 ### Renderer (`render-html.py`)
 
@@ -106,6 +111,8 @@ uv run ruff format --check
 - `--credentials-file FILE` — Launchpad credentials; required for tagging.
 - `--no-tag` — never tag bugs even with credentials.
 - `--seed-days N` / `--fudge-minutes N` — tune the seed (targets without a stamp) and overlap windows.
+- `--max-runtime MINUTES` — stop scanning after this long; the next run resumes (0: no limit).
+- `--max-target-failures N` — stop scanning after N targets fail in a row (0: no limit).
 - `--datetime 'YYYY-MM-DD HH:MM'` — treat a fixed UTC time as "now" (testing).
 
 `render-html.py` options:

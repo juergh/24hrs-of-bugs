@@ -215,7 +215,7 @@ def test_scanner_logs_in_with_timeout(monkeypatch, tmp_path):
 
     monkeypatch.setattr(fetch, "Launchpad", FakeLaunchpad)
     monkeypatch.setattr(fetch, "KernelTargets", lambda: SimpleNamespace(all=[]))
-    args = SimpleNamespace(now=NOW, credentials_file=None, no_tag=True)
+    args = SimpleNamespace(now=NOW, credentials_file=None, no_tag=True, max_runtime=60, max_target_failures=10)
     fetch.Scanner(args, common.Store(str(tmp_path)))
     assert seen["timeout"] == fetch.LP_TIMEOUT_SECONDS
 
@@ -332,6 +332,9 @@ def _scanner(store):
     scanner.can_tag = False
     scanner.failures = 0
     scanner.skipped = 0
+    scanner.max_runtime = 0
+    scanner.max_target_failures = 0
+    scanner._deadline = None
     scanner._processed_bugs = set()
     scanner._tags_cache = {}
     scanner._assignee_cache = {}
@@ -599,6 +602,92 @@ def test_checkpoint_drops_retired_targets(tmp_path):
     store.write_last_run(old, {"package/linux": old, "package/linux-retired": old})
     _checkpoint_scanner(store, "linux").run()
     assert store.read_target_stamps() == {"package/linux": NOW}
+
+
+def test_deadline_stops_before_next_target(tmp_path):
+    store = common.Store(str(tmp_path))
+    old = NOW - timedelta(days=1)
+    store.write_last_run(old, {"package/linux": old, "package/linux-aws": old})
+    scanner = _checkpoint_scanner(store, "linux", "linux-aws")
+    scanner.max_runtime = 60
+    scanner._deadline = fetch.time.monotonic() + 3600
+    scan = scanner.scan_target
+
+    def scan_then_expire(name, type_, since):
+        scan(name, type_, since)
+        scanner._deadline = fetch.time.monotonic() - 1
+
+    scanner.scan_target = scan_then_expire
+    scanner.run()
+    assert [name for name, _ in scanner.calls] == ["linux"]
+    # The finished target advances, the unreached one keeps its stamp, and
+    # the checkpoint is written so the next run resumes from there.
+    assert store.read_target_stamps() == {"package/linux": NOW, "package/linux-aws": old}
+    assert store.read_last_run() == NOW
+
+
+def test_deadline_interrupts_target_between_pages(tmp_path):
+    from types import SimpleNamespace
+
+    store = common.Store(str(tmp_path))
+    old = NOW - timedelta(days=1)
+    store.write_last_run(old, {"package/linux": old})
+    scanner = _scanner(store)
+    scanner.args = SimpleNamespace(seed_days=90, fudge_minutes=15)
+    scanner._targets = [SimpleNamespace(name="linux", type="package")]
+    scanner.max_runtime = 60
+    scanner._deadline = fetch.time.monotonic() + 3600
+
+    class ExpiringTask:
+        bug_link = "https://api.launchpad.net/devel/bugs/1"
+
+        @property
+        def bug(self):
+            scanner._deadline = fetch.time.monotonic() - 1
+            raise _unauthorized()
+
+    class NeverReached:
+        bug_link = "https://api.launchpad.net/devel/bugs/2"
+
+        @property
+        def bug(self):
+            raise AssertionError("scanned past the deadline")
+
+    class FakeEntry:
+        def searchTasks(self, **kwargs):
+            return [ExpiringTask(), NeverReached()]
+
+    scanner._entry_for = lambda name, type_: FakeEntry()
+    scanner.run()
+    # An interrupted target is incomplete, so its stamp must not advance.
+    assert store.read_target_stamps() == {"package/linux": old}
+    assert scanner.failures == 0
+
+
+def test_consecutive_target_failures_stop_the_scan(tmp_path):
+    store = common.Store(str(tmp_path))
+    old = NOW - timedelta(days=1)
+    names = ["linux", "linux-aws", "linux-gcp", "linux-oem"]
+    store.write_last_run(old, {f"package/{n}": old for n in names})
+    scanner = _checkpoint_scanner(store, *names, fail={"linux-aws", "linux-gcp", "linux-oem"})
+    scanner.max_target_failures = 2
+    scanner.run()
+    assert [name for name, _ in scanner.calls] == ["linux", "linux-aws", "linux-gcp"]
+    assert store.read_target_stamps() == {
+        "package/linux": NOW,
+        "package/linux-aws": old,
+        "package/linux-gcp": old,
+        "package/linux-oem": old,
+    }
+
+
+def test_successful_target_resets_failure_streak(tmp_path):
+    store = common.Store(str(tmp_path))
+    names = ["a", "b", "c", "d", "e"]
+    scanner = _checkpoint_scanner(store, *names, fail={"a", "c", "e"})
+    scanner.max_target_failures = 2
+    scanner.run()
+    assert [name for name, _ in scanner.calls] == names
 
 
 def test_checkpoint_untouched_without_targets(tmp_path):
