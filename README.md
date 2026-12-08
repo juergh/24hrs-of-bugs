@@ -49,9 +49,11 @@ refreshed report and state, and pushes `main` back to the Forgejo repository.
    preserved with the synthetic status `Removed` as an audit trail.
 4. Duplicates: a bug with `duplicate_of` set is recorded with the master bug
    id; the renderer displays it with the artificial status `Duplicate`.
-5. When run with Launchpad credentials, non-duplicate bugs with an active
-   task created in the last 24 hours are tagged `kernel-daily-bug` (and
-   `linux-firmware-daily-bug` for firmware packages).
+5. When run with Launchpad credentials, every reconciled bug, including
+   closed and duplicate ones, is tagged `kernel-daily-bug` (and
+   `linux-firmware-daily-bug` for firmware packages); tags already present
+   are not written again. Release tracking bugs (`kernel-release-tracking-bug`)
+   are ignored entirely: never stored and never tagged.
 6. Prune bug files whose newest target task is older than 90 days.
 7. Skip bugs that fail with a permanent HTTP client error (4xx other than 429,
    e.g. a private bug an anonymous session cannot read); re-scanning would

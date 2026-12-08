@@ -32,7 +32,7 @@ except ImportError:  # pragma: no cover - lazr always ships with launchpadlib
 
 from cktools_data import KernelTargets
 
-from common import CLOSED_STATUSES, FUDGE_MINUTES, RETENTION_DAYS, Store, iso, parse_iso, target_key
+from common import FUDGE_MINUTES, RETENTION_DAYS, Store, iso, parse_iso, target_key
 
 log = logging.getLogger("fetch-bugs")
 
@@ -384,6 +384,10 @@ class Scanner:
                 bug = retry(f"bug {bug_id}", lambda: task.bug)
                 tags = self._bug_tags(bug)
                 if "kernel-release-tracking-bug" in tags:
+                    # Ignored entirely: never stored, never tagged.
+                    if self.store.load_bug(bug_id) is not None:
+                        self.store.remove_bug(bug_id)
+                        log.info("II: Removed LP: #%s (release tracking bug)", bug_id)
                     continue
                 self._upsert(bug, tags)
             except RetryExhausted as exc:
@@ -437,21 +441,16 @@ class Scanner:
         self.store.save_bug(record)
         log.info("II: Upserted LP: #%s -- %s", bug_id, bug.title)
 
-        if self._should_tag(record):
+        if self.can_tag:
             self._tag(bug, tags, record)
-
-    def _should_tag(self, record: dict[str, Any]) -> bool:
-        if not self.can_tag or record["duplicate_of"] is not None:
-            return False
-        cutoff = self.now - timedelta(days=1)
-        return any(
-            t["status"] not in CLOSED_STATUSES and parse_iso(t["date_created"]) >= cutoff for t in record["targets"]
-        )
 
     def _tag(self, bug: Any, tags: list[str], record: dict[str, Any]) -> None:
         """Apply the daily-bug tags: kernel-daily-bug, plus
-        linux-firmware-daily-bug for firmware targets. Best-effort: failures
-        are logged, not fatal.
+        linux-firmware-daily-bug for firmware targets.
+
+        Every reconciled bug is tagged, whatever its status, age or duplicate
+        state; tags already present are not written again. Best-effort:
+        failures are logged, not fatal, and retried on the next sighting.
         """
         new_tags = []
         if "kernel-daily-bug" not in tags:

@@ -727,6 +727,89 @@ def test_checkpoint_untouched_without_targets(tmp_path):
     assert store.read_target_stamps() == {"package/linux": old}
 
 
+class _FakeTask:
+    def __init__(self, name, status="New", days_ago=0):
+        self.target_link = f"https://api.launchpad.net/devel/ubuntu/+source/{name}"
+        self.status = status
+        self.importance = "Medium"
+        self.assignee_link = None
+        self.date_created = NOW - timedelta(days=days_ago)
+
+
+class _FakeBug:
+    def __init__(self, bug_id, *tasks, tags=(), duplicate_of=None):
+        self.id = bug_id
+        self.title = f"bug {bug_id}"
+        self.duplicate_of_link = f"https://api.launchpad.net/devel/bugs/{duplicate_of}" if duplicate_of else None
+        self.bug_tasks = list(tasks)
+        self.tags = list(tags)
+        self.saved = 0
+
+    def lp_save(self):
+        self.saved += 1
+
+
+def _tagging_scanner(store):
+    scanner = _scanner(store)
+    scanner.can_tag = True
+    scanner._monitored_names = {"package": {"linux", "linux-firmware"}, "project": set()}
+    return scanner
+
+
+def test_tag_old_closed_firmware_bug(tmp_path):
+    scanner = _tagging_scanner(common.Store(str(tmp_path)))
+    bug = _FakeBug(1, _FakeTask("linux-firmware", status="Fix Released", days_ago=30))
+    scanner._upsert(bug, list(bug.tags))
+    assert bug.tags == ["kernel-daily-bug", "linux-firmware-daily-bug"]
+    assert bug.saved == 1
+
+
+def test_tag_duplicate_bug(tmp_path):
+    scanner = _tagging_scanner(common.Store(str(tmp_path)))
+    bug = _FakeBug(1, _FakeTask("linux", days_ago=10), duplicate_of=2)
+    scanner._upsert(bug, list(bug.tags))
+    assert bug.tags == ["kernel-daily-bug"]
+
+
+def test_tag_skips_write_when_already_tagged(tmp_path):
+    scanner = _tagging_scanner(common.Store(str(tmp_path)))
+    bug = _FakeBug(1, _FakeTask("linux-firmware"), tags=["kernel-daily-bug", "linux-firmware-daily-bug"])
+    scanner._upsert(bug, list(bug.tags))
+    assert bug.saved == 0
+
+
+def test_no_tagging_without_permission(tmp_path):
+    store = common.Store(str(tmp_path))
+    scanner = _tagging_scanner(store)
+    scanner.can_tag = False
+    bug = _FakeBug(1, _FakeTask("linux"))
+    scanner._upsert(bug, list(bug.tags))
+    assert bug.saved == 0
+    assert bug.tags == []
+    assert store.load_bug(1) is not None
+
+
+def test_release_tracking_bug_is_ignored_entirely(tmp_path):
+    store = common.Store(str(tmp_path))
+    store.save_bug(_bug(1, _target("linux", 1)))
+    scanner = _tagging_scanner(store)
+    tracker = _FakeBug(1, _FakeTask("linux"), tags=["kernel-release-tracking-bug"])
+
+    class TrackerTask:
+        bug_link = "https://api.launchpad.net/devel/bugs/1"
+        bug = tracker
+
+    class FakeEntry:
+        def searchTasks(self, **kwargs):
+            return [TrackerTask()]
+
+    scanner._entry_for = lambda name, type_: FakeEntry()
+    scanner.scan_target("linux", "package", NOW - timedelta(days=1))
+    assert store.load_bug(1) is None
+    assert tracker.saved == 0
+    assert tracker.tags == ["kernel-release-tracking-bug"]
+
+
 def test_brief_shared_values():
     record = _bug(1, _target("linux", 1, status="New"), _target("linux-aws", 2, status="New"))
     brief = render._brief(record)
