@@ -32,8 +32,9 @@ To work on the fetcher, renderer, or tests, switch to the `tools` branch:
 
 ```sh
 git checkout tools
-pip install -r requirements.txt
-pytest
+uv auth login https://kernel.ubuntu.com/forgejo/ --username <forgejo-user>
+uv sync
+uv run pytest
 ```
 
 Refer to the `README.md` on the `tools` branch for CLI parameters and local execution instructions.

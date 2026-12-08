@@ -31,11 +31,13 @@ jobs:
 
       - name: Install dependencies
         env:
-          PIP_EXTRA_INDEX_URL: "https://token:${{ secrets.FORGEJO_TOKEN }}@kernel.ubuntu.com/forgejo/api/packages/kernel/pypi/simple/"
+          UV_INDEX_KERNEL_USERNAME: token
+          UV_INDEX_KERNEL_PASSWORD: ${{ secrets.FORGEJO_TOKEN }}
         run: |
-          python3 -m venv "$RUNNER_TEMP/venv"
-          "$RUNNER_TEMP/venv/bin/pip" install --upgrade pip
-          "$RUNNER_TEMP/venv/bin/pip" install -r tools/requirements.txt
+          export UV_PROJECT_ENVIRONMENT="$RUNNER_TEMP/venv"
+          python3 -m venv "$RUNNER_TEMP/uv"
+          "$RUNNER_TEMP/uv/bin/pip" install uv
+          "$RUNNER_TEMP/uv/bin/uv" sync --project tools --locked --no-dev
 
       - name: Fetch bugs
         env:
