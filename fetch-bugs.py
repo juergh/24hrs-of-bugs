@@ -73,15 +73,19 @@ class RetryExhausted(Exception):
     """Raised when a Launchpad operation keeps failing after all retries."""
 
 
+def _http_status(exc: BaseException) -> int | None:
+    """The HTTP status code of a lazr or urllib HTTP error, or None."""
+    code = getattr(getattr(exc, "response", None), "status", None)
+    if code is None:
+        code = getattr(exc, "code", None)
+    return int(code) if code is not None else None
+
+
 def _is_retryable(exc: BaseException) -> bool:
     """Return True if the exception should be retried."""
     # lazr and urllib HTTP errors: retry on 429 and 5xx, give up on other 4xx.
-    code = getattr(exc, "response", None)
-    code = getattr(code, "status", None)
-    if code is None:
-        code = getattr(exc, "code", None)
+    code = _http_status(exc)
     if code is not None:
-        code = int(code)
         return code == 429 or 500 <= code <= 599
     return isinstance(exc, RETRYABLE_EXCEPTIONS)
 
@@ -144,6 +148,11 @@ def link_id(link: str | None) -> int | None:
         return int(link.rstrip("/").rsplit("/", 1)[-1])
     except ValueError:
         return None
+
+
+def person_name(link: str) -> str:
+    """Extract the Launchpad name from a person or team link (.../~<name>)."""
+    return link.rstrip("/").rsplit("/", 1)[-1].lstrip("~")
 
 
 def task_target(target_link: str) -> tuple[str, str, str] | None:
@@ -228,6 +237,7 @@ class Scanner:
         # already reconciled this run, so a bug hit via several targets is
         # only dereferenced and processed once.
         self._tags_cache: dict[int, list[str]] = {}
+        self._assignee_cache: dict[str, str] = {}
         self._processed_bugs: set[int] = set()
         self.failures = 0
 
@@ -249,6 +259,24 @@ class Scanner:
             self._tags_cache[bug_id] = retry(f"bug {bug_id} tags", lambda: list(bug.tags))
         return self._tags_cache[bug_id]
 
+    def _assignee(self, task: Any) -> str:
+        """The display name of the task's assignee, cached per person link.
+
+        Private persons and teams cannot be dereferenced by every session
+        (Launchpad answers 401/403); fall back to the name in the link.
+        """
+        link = task.assignee_link
+        if not link:
+            return "unassigned"
+        if link not in self._assignee_cache:
+            try:
+                name = retry(f"assignee {link}", lambda: task.assignee.display_name)
+            except (LazrHTTPError, UrllibHTTPError, ValueError) as exc:
+                name = person_name(link)
+                log.info("II: Assignee %s not readable (%s); using its name", name, _http_status(exc) or exc)
+            self._assignee_cache[link] = name
+        return self._assignee_cache[link]
+
     @staticmethod
     def _duplicate_of(bug: Any) -> int | None:
         """The id of the bug this one duplicates, or None."""
@@ -265,12 +293,7 @@ class Scanner:
             name, type_, series = target
             if name not in self._monitored_names[type_]:
                 continue
-            try:
-                assignee = task.assignee.display_name
-            except AttributeError:
-                assignee = "unassigned"
-            except ValueError:
-                assignee = "unknown"
+            assignee = self._assignee(task)
             monitored.append(
                 {
                     "name": name,

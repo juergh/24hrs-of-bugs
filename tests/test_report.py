@@ -292,9 +292,8 @@ def test_link_id():
     assert fetch.link_id("not-a-number") is None
 
 
-def test_scan_target_isolates_bug_dereference_failure(monkeypatch, tmp_path):
-    monkeypatch.setattr(fetch.time, "sleep", lambda *_: None)
-    store = common.Store(str(tmp_path))
+def _scanner(store):
+    """A Scanner wired to a store without logging in to Launchpad."""
     scanner = object.__new__(fetch.Scanner)
     scanner.store = store
     scanner.now = NOW
@@ -302,7 +301,74 @@ def test_scan_target_isolates_bug_dereference_failure(monkeypatch, tmp_path):
     scanner.failures = 0
     scanner._processed_bugs = set()
     scanner._tags_cache = {}
+    scanner._assignee_cache = {}
     scanner._monitored_names = {"package": {"linux"}, "project": set()}
+    return scanner
+
+
+def test_person_name():
+    assert fetch.person_name("https://api.launchpad.net/devel/~ubuntu-advantage") == "ubuntu-advantage"
+    assert fetch.person_name("https://api.launchpad.net/devel/~juergh/") == "juergh"
+
+
+def test_assignee_unassigned_without_request(tmp_path):
+    scanner = _scanner(common.Store(str(tmp_path)))
+
+    class Task:
+        assignee_link = None
+
+        @property
+        def assignee(self):
+            raise AssertionError("must not dereference an empty assignee")
+
+    assert scanner._assignee(Task()) == "unassigned"
+
+
+def test_assignee_display_name_is_cached(tmp_path):
+    scanner = _scanner(common.Store(str(tmp_path)))
+    calls = {"n": 0}
+
+    class Person:
+        @property
+        def display_name(self):
+            calls["n"] += 1
+            return "Juerg Haefliger"
+
+    class Task:
+        assignee_link = "https://api.launchpad.net/devel/~juergh"
+        assignee = Person()
+
+    assert scanner._assignee(Task()) == "Juerg Haefliger"
+    assert scanner._assignee(Task()) == "Juerg Haefliger"
+    assert calls["n"] == 1
+
+
+def test_assignee_private_team_falls_back_to_link_name(tmp_path):
+    from httplib2 import Response
+    from lazr.restfulclient.errors import Unauthorized
+
+    scanner = _scanner(common.Store(str(tmp_path)))
+    calls = {"n": 0}
+
+    class PrivateTeam:
+        @property
+        def display_name(self):
+            calls["n"] += 1
+            raise Unauthorized(Response({"status": 401}), b"launchpad.LimitedView")
+
+    class Task:
+        assignee_link = "https://api.launchpad.net/devel/~ubuntu-advantage"
+        assignee = PrivateTeam()
+
+    assert scanner._assignee(Task()) == "ubuntu-advantage"
+    assert scanner._assignee(Task()) == "ubuntu-advantage"
+    assert calls["n"] == 1
+
+
+def test_scan_target_isolates_bug_dereference_failure(monkeypatch, tmp_path):
+    monkeypatch.setattr(fetch.time, "sleep", lambda *_: None)
+    store = common.Store(str(tmp_path))
+    scanner = _scanner(store)
 
     class BrokenTask:
         bug_link = "https://api.launchpad.net/devel/bugs/1"
@@ -315,7 +381,7 @@ def test_scan_target_isolates_bug_dereference_failure(monkeypatch, tmp_path):
         target_link = "https://api.launchpad.net/devel/ubuntu/+source/linux"
         status = "New"
         importance = "Medium"
-        assignee = None
+        assignee_link = None
         date_created = NOW - timedelta(hours=1)
 
     class GoodBug:
