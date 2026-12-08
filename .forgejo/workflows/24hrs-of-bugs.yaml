@@ -40,6 +40,9 @@ jobs:
           "$RUNNER_TEMP/uv/bin/uv" sync --project tools --locked --no-dev
 
       - name: Fetch bugs
+        # Backstop only: the fetcher stops itself after --max-runtime and
+        # exits normally, so the report and partial progress get committed.
+        timeout-minutes: 90
         env:
           LP_CREDENTIALS: ${{ secrets.LP_CREDENTIALS }}
         run: |
@@ -50,7 +53,7 @@ jobs:
             CREDS_ARG="--credentials-file $RUNNER_TEMP/lp/credentials"
           fi
           "$RUNNER_TEMP/venv/bin/python" tools/fetch-bugs.py \
-            --state-dir "$GITHUB_WORKSPACE" $CREDS_ARG
+            --state-dir "$GITHUB_WORKSPACE" --max-runtime 60 $CREDS_ARG
 
       - name: Render reports
         run: |

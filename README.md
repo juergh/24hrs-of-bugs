@@ -11,7 +11,7 @@ This repository maintains a two-branch architecture:
 - **`main`** (this branch) — Published static site and persistent state:
   - `index.html`: Rendered report page with client-side date-range presets.
   - `bugs/*.json`: Per-bug JSON cache storing metadata and target creation dates.
-  - `last-run.json`: Timestamp of the last successful full scan.
+  - `last-run.json`: Scan checkpoint: the start of the latest run plus a per-target scan stamp.
   - `.forgejo/workflows/`: Automated daily fetch and render pipeline.
 - **`tools`** — Tooling and Python source code:
   - `fetch-bugs.py`: Queries Launchpad for kernel bug updates and maintains the JSON store.
@@ -22,8 +22,8 @@ This repository maintains a two-branch architecture:
 ## How it works
 
 1. **Scheduled Scan**: A daily Forgejo Action (23:00 UTC) checks out `main` and mounts the `tools` branch as a git worktree.
-2. **Fetch**: `fetch-bugs.py` scans Launchpad incrementally since the last run (with a 15-minute overlap to absorb clock skew) across all Ubuntu kernel targets, tagging newly opened bugs.
-3. **Render**: `render-html.py` rebuilds `index.html` purely from the local JSON store (no network requests).
+2. **Fetch**: `fetch-bugs.py` scans Launchpad across all Ubuntu kernel targets, each incrementally since its own last successful scan (with a 15-minute overlap to absorb clock skew), tagging newly opened bugs. The scan stops early after 60 minutes or when Launchpad keeps failing; unfinished targets are picked up first by the next run.
+3. **Render**: `render-html.py` rebuilds `index.html` purely from the local JSON store (no network requests), flagging a partial scan when the run did not cover every target.
 4. **Publish**: State changes and the generated HTML file are committed back to `main`.
 
 ## Developing & Testing
