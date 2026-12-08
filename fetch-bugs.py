@@ -53,6 +53,10 @@ SEARCH_STATUS = [
     "Fix Released",
 ]
 
+# Socket timeout for every Launchpad request. Without one a stalled
+# connection blocks forever and never reaches the retry logic.
+LP_TIMEOUT_SECONDS = 60
+
 # Retry policy for flaky Launchpad calls.
 RETRY_ATTEMPTS = 5
 RETRY_BASE_SECONDS = 2
@@ -236,11 +240,14 @@ class Scanner:
                 "production",
                 version="devel",
                 credentials_file=args.credentials_file,
+                timeout=LP_TIMEOUT_SECONDS,
             )
             self.can_tag = not args.no_tag
         else:
             log.info("II: Launchpad login anonymously")
-            self.lp = Launchpad.login_anonymously("24hrs-of-bugs", "production", ".shadow-cache", version="devel")
+            self.lp = Launchpad.login_anonymously(
+                "24hrs-of-bugs", "production", ".shadow-cache", timeout=LP_TIMEOUT_SECONDS, version="devel"
+            )
         self.distro = self.lp.distributions["ubuntu"]
 
         self._targets = KernelTargets().all

@@ -188,6 +188,38 @@ def test_retry_succeeds_after_failures(monkeypatch):
     assert calls["n"] == 3
 
 
+def test_retry_retries_socket_timeouts(monkeypatch):
+    monkeypatch.setattr(fetch.time, "sleep", lambda *_: None)
+    calls = {"n": 0}
+
+    def slow():
+        calls["n"] += 1
+        if calls["n"] < 2:
+            raise TimeoutError("timed out")
+        return "ok"
+
+    assert fetch.retry("slow", slow) == "ok"
+    assert calls["n"] == 2
+
+
+def test_scanner_logs_in_with_timeout(monkeypatch, tmp_path):
+    from types import SimpleNamespace
+
+    seen = {}
+
+    class FakeLaunchpad:
+        @staticmethod
+        def login_anonymously(*args, **kwargs):
+            seen.update(kwargs)
+            return SimpleNamespace(distributions={"ubuntu": None})
+
+    monkeypatch.setattr(fetch, "Launchpad", FakeLaunchpad)
+    monkeypatch.setattr(fetch, "KernelTargets", lambda: SimpleNamespace(all=[]))
+    args = SimpleNamespace(now=NOW, credentials_file=None, no_tag=True)
+    fetch.Scanner(args, common.Store(str(tmp_path)))
+    assert seen["timeout"] == fetch.LP_TIMEOUT_SECONDS
+
+
 def test_retry_raises_non_retryable_immediately():
     calls = {"n": 0}
 
