@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2191374,
+  "last_seen": "2026-12-08T23:01:00.471684+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-08T19:22:54.209751+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "brcmfmac BCM43602 WiFi failure on kernel 7.0.0-48 with Intel IOMMU enabled \u2013 DMA read faults"
+}

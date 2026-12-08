@@ -1,10 +1,10 @@
 {
   "duplicate_of": null,
   "id": 2180215,
-  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "last_seen": "2026-12-08T23:01:00.471684+00:00",
   "targets": [
     {
-      "assignee": "unassigned",
+      "assignee": "Abdur Rahman",
       "date_created": "2026-12-03T08:10:50.061652+00:00",
       "importance": "Undecided",
       "name": "linux-nvidia-tegra",

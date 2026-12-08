@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2191149,
+  "id": 2191360,
+  "last_seen": "2026-12-08T23:01:00.471684+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-08T16:06:17.229483+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Bug Report: BCM43602 Wi-Fi (brcmfmac) broken after update \u2014 commonring errors, requires intel_iommu=off"
+}

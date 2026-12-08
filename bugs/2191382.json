@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2191382,
+  "last_seen": "2026-12-08T23:01:00.471684+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-08T21:04:14.222487+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[Regression] Legion Pro 7 16IRX9H: no speaker sound on 7.0.0-48, works on 7.0.0-44"
+}

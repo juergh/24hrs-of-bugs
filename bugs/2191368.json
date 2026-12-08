@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2191368,
+  "last_seen": "2026-12-08T23:01:00.471684+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-08T18:30:10.828125+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[regression] brcmfmac BCM4350 (PCIe) Wi-Fi unusable on 7.0.0-48: \"Timeout on response for query command\" (works on 7.0.0-44)"
+}

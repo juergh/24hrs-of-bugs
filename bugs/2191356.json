@@ -1,0 +1,26 @@
+{
+  "duplicate_of": null,
+  "id": 2191356,
+  "last_seen": "2026-12-08T23:01:00.471684+00:00",
+  "targets": [
+    {
+      "assignee": "Krystian Kaniewski",
+      "date_created": "2026-12-08T15:51:42.806911+00:00",
+      "importance": "High",
+      "name": "linux-xilinx",
+      "series": "",
+      "status": "In Progress",
+      "type": "package"
+    },
+    {
+      "assignee": "Krystian Kaniewski",
+      "date_created": "2026-12-08T15:51:42.806911+00:00",
+      "importance": "High",
+      "name": "linux-xilinx",
+      "series": "noble",
+      "status": "In Progress",
+      "type": "package"
+    }
+  ],
+  "title": "Re-enable CPU frequency scaling on ZynqMP"
+}

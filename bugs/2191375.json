@@ -1,0 +1,80 @@
+{
+  "duplicate_of": null,
+  "id": 2191375,
+  "last_seen": "2026-12-08T23:01:00.471684+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-08T19:29:17.599522+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-08T19:29:26.966434+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "bionic",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-08T19:29:25.142840+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "focal",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-08T19:29:23.538477+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "jammy",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-08T19:29:21.269965+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "noble",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-08T19:29:19.726465+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "resolute",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-08T19:29:30.343434+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "trusty",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-08T19:29:28.558347+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "xenial",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "usb: usbip: missing ISO packet bounds validation in usbip_recv_iso() and usbip_pad_iso()"
+}

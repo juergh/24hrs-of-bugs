@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2191373,
+  "last_seen": "2026-12-08T23:01:00.471684+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-08T19:17:36.325094+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": " linux 7.0.0-48-generic (26.04.1 LTS, resolute): Aquantia AQC113 [1d6a:04c0] gets no netdev on the first boot after the -48 upgrade; atlantic logs \"Detect ATL2FW 1050026\" and nothing else"
+}

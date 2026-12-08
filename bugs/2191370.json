@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2191370,
+  "last_seen": "2026-12-08T23:01:00.471684+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-08T18:44:55.280032+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "brcmfmac firmware crash on BCM4364 (Mac mini 2018, T2) after upgrade from 7.0.0-44 to 7.0.0-48"
+}

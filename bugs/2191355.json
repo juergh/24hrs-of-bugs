@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2191149,
+  "id": 2191355,
+  "last_seen": "2026-12-08T23:01:00.471684+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-08T14:45:47.680111+00:00",
+      "importance": "Undecided",
+      "name": "linux-firmware-broadcom-wireless",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "WiFi broke when the kernel was ugraded from 7.0.0-44-generic to 7.0.0-48-generic"
+}

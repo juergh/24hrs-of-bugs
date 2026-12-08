@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2191396,
+  "last_seen": "2026-12-08T23:01:00.471684+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-08T23:01:07.231307+00:00",
+      "importance": "Undecided",
+      "name": "linux-gcp",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "TPU8 enablement for gce: dma-buf"
+}
