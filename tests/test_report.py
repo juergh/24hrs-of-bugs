@@ -301,6 +301,12 @@ def test_task_target_parsing():
     )
     # Source package task on a non-Ubuntu distribution is not monitored.
     assert fetch.task_target("https://api.launchpad.net/devel/debian/+source/linux") is None
+    # Archive tasks, as found on CVE tracker bugs, are not distribution tasks
+    # and must not be mistaken for series tasks.
+    esm = "https://api.launchpad.net/devel/~ubuntu-esm/+archive/ubuntu"
+    assert fetch.task_target(f"{esm}/esm/+source/linux") is None
+    assert fetch.task_target(f"{esm}/esm-infra-security/+source/linux") is None
+    assert fetch.task_target(f"{esm}/esm-infra-security/+source/linux/focal") is None
 
 
 def test_merge_targets_marks_missing_as_removed():

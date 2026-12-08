@@ -191,9 +191,14 @@ def task_target(target_link: str) -> tuple[str, str, str] | None:
     Series task:       .../ubuntu/<series>/+source/<pkg> -> (<pkg>, "package", <series>)
     Project task:      .../<project>                     -> (<project>, "project", "")
 
-    Returns None for source package tasks on non-Ubuntu distributions.
+    Returns None for source package tasks on non-Ubuntu distributions and
+    for tasks on archives (.../~<owner>/+archive/<distro>/<name>/+source/...),
+    which are not Ubuntu distribution tasks even though their path contains
+    "ubuntu" two segments before "+source".
     """
     parts = urlparse(target_link).path.strip("/").split("/")
+    if "+archive" in parts:
+        return None
     if "+source" in parts:
         i = parts.index("+source")
         if parts[i - 1] == "ubuntu":
