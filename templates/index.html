@@ -14,7 +14,10 @@
 
 {% block content %}
 <h2>Bugs opened against Ubuntu kernel targets</h2>
-<p class="k-sub">Bugs filed against Ubuntu kernel targets on Launchpad in the last 90 days &middot; data as of {{ as_of_at }}.</p>
+<p class="k-sub">Bugs filed against Ubuntu kernel targets on Launchpad in the last 90 days &middot; data as of {{ as_of_at }}
+{%- if scan %}
+ &middot; <span class="k-partial" title="The latest scan stopped early or some targets failed; their bugs are current as of {{ scan.oldest_at }} at the oldest. The next run catches up.">partial scan, {{ scan.pending }} of {{ scan.total }} targets pending</span>
+{%- endif %}.</p>
 
 {% if not rows %}
 <p class="k-empty">No bugs in the store.</p>

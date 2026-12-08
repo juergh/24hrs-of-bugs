@@ -179,6 +179,25 @@ def _counts(rows: list[dict[str, Any]], now: datetime) -> dict[str, int]:
     return counts
 
 
+def _scan_progress(store: Store, as_of: datetime) -> dict[str, Any] | None:
+    """Targets the latest run did not cover, or None after a complete run.
+
+    A target's stamp equals the latest run's start once that run scanned it
+    cleanly, so any older stamp marks a target still pending.
+    """
+    stamps = store.read_target_stamps()
+    if not stamps:
+        return None
+    pending = [stamp for stamp in stamps.values() if stamp < as_of]
+    if not pending:
+        return None
+    return {
+        "pending": len(pending),
+        "total": len(stamps),
+        "oldest_at": min(pending).strftime("%Y-%m-%d %H:%M UTC"),
+    }
+
+
 def render(store: Store, now: datetime, output_dir: str) -> None:
     bugs = list(store.all_bugs())
 
@@ -211,6 +230,7 @@ def render(store: Store, now: datetime, output_dir: str) -> None:
         lp_bug_url=LP_BUG_URL,
         as_of_at=as_of.strftime("%Y-%m-%d %H:%M UTC"),
         as_of_iso=iso(as_of),
+        scan=_scan_progress(store, as_of),
         generated_at=now.strftime("%Y-%m-%d %H:%M UTC"),
         css=css,
         js=js,

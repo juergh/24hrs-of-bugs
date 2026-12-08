@@ -161,6 +161,34 @@ def test_render_anchors_to_last_run(tmp_path):
     assert f"Generated {NOW.strftime('%Y-%m-%d %H:%M UTC')}" in page
 
 
+def _render_page(tmp_path, targets):
+    store = common.Store(str(tmp_path))
+    store.save_bug(_bug(40, _target("linux", 0)))
+    store.write_last_run(NOW, targets)
+    render.render(store, NOW, str(tmp_path))
+    return open(os.path.join(tmp_path, "index.html")).read()
+
+
+def test_render_complete_scan_has_no_partial_note(tmp_path):
+    page = _render_page(tmp_path, {"package/linux": NOW, "package/linux-aws": NOW})
+    assert "partial scan" not in page
+    assert f"data as of {NOW.strftime('%Y-%m-%d %H:%M UTC')}.</p>" in page
+
+
+def test_render_legacy_checkpoint_has_no_partial_note(tmp_path):
+    assert "partial scan" not in _render_page(tmp_path, None)
+
+
+def test_render_flags_partial_scan(tmp_path):
+    old = NOW - timedelta(days=2)
+    page = _render_page(
+        tmp_path,
+        {"package/linux": NOW, "package/linux-aws": old, "package/linux-gcp": NOW - timedelta(days=1)},
+    )
+    assert "partial scan, 2 of 3 targets pending</span>.</p>" in page
+    assert f"current as of {old.strftime('%Y-%m-%d %H:%M UTC')} at the oldest" in page
+
+
 def test_retry_gives_up(monkeypatch):
     monkeypatch.setattr(fetch.time, "sleep", lambda *_: None)
     calls = {"n": 0}

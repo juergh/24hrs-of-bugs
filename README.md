@@ -71,8 +71,11 @@ refreshed report and state, and pushes `main` back to the Forgejo repository.
 Renders a single `index.html` purely from the JSON store, containing every
 bug in the store (i.e. opened within the 90-day retention window; windows
 are cumulative: 24h ⊆ 7d ⊆ 30d ⊆ 90d). The 24-hour/7-day/30-day/90-day
-windows are client-side date-range presets anchored to the page's
-generation time; a custom From/To range is also available.
+windows are client-side date-range presets anchored to `last_run` (the
+"data as of" time); a custom From/To range is also available. When the
+latest run did not cover every target (it stopped early or some targets
+failed), the subtitle flags a partial scan with the number of targets still
+pending.
 
 The store holds raw per-task facts only; the renderer derives the display:
 
