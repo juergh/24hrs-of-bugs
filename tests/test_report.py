@@ -494,7 +494,7 @@ def test_permanent_bug_error_does_not_block_last_run(tmp_path):
     scanner.run()
     assert scanner.failures == 0
     assert scanner.skipped == 1
-    assert store.read_last_run() == NOW
+    assert store.read_target_stamps() == {"package/linux": NOW}
 
 
 def test_permanent_target_error_still_blocks_last_run(tmp_path):
@@ -514,7 +514,100 @@ def test_permanent_target_error_still_blocks_last_run(tmp_path):
 
     scanner.run()
     assert scanner.failures == 1
-    assert store.read_last_run() == NOW - timedelta(days=1)
+    assert store.read_target_stamps() == {"package/linux": NOW - timedelta(days=1)}
+
+
+def _checkpoint_scanner(store, *names, fail=()):
+    """A scanner over package targets whose scan_target only records calls."""
+    from types import SimpleNamespace
+
+    scanner = _scanner(store)
+    scanner.args = SimpleNamespace(seed_days=90, fudge_minutes=15)
+    scanner._targets = [SimpleNamespace(name=n, type="package") for n in names]
+    scanner.calls = []
+
+    def scan_target(name, type_, since):
+        scanner.calls.append((name, since))
+        if name in fail:
+            raise fetch.RetryExhausted(f"{name}: down")
+
+    scanner.scan_target = scan_target
+    return scanner
+
+
+def test_checkpoint_roundtrip(tmp_path):
+    store = common.Store(str(tmp_path))
+    assert store.read_target_stamps() is None
+    store.write_last_run(NOW, {"package/linux": NOW - timedelta(hours=1)})
+    assert store.read_last_run() == NOW
+    assert store.read_target_stamps() == {"package/linux": NOW - timedelta(hours=1)}
+
+
+def test_checkpoint_seeds_every_target_without_one(tmp_path):
+    store = common.Store(str(tmp_path))
+    scanner = _checkpoint_scanner(store, "linux", "linux-aws")
+    scanner.run()
+    assert scanner.calls == [("linux", NOW - timedelta(days=90)), ("linux-aws", NOW - timedelta(days=90))]
+    assert store.read_last_run() == NOW
+    assert store.read_target_stamps() == {"package/linux": NOW, "package/linux-aws": NOW}
+
+
+def test_checkpoint_migrates_legacy_stamp(tmp_path):
+    store = common.Store(str(tmp_path))
+    legacy = NOW - timedelta(days=5)
+    store.write_last_run(legacy)
+    scanner = _checkpoint_scanner(store, "linux", "linux-aws", fail={"linux-aws"})
+    scanner.run()
+    since = legacy - timedelta(minutes=15)
+    assert scanner.calls == [("linux", since), ("linux-aws", since)]
+    # The failed target keeps the legacy stamp rather than being forgotten,
+    # which would re-seed it with 90 days of history.
+    assert store.read_target_stamps() == {"package/linux": NOW, "package/linux-aws": legacy}
+    assert store.read_last_run() == NOW
+
+
+def test_checkpoint_failed_target_keeps_stamp_others_advance(tmp_path):
+    store = common.Store(str(tmp_path))
+    old = NOW - timedelta(days=2)
+    store.write_last_run(old, {"package/linux": old, "package/linux-aws": old})
+    scanner = _checkpoint_scanner(store, "linux", "linux-aws", fail={"linux"})
+    scanner.run()
+    assert scanner.failures == 1
+    assert store.read_target_stamps() == {"package/linux": old, "package/linux-aws": NOW}
+    # last_run always records the latest run, complete or not.
+    assert store.read_last_run() == NOW
+
+
+def test_checkpoint_scans_oldest_first_with_own_window(tmp_path):
+    store = common.Store(str(tmp_path))
+    recent, stale = NOW - timedelta(hours=1), NOW - timedelta(days=3)
+    store.write_last_run(recent, {"package/linux": recent, "package/linux-aws": stale})
+    scanner = _checkpoint_scanner(store, "linux", "linux-aws", "linux-gcp")
+    scanner.run()
+    fudge = timedelta(minutes=15)
+    # The unseen target needs the full history, so it is the oldest of all.
+    assert scanner.calls == [
+        ("linux-gcp", NOW - timedelta(days=90)),
+        ("linux-aws", stale - fudge),
+        ("linux", recent - fudge),
+    ]
+
+
+def test_checkpoint_drops_retired_targets(tmp_path):
+    store = common.Store(str(tmp_path))
+    old = NOW - timedelta(days=1)
+    store.write_last_run(old, {"package/linux": old, "package/linux-retired": old})
+    _checkpoint_scanner(store, "linux").run()
+    assert store.read_target_stamps() == {"package/linux": NOW}
+
+
+def test_checkpoint_untouched_without_targets(tmp_path):
+    store = common.Store(str(tmp_path))
+    old = NOW - timedelta(days=1)
+    store.write_last_run(old, {"package/linux": old})
+    _checkpoint_scanner(store).run()
+    assert store.read_last_run() == old
+    assert store.read_target_stamps() == {"package/linux": old}
 
 
 def test_brief_shared_values():

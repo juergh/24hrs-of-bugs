@@ -32,7 +32,7 @@ except ImportError:  # pragma: no cover - lazr always ships with launchpadlib
 
 from cktools_data import KernelTargets
 
-from common import CLOSED_STATUSES, FUDGE_MINUTES, RETENTION_DAYS, Store, iso, parse_iso
+from common import CLOSED_STATUSES, FUDGE_MINUTES, RETENTION_DAYS, Store, iso, parse_iso, target_key
 
 log = logging.getLogger("fetch-bugs")
 
@@ -361,7 +361,7 @@ class Scanner:
 
             # Isolate per-bug failures: one poisonous bug must not abort the
             # rest of the target's scan. Transient failures still count, so
-            # the last-run stamp is not advanced and the next run re-covers
+            # the target's stamp is not advanced and the next run re-covers
             # the window. Permanent client errors (e.g. 401 on a private
             # bug) would fail identically on every run and stall the stamp
             # forever, so they are skipped instead.
@@ -458,39 +458,77 @@ class Scanner:
     def run(self) -> None:
         """Scan all kernel targets and update the store.
 
-        Self-healing: the last-run stamp is advanced only when every target
-        scanned successfully, so a partial failure is re-covered on the next
-        run (the fudge factor absorbs the overlap).
+        Self-healing: each target has its own scan stamp, advanced only when
+        that target scanned without failures, so a failed or unreached target
+        is re-covered on the next run (the fudge factor absorbs the overlap).
+        Targets are scanned oldest stamp first, so every run makes progress
+        on the backlog.
         """
-        last_run = self.store.read_last_run()
-        if last_run is None:
-            since = self.now - timedelta(days=self.args.seed_days)
-            log.info("II: No last-run stamp; seeding from %s", iso(since))
-        else:
-            since = last_run - timedelta(minutes=self.args.fudge_minutes)
-            log.info("II: Incremental scan since %s (last run %s)", iso(since), iso(last_run))
-
         targets = sorted({(t.name, t.type) for t in self._targets})
-        log.info("II: Scanning %d targets", len(targets))
+        if not targets:
+            log.error("EE: No kernel targets to scan; leaving the checkpoint untouched")
+            return
+
+        stamps = self._initial_stamps(targets)
+        seed = self.now - timedelta(days=self.args.seed_days)
+        fudge = timedelta(minutes=self.args.fudge_minutes)
+
+        def since_for(name: str, type_: str) -> datetime:
+            stamp = stamps.get(target_key(name, type_))
+            return seed if stamp is None else stamp - fudge
+
+        targets.sort(key=lambda t: (since_for(*t), t))
+        log.info(
+            "II: Scanning %d targets (%d unseen, oldest since %s)",
+            len(targets),
+            sum(1 for t in targets if target_key(*t) not in stamps),
+            iso(since_for(*targets[0])),
+        )
+
+        pending = 0
         for name, type_ in targets:
+            failures = self.failures
             try:
-                self.scan_target(name, type_, since)
+                self.scan_target(name, type_, since_for(name, type_))
             except RetryExhausted as exc:
                 self.failures += 1
                 log.warning("WW: Target %s (%s) failed: %s", name, type_, exc)
             except (LazrHTTPError, UrllibHTTPError) as exc:
                 self.failures += 1
-                log.warning("WW: Target %s (%s) failed: %s", name, type_, exc)
+                log.warning("WW: Target %s (%s) failed: %s", name, type_, _http_summary(exc))
+            if self.failures == failures:
+                stamps[target_key(name, type_)] = self.now
+            else:
+                pending += 1
 
         self.prune()
 
         if self.skipped:
             log.warning("WW: %d bug(s) skipped due to permanent errors", self.skipped)
-        if self.failures:
-            log.warning("WW: %d failure(s); NOT advancing last-run stamp", self.failures)
-        else:
-            self.store.write_last_run(self.now)
-            log.info("II: Advanced last-run stamp to %s", iso(self.now))
+        if pending:
+            log.warning("WW: %d failure(s); %d target(s) keep their previous stamp", self.failures, pending)
+
+        # Stamps of targets no longer monitored are dropped.
+        current = {target_key(*t) for t in targets}
+        self.store.write_last_run(self.now, {k: v for k, v in stamps.items() if k in current})
+        log.info("II: Wrote checkpoint at %s", iso(self.now))
+
+    def _initial_stamps(self, targets: list[tuple[str, str]]) -> dict[str, datetime]:
+        """The per-target scan stamps to resume from.
+
+        A legacy checkpoint (a global last-run stamp only) means every target
+        was scanned up to that stamp. Targets without a stamp are new and are
+        seeded with the full history.
+        """
+        stamps = self.store.read_target_stamps()
+        if stamps is not None:
+            return stamps
+        last_run = self.store.read_last_run()
+        if last_run is None:
+            log.info("II: No checkpoint; seeding every target")
+            return {}
+        log.info("II: Migrating legacy checkpoint %s to per-target stamps", iso(last_run))
+        return {target_key(*t): last_run for t in targets}
 
     def prune(self) -> None:
         cutoff = self.now - timedelta(days=RETENTION_DAYS)
@@ -520,13 +558,13 @@ def main() -> None:
         "--seed-days",
         type=int,
         default=RETENTION_DAYS,
-        help="History to ingest on the first run (no last-run stamp).",
+        help="History to ingest for a target without a scan stamp.",
     )
     parser.add_argument(
         "--fudge-minutes",
         type=int,
         default=FUDGE_MINUTES,
-        help="Overlap subtracted from the last-run timestamp on incremental runs.",
+        help="Overlap subtracted from each target's scan stamp on incremental runs.",
     )
     parser.add_argument("--datetime", help="Treat this UTC 'YYYY-MM-DD HH:MM' as 'now' (for testing).")
     args = parser.parse_args()

@@ -30,6 +30,11 @@ FUDGE_MINUTES: int = 15
 CLOSED_STATUSES: tuple[str, ...] = ("Invalid", "Won't Fix", "Expired", "Opinion", "Fix Released", "Removed")
 
 
+def target_key(name: str, type_: str) -> str:
+    """The key of a scan target in the last-run.json checkpoint."""
+    return f"{type_}/{name}"
+
+
 def iso(dt: datetime) -> str:
     """Serialise a datetime as a UTC ISO-8601 string."""
     return dt.astimezone(UTC).isoformat()
@@ -76,18 +81,53 @@ class Store:
         self.last_run_path = os.path.join(root, "last-run.json")
         os.makedirs(self.bugs_dir, exist_ok=True)
 
-    def read_last_run(self) -> datetime | None:
+    # last-run.json holds the scan checkpoint:
+    #
+    #     {
+    #       "last_run": "<utc iso>",
+    #       "targets": {"<type>/<name>": "<utc iso>", ...}
+    #     }
+    #
+    # "last_run" is when the latest run started, complete or partial; it is
+    # the "data as of" anchor for the renderer. Each "targets" entry is when
+    # the last run that scanned that target without failures started, and is
+    # where the next scan of that target resumes. Legacy files have no
+    # "targets" map; their "last_run" then applies to every target.
+    def _read_state(self) -> dict[str, Any]:
         try:
             with open(self.last_run_path) as fh:
-                return parse_iso(json.load(fh)["last_run"])
-        except (FileNotFoundError, KeyError, ValueError):
+                state = json.load(fh)
+        except (FileNotFoundError, ValueError):
+            return {}
+        return state if isinstance(state, dict) else {}
+
+    def read_last_run(self) -> datetime | None:
+        try:
+            return parse_iso(self._read_state()["last_run"])
+        except (KeyError, TypeError, ValueError):
             return None
 
-    def write_last_run(self, when: datetime) -> None:
-        """Write the last-run stamp, atomically (tmp file + rename)."""
+    def read_target_stamps(self) -> dict[str, datetime] | None:
+        """Per-target scan stamps, or None for a legacy or missing checkpoint."""
+        targets = self._read_state().get("targets")
+        if not isinstance(targets, dict):
+            return None
+        stamps = {}
+        for key, value in targets.items():
+            try:
+                stamps[key] = parse_iso(value)
+            except (TypeError, ValueError):
+                continue
+        return stamps
+
+    def write_last_run(self, when: datetime, targets: dict[str, datetime] | None = None) -> None:
+        """Write the scan checkpoint, atomically (tmp file + rename)."""
+        state: dict[str, Any] = {"last_run": iso(when)}
+        if targets is not None:
+            state["targets"] = {key: iso(targets[key]) for key in sorted(targets)}
         tmp = self.last_run_path + ".tmp"
         with open(tmp, "w") as fh:
-            json.dump({"last_run": iso(when)}, fh, indent=2)
+            json.dump(state, fh, indent=2)
             fh.write("\n")
         os.replace(tmp, self.last_run_path)
 

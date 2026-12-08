@@ -31,12 +31,14 @@ refreshed report and state, and pushes `main` back to the Forgejo repository.
 
 ### Fetcher (`fetch-bugs.py`)
 
-1. Read `last-run.json`. If it is missing, seed the store from
-   `now - 90 days`; otherwise scan incrementally from
-   `last_run - 15 minutes` (the fudge factor absorbs clock skew and
-   Launchpad's eventual consistency).
-2. For every unique kernel target (`KernelTargets.all`), run
-   `searchTasks(status=..., modified_since=since, omit_duplicates=False)`
+1. Read the per-target scan stamps from `last-run.json`. Each target is
+   scanned incrementally from its own `stamp - 15 minutes` (the fudge factor
+   absorbs clock skew and Launchpad's eventual consistency); a target without
+   a stamp (first run, or newly monitored) is seeded from `now - 90 days`.
+   A legacy file with only a global `last_run` applies that stamp to every
+   target.
+2. For every unique kernel target (`KernelTargets.all`), oldest stamp first,
+   run `searchTasks(status=..., modified_since=since, omit_duplicates=False)`
    with retries. Each bug found is reconciled once per run, no matter how
    many targets it was found through.
 3. Reconcile one JSON file per bug, keyed by bug id: the bug's full
@@ -54,8 +56,10 @@ refreshed report and state, and pushes `main` back to the Forgejo repository.
 7. Skip bugs that fail with a permanent HTTP client error (4xx other than 429,
    e.g. a private bug an anonymous session cannot read); re-scanning would
    fail identically, so they are logged but do not count as failures.
-8. Advance `last-run.json` **only if every target scanned successfully**, so a
-   partial failure is recovered on the next run.
+8. Advance a target's stamp **only if that target scanned without failures**,
+   so a partial failure is recovered on the next run without holding back the
+   other targets. `last_run` always records the start of the latest run and is
+   the "data as of" time of the report.
 
 ### Renderer (`render-html.py`)
 
@@ -101,7 +105,7 @@ uv run ruff format --check
 - `--state-dir DIR` — directory for the store (`bugs/`, `last-run.json`).
 - `--credentials-file FILE` — Launchpad credentials; required for tagging.
 - `--no-tag` — never tag bugs even with credentials.
-- `--seed-days N` / `--fudge-minutes N` — tune the first-run and overlap windows.
+- `--seed-days N` / `--fudge-minutes N` — tune the seed (targets without a stamp) and overlap windows.
 - `--datetime 'YYYY-MM-DD HH:MM'` — treat a fixed UTC time as "now" (testing).
 
 `render-html.py` options:
