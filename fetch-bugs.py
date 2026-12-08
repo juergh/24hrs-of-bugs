@@ -31,6 +31,7 @@ except ImportError:  # pragma: no cover - lazr always ships with launchpadlib
     LazrServerError = ()
 
 from cktools_data import KernelTargets
+
 from common import CLOSED_STATUSES, FUDGE_MINUTES, RETENTION_DAYS, Store, iso, parse_iso
 
 log = logging.getLogger("fetch-bugs")
