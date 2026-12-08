@@ -19,7 +19,7 @@ The tooling is split into two scripts plus a shared module:
 ## Branches
 
 - **`tools`** (this branch) — the tooling: `fetch-bugs.py`, `render-html.py`,
-  `common.py`, and `requirements.txt`.
+  `common.py`, and the uv project files (`pyproject.toml`, `uv.lock`).
 - **`main`** — the generated output and persistent state: `index.html`,
   `last-run.json`, `bugs/<id>.json`, and the Forgejo workflow.
 
@@ -76,15 +76,21 @@ The store holds raw per-task facts only; the renderer derives the display:
 ## Usage
 
 ```sh
-export PIP_EXTRA_INDEX_URL="https://token:<TOKEN>@kernel.ubuntu.com/forgejo/api/packages/kernel/pypi/simple/"
-pip install -r requirements.txt
+uv auth login https://kernel.ubuntu.com/forgejo/ --username <forgejo-user>
+uv sync
 
 # Fetch new bugs into the store, then render the HTML alongside it
-./fetch-bugs.py  --state-dir /path/to/main-checkout
-./render-html.py --output    /path/to/main-checkout
+uv run ./fetch-bugs.py  --state-dir /path/to/main-checkout
+uv run ./render-html.py --output    /path/to/main-checkout
 
 # Re-render only, no Launchpad access
-./render-html.py --output /path/to/main-checkout
+uv run ./render-html.py --output /path/to/main-checkout
+
+# Tests and static checks
+uv run pytest
+uv run mypy
+uv run ruff check
+uv run ruff format --check
 ```
 
 `fetch-bugs.py` options:
@@ -106,5 +112,5 @@ pip install -r requirements.txt
 - Status fields are a snapshot from when a bug was last seen by a scan.
   Incremental runs refresh recently-modified bugs, but a bug untouched since
   ingest keeps its last-seen status.
-- `cktools-data` is hosted on the kernel Forgejo package registry; see
-  Usage above for the required extra index URL.
+- `cktools-data` is hosted on the kernel Forgejo package registry; log in
+  with a Forgejo access token as shown in Usage above.

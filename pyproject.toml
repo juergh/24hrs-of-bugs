@@ -18,7 +18,8 @@ dev = [
 [tool.uv]
 package = false
 
-# Authenticate with UV_INDEX_KERNEL_USERNAME=token and UV_INDEX_KERNEL_PASSWORD=<TOKEN>.
+# Authenticate locally with 'uv auth login https://kernel.ubuntu.com/forgejo/'; CI sets
+# UV_INDEX_KERNEL_USERNAME and UV_INDEX_KERNEL_PASSWORD instead.
 [[tool.uv.index]]
 name = "kernel"
 url = "https://kernel.ubuntu.com/forgejo/api/packages/kernel/pypi/simple/"
