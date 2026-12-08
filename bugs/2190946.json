@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2190946,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-06T10:34:26.001549+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Internal audio missing on Intel 5 Series HDA [8086:3b56]: CORB reset timeout, regression from 4d4c10f763d7, fixed upstream by f043083843ca"
+}

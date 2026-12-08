@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2191149,
+  "id": 2191070,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-07T14:51:26.555596+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Regression between kernels 7.0.0-44 and 7.0.0-48 on MacBookPro12,1."
+}

@@ -1,0 +1,116 @@
+{
+  "duplicate_of": null,
+  "id": 2187708,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T20:50:21.752521+00:00",
+      "importance": "Medium",
+      "name": "bluez-firmware",
+      "series": "",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T20:50:21.752521+00:00",
+      "importance": "Medium",
+      "name": "bluez-firmware",
+      "series": "jammy",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T20:50:21.752521+00:00",
+      "importance": "Medium",
+      "name": "bluez-firmware",
+      "series": "kinetic",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T20:50:21.752521+00:00",
+      "importance": "Medium",
+      "name": "bluez-firmware",
+      "series": "lunar",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T20:50:21.752521+00:00",
+      "importance": "Medium",
+      "name": "bluez-firmware",
+      "series": "mantic",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T20:50:21.752521+00:00",
+      "importance": "Medium",
+      "name": "bluez-firmware",
+      "series": "noble",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T20:50:21.752521+00:00",
+      "importance": "Medium",
+      "name": "bluez-firmware",
+      "series": "oracular",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T20:50:21.752521+00:00",
+      "importance": "Medium",
+      "name": "bluez-firmware",
+      "series": "plucky",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T20:50:21.752521+00:00",
+      "importance": "Medium",
+      "name": "bluez-firmware",
+      "series": "questing",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T20:50:21.752521+00:00",
+      "importance": "Medium",
+      "name": "bluez-firmware",
+      "series": "resolute",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T20:50:21.752521+00:00",
+      "importance": "Medium",
+      "name": "bluez-firmware",
+      "series": "stonking",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T20:50:21.752521+00:00",
+      "importance": "Medium",
+      "name": "bluez-firmware",
+      "series": "tenacious",
+      "status": "Invalid",
+      "type": "package"
+    }
+  ],
+  "title": "CVE-2020-10370"
+}

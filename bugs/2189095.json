@@ -1,0 +1,26 @@
+{
+  "duplicate_of": null,
+  "id": 2189095,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "Maizi Liao",
+      "date_created": "2026-12-03T23:02:11.611728+00:00",
+      "importance": "Undecided",
+      "name": "linux-hwe-7.0",
+      "series": "",
+      "status": "In Progress",
+      "type": "package"
+    },
+    {
+      "assignee": "Maizi Liao",
+      "date_created": "2026-12-03T23:07:15.823787+00:00",
+      "importance": "Undecided",
+      "name": "linux-hwe-7.0",
+      "series": "noble",
+      "status": "In Progress",
+      "type": "package"
+    }
+  ],
+  "title": "XDP attach fails on mlx5 VF with 64 KB pages and rx_striding_rq enabled"
+}

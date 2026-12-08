@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2190966,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-06T16:51:57.136844+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "ntfs3: mount fails with ENOENT on NTFS volume whose $MFT:$BITMAP is split into an extension record (fixed upstream, please backport to 7.0)"
+}

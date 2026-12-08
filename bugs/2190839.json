@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2190839,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-04T14:38:36.200409+00:00",
+      "importance": "Undecided",
+      "name": "linux-qcom",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "FastRPC: IOVA allocation fails for buffers larger than 2 GiB within a 32-bit DMA aperture"
+}

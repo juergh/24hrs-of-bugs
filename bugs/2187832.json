@@ -1,0 +1,179 @@
+{
+  "duplicate_of": null,
+  "id": 2187832,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T21:03:02.248075+00:00",
+      "importance": "Medium",
+      "name": "linux-firmware",
+      "series": "",
+      "status": "Deferred",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T21:03:02.248075+00:00",
+      "importance": "Medium",
+      "name": "linux-firmware",
+      "series": "bionic",
+      "status": "Won't Fix",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T21:03:02.248075+00:00",
+      "importance": "Medium",
+      "name": "linux-firmware",
+      "series": "focal",
+      "status": "Won't Fix",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T21:03:02.248075+00:00",
+      "importance": "Medium",
+      "name": "linux-firmware",
+      "series": "groovy",
+      "status": "Won't Fix",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T21:03:02.248075+00:00",
+      "importance": "Medium",
+      "name": "linux-firmware",
+      "series": "hirsute",
+      "status": "Won't Fix",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T21:03:02.248075+00:00",
+      "importance": "Medium",
+      "name": "linux-firmware",
+      "series": "impish",
+      "status": "Won't Fix",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T21:03:02.248075+00:00",
+      "importance": "Medium",
+      "name": "linux-firmware",
+      "series": "jammy",
+      "status": "Deferred",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T21:03:02.248075+00:00",
+      "importance": "Medium",
+      "name": "linux-firmware",
+      "series": "kinetic",
+      "status": "Won't Fix",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T21:03:02.248075+00:00",
+      "importance": "Medium",
+      "name": "linux-firmware",
+      "series": "lunar",
+      "status": "Won't Fix",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T21:03:02.248075+00:00",
+      "importance": "Medium",
+      "name": "linux-firmware",
+      "series": "mantic",
+      "status": "Won't Fix",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T21:03:02.248075+00:00",
+      "importance": "Medium",
+      "name": "linux-firmware",
+      "series": "noble",
+      "status": "Deferred",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T21:03:02.248075+00:00",
+      "importance": "Medium",
+      "name": "linux-firmware",
+      "series": "oracular",
+      "status": "Won't Fix",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T21:03:02.248075+00:00",
+      "importance": "Medium",
+      "name": "linux-firmware",
+      "series": "plucky",
+      "status": "Won't Fix",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T21:03:02.248075+00:00",
+      "importance": "Medium",
+      "name": "linux-firmware",
+      "series": "questing",
+      "status": "Won't Fix",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T21:03:02.248075+00:00",
+      "importance": "Medium",
+      "name": "linux-firmware",
+      "series": "resolute",
+      "status": "Deferred",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T21:03:02.248075+00:00",
+      "importance": "Medium",
+      "name": "linux-firmware",
+      "series": "stonking",
+      "status": "Deferred",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T21:03:02.248075+00:00",
+      "importance": "Medium",
+      "name": "linux-firmware",
+      "series": "tenacious",
+      "status": "Deferred",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T21:03:02.248075+00:00",
+      "importance": "Medium",
+      "name": "linux-firmware",
+      "series": "trusty",
+      "status": "Won't Fix",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T21:03:02.248075+00:00",
+      "importance": "Medium",
+      "name": "linux-firmware",
+      "series": "xenial",
+      "status": "Won't Fix",
+      "type": "package"
+    }
+  ],
+  "title": "CVE-2020-12317"
+}

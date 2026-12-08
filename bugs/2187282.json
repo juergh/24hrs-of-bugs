@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2187282,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "Canonical Kernel Team",
+      "date_created": "2026-12-03T19:58:32.540533+00:00",
+      "importance": "Medium",
+      "name": "linux",
+      "series": "",
+      "status": "Triaged",
+      "type": "package"
+    }
+  ],
+  "title": "[SRU] Backport \"drm/amdkfd: workaround 100% gpu usage issue for gfx11\" (590e26626106) to the 26.04 7.0 kernel"
+}

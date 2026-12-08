@@ -1,0 +1,26 @@
+{
+  "duplicate_of": null,
+  "id": 2190887,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-05T07:48:25.783828+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "Canonical Kernel Team",
+      "date_created": "2026-12-08T13:15:23.610651+00:00",
+      "importance": "Medium",
+      "name": "linux",
+      "series": "jammy",
+      "status": "Triaged",
+      "type": "package"
+    }
+  ],
+  "title": "Forcing one livepatch transition leaves every other livepatch module unremovable (missing upstream 2957308343fa)"
+}

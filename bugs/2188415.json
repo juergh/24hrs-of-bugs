@@ -1,0 +1,26 @@
+{
+  "duplicate_of": null,
+  "id": 2188415,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "Krystian Kaniewski",
+      "date_created": "2026-12-03T21:55:18.819416+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "Confirmed",
+      "type": "package"
+    },
+    {
+      "assignee": "Krystian Kaniewski",
+      "date_created": "2026-12-07T16:25:00.153217+00:00",
+      "importance": "High",
+      "name": "linux",
+      "series": "resolute",
+      "status": "In Progress",
+      "type": "package"
+    }
+  ],
+  "title": "linux 7.0.0-44-generic (HWE 24.04): ata1 \"host bus error\" on WRITE FPDMA QUEUED, hard resetting link, ext4 I/O errors on MacBookPro11,4; 6.14.0-37 is fine"
+}

@@ -1,0 +1,26 @@
+{
+  "duplicate_of": null,
+  "id": 2190923,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-05T20:42:08.642156+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "Canonical Kernel Team",
+      "date_created": "2026-12-08T13:19:54.190700+00:00",
+      "importance": "Medium",
+      "name": "linux",
+      "series": "resolute",
+      "status": "Triaged",
+      "type": "package"
+    }
+  ],
+  "title": "iwlwifi: Intel BE200 (8086:272b) dead after s2idle resume on MSI Stealth 16 AI Studio A1VFG, fixed by disabling D3cold"
+}

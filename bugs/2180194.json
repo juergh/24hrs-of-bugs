@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2180194,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "Benjamin Wheeler",
+      "date_created": "2026-12-03T04:00:32.947281+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "LMS (Leighton-Micali Signature)/RSA verification support on AMD GEN6+ platforms"
+}

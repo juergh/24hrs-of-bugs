@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2190872,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-04T22:39:37.400981+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Ubuntu kernel: HP OMEN MAX 16-ah1xxx (board 8E9A) \u2014 no hp-wmi platform_profile, GPU TGP capped at ~110 W"
+}

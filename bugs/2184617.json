@@ -1,0 +1,26 @@
+{
+  "duplicate_of": null,
+  "id": 2184617,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T15:13:40.608712+00:00",
+      "importance": "Undecided",
+      "name": "linux-firmware",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "Canonical Kernel Team",
+      "date_created": "2026-12-08T09:32:11.597852+00:00",
+      "importance": "Medium",
+      "name": "linux-firmware",
+      "series": "stonking",
+      "status": "Triaged",
+      "type": "package"
+    }
+  ],
+  "title": "no sound on left woofer on hp elite x360 1040 gen11"
+}

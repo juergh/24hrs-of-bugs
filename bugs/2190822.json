@@ -1,0 +1,26 @@
+{
+  "duplicate_of": null,
+  "id": 2190822,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-04T11:48:45.192106+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-04T14:27:01.147352+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "resolute",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "resolute/linux: kmemleak tests failing with CONFIG_DEBUG_KMEMLEAK"
+}

@@ -1,0 +1,71 @@
+{
+  "duplicate_of": null,
+  "id": 2178418,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "Cengiz Can",
+      "date_created": "2026-11-30T10:45:30.457231+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "Cengiz Can",
+      "date_created": "2026-11-30T10:46:37.629254+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "bionic",
+      "status": "Fix Committed",
+      "type": "package"
+    },
+    {
+      "assignee": "Grigory Rechistov",
+      "date_created": "2026-11-30T10:46:37.629254+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "focal",
+      "status": "Fix Committed",
+      "type": "package"
+    },
+    {
+      "assignee": "Cengiz Can",
+      "date_created": "2026-11-30T10:46:37.629254+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "jammy",
+      "status": "Fix Released",
+      "type": "package"
+    },
+    {
+      "assignee": "Cengiz Can",
+      "date_created": "2026-11-30T10:46:37.629254+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "noble",
+      "status": "Fix Released",
+      "type": "package"
+    },
+    {
+      "assignee": "Grigory Rechistov",
+      "date_created": "2026-11-30T10:46:37.629254+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "resolute",
+      "status": "Fix Released",
+      "type": "package"
+    },
+    {
+      "assignee": "Cengiz Can",
+      "date_created": "2026-11-30T10:46:37.629254+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "stonking",
+      "status": "Fix Released",
+      "type": "package"
+    }
+  ],
+  "title": "Multiple security fixes in KVM (x86, arm64 vGIC/ITS), x86/fpu, and XArray/filemap"
+}

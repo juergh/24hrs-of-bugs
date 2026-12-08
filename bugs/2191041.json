@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2191041,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-07T12:08:05.732160+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "noble 6.8.0-151-generic: Oops in lru_add_fn+0xe4 (NULL write, RIP mid-instruction), then soft lockups / RCU stalls on Hyper-V guest; 6.8.0-147 unaffected"
+}

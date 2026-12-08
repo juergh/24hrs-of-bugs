@@ -1,0 +1,26 @@
+{
+  "duplicate_of": null,
+  "id": 2190794,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-04T03:06:57.827896+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "Vinicius Peixoto",
+      "date_created": "2026-12-04T03:07:12.447158+00:00",
+      "importance": "Medium",
+      "name": "linux",
+      "series": "jammy",
+      "status": "In Progress",
+      "type": "package"
+    }
+  ],
+  "title": "Jammy update: v5.15.227 upstream stable release"
+}

@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2190835,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-04T14:11:33.236338+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "No analog audio output (speakers/headphones) on ThinkPad P14s Gen 7 (21XJ, Panther Lake, RT722)"
+}

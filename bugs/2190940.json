@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2190940,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-06T06:41:18.101505+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "ASM4242 PCIe bridge fails to resume from D3cold on MSI X870E with Ryzen 9950X3D"
+}

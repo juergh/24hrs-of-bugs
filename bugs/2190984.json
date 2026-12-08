@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2190984,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-07T01:40:45.538928+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "ASUS UX564EH: ELAN1206 touchpad stops working after IRQ 28 is disabled"
+}

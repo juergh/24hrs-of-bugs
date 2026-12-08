@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2191188,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-08T04:33:56.547720+00:00",
+      "importance": "Undecided",
+      "name": "linux-firmware-intel-wireless",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "AX211 (8087:0033) BT firmware ibt-0093-0041 41-7.26 halves A2DP throughput mid-stream; regression from 149-7.25"
+}

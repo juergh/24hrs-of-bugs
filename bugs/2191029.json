@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2191029,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-07T11:51:42.564771+00:00",
+      "importance": "Undecided",
+      "name": "linux-hwe-6.8",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[Jammy HWE regression] i915 NULL pointer dereference in unregister_framebuffer on 6.8.0-149 after DisplayPort MST discovery failure"
+}

@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2190980,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-07T00:52:59.339615+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Intel xHCI 8086:7ec0 fails S3 resume with USBSTS 0x401 on ASUS ProArt Z890-CREATOR WIFI across Linux 7.0 kernels"
+}

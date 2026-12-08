@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2190818,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-04T10:18:09.432612+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "resolute 7.0.0-41 and later: partial backport of \"drm/pagemap: Prevent double migration of device pages\" makes xe SVM free a tagged zdd pointer (GPF in drm_pagemap_zdd_destroy)"
+}

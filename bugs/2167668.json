@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2167668,
-  "last_seen": "2026-11-22T09:16:46.343320+00:00",
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -9,7 +9,7 @@
       "importance": "Undecided",
       "name": "linux-firmware-amd-graphics",
       "series": "",
-      "status": "In Progress",
+      "status": "Fix Released",
       "type": "package"
     },
     {

@@ -1,0 +1,26 @@
+{
+  "duplicate_of": null,
+  "id": 2190834,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-04T13:57:48.344033+00:00",
+      "importance": "Undecided",
+      "name": "linux-nvidia-7.3",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-04T13:58:08.571416+00:00",
+      "importance": "Undecided",
+      "name": "linux-nvidia-bos",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[linux-nvidia-bos]: CXL event tracing WARNs on valid General Media and DRAM event types"
+}

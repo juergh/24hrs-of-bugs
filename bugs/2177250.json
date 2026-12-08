@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2177250,
-  "last_seen": "2026-11-28T23:00:47.235466+00:00",
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -13,7 +13,7 @@
       "type": "package"
     },
     {
-      "assignee": "unassigned",
+      "assignee": "Chris Chiu",
       "date_created": "2026-11-27T01:52:35.207229+00:00",
       "importance": "Undecided",
       "name": "linux",
@@ -22,7 +22,7 @@
       "type": "package"
     },
     {
-      "assignee": "unassigned",
+      "assignee": "Chris Chiu",
       "date_created": "2026-11-27T01:52:35.207229+00:00",
       "importance": "Undecided",
       "name": "linux",

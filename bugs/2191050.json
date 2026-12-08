@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2191050,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-07T13:06:25.804447+00:00",
+      "importance": "Undecided",
+      "name": "canonical-kernel-snaps",
+      "series": "",
+      "status": "New",
+      "type": "project"
+    }
+  ],
+  "title": "NVIDIA device nodes are not created before the first GPU workload"
+}

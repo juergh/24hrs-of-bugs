@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2191337,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-08T12:05:58.968480+00:00",
+      "importance": "Undecided",
+      "name": "linux-oem-7.3",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "No audio LED/mute fixups on new HP systems with Realtek ALC3247/ALC3315 HDA codec"
+}

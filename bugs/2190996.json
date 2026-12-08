@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2190996,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-07T06:36:33.491828+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "Confirmed",
+      "type": "package"
+    }
+  ],
+  "title": "Wi-Fi fails on Broadcom BCM4356 (brcmfmac) after update to kernel 7.0.0-48 (worked in 7.0.0-44)"
+}

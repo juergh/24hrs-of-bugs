@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2190967,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-06T17:01:07.828836+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "7.0.0-42 and 7.0.0-44: QEMU guest on zram with cache=none reads corrupted data (GRUB \"alloc magic is broken\"); 7.0.0-38 works"
+}

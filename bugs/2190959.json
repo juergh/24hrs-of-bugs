@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2190959,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-06T15:11:33.007290+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Arrow Lake-H s2idle draws ~3.5 W until USB and Thunderbolt wakes are disabled (HP EliteBook 8 G1i, Ultra 7 265H)"
+}

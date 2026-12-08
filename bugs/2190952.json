@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2190952,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-06T13:15:43.914338+00:00",
+      "importance": "Undecided",
+      "name": "linux-hwe-5.15",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[Focal HWE 5.15] CS8409 headphone audio regression on Dell Vostro 3500 \u2014 missing upstream fix 99bf5b0baac9"
+}

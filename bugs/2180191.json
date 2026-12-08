@@ -1,0 +1,26 @@
+{
+  "duplicate_of": null,
+  "id": 2180191,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T02:36:29.416365+00:00",
+      "importance": "Undecided",
+      "name": "linux-hwe-6.14",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "Anthony Wong",
+      "date_created": "2026-12-03T02:36:30.841720+00:00",
+      "importance": "Medium",
+      "name": "linux-hwe-6.14",
+      "series": "noble",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[SRU] Alienware 16 Aurora AC16250 Fails on apt update with AC adapter (kernel panic)"
+}

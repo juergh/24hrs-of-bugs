@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2179443,
-  "last_seen": "2026-12-02T23:01:20.200460+00:00",
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -9,7 +9,7 @@
       "importance": "Undecided",
       "name": "linux",
       "series": "",
-      "status": "New",
+      "status": "Fix Released",
       "type": "package"
     },
     {
@@ -36,7 +36,7 @@
       "importance": "Undecided",
       "name": "linux-firmware",
       "series": "",
-      "status": "New",
+      "status": "Fix Released",
       "type": "package"
     },
     {
@@ -63,7 +63,7 @@
       "importance": "High",
       "name": "linux-hwe-7.0",
       "series": "",
-      "status": "New",
+      "status": "Invalid",
       "type": "package"
     },
     {
@@ -72,7 +72,7 @@
       "importance": "Undecided",
       "name": "linux-hwe-7.0",
       "series": "noble",
-      "status": "New",
+      "status": "Invalid",
       "type": "package"
     },
     {
@@ -81,7 +81,7 @@
       "importance": "Undecided",
       "name": "linux-hwe-7.0",
       "series": "resolute",
-      "status": "New",
+      "status": "Invalid",
       "type": "package"
     }
   ],

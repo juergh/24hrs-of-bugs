@@ -1,0 +1,35 @@
+{
+  "duplicate_of": null,
+  "id": 2191174,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-08T00:38:27.752906+00:00",
+      "importance": "Undecided",
+      "name": "linux-nvidia",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-08T00:38:42.612555+00:00",
+      "importance": "Undecided",
+      "name": "linux-nvidia-7.3",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-08T00:40:18.280969+00:00",
+      "importance": "Undecided",
+      "name": "linux-nvidia-bos",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "acpi_tad: NULL pointer dereference at probe when _GRT returns no object"
+}

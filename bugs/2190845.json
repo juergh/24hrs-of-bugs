@@ -1,0 +1,26 @@
+{
+  "duplicate_of": null,
+  "id": 2190845,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-04T16:39:37.045643+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "Bethany Jamison",
+      "date_created": "2026-12-04T16:40:12.833554+00:00",
+      "importance": "Medium",
+      "name": "linux",
+      "series": "stonking",
+      "status": "In Progress",
+      "type": "package"
+    }
+  ],
+  "title": "Stonking update: v7.3.7 upstream stable release"
+}

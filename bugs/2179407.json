@@ -1,15 +1,15 @@
 {
   "duplicate_of": null,
   "id": 2179407,
-  "last_seen": "2026-12-01T23:55:10.732879+00:00",
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
   "targets": [
     {
-      "assignee": "unassigned",
+      "assignee": "Jacob Martin",
       "date_created": "2026-12-01T21:52:17.274930+00:00",
-      "importance": "Undecided",
+      "importance": "Medium",
       "name": "linux-nvidia-7.3",
       "series": "",
-      "status": "New",
+      "status": "Triaged",
       "type": "package"
     }
   ],

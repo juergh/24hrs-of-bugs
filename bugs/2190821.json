@@ -1,0 +1,53 @@
+{
+  "duplicate_of": null,
+  "id": 2190821,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-04T11:42:56.150876+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "Roxana Nicolescu",
+      "date_created": "2026-12-04T11:43:50.312095+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "jammy",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "Roxana Nicolescu",
+      "date_created": "2026-12-04T11:43:50.312095+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "noble",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "Roxana Nicolescu",
+      "date_created": "2026-12-04T11:43:50.312095+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "resolute",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "Cengiz Can",
+      "date_created": "2026-12-04T11:43:50.312095+00:00",
+      "importance": "High",
+      "name": "linux",
+      "series": "stonking",
+      "status": "In Progress",
+      "type": "package"
+    }
+  ],
+  "title": "filemap_map_pages() fault-around can read/write a PTE outside the locked page table"
+}

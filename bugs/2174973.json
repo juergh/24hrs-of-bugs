@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2174973,
-  "last_seen": "2026-11-26T23:00:48.129302+00:00",
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
   "targets": [
     {
       "assignee": "AceLan Kao",
@@ -18,7 +18,7 @@
       "importance": "Undecided",
       "name": "linux",
       "series": "resolute",
-      "status": "Fix Committed",
+      "status": "Fix Released",
       "type": "package"
     },
     {
@@ -27,7 +27,7 @@
       "importance": "Undecided",
       "name": "linux",
       "series": "stonking",
-      "status": "Fix Committed",
+      "status": "Fix Released",
       "type": "package"
     },
     {

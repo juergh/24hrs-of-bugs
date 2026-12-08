@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2191164,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-07T22:13:14.634383+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Intel Wireless-N 7260 firmware crashes during sustained Wi-Fi upload on kernel 7.0; stable on 6.8"
+}

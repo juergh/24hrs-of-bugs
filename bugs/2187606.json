@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2187605,
+  "id": 2187606,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-03T20:37:50.757346+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "NFS server over RDMA stalls under load since 6.8.0-150: nfsd threads stuck in svc_rdma_send, sq_starve climbs (regression from 6.8.0-149)"
+}

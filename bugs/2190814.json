@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2190814,
+  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-04T08:46:02.871809+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Dell Pro 14 Plus 2-in-1 (PB14250): internal camera OV05C10 (OVTI05C1) detected by ipu-bridge but no sensor driver in pc-kernel 7.0.0-44"
+}
