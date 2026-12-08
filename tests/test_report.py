@@ -299,6 +299,7 @@ def _scanner(store):
     scanner.now = NOW
     scanner.can_tag = False
     scanner.failures = 0
+    scanner.skipped = 0
     scanner._processed_bugs = set()
     scanner._tags_cache = {}
     scanner._assignee_cache = {}
@@ -413,6 +414,75 @@ def test_scan_target_isolates_bug_dereference_failure(monkeypatch, tmp_path):
     assert saved is not None
     assert saved["title"] == "Good bug"
     assert saved["targets"][0]["name"] == "linux"
+
+
+def _unauthorized():
+    from httplib2 import Response
+    from lazr.restfulclient.errors import Unauthorized
+
+    return Unauthorized(Response({"status": 401}), b"(<Person ubuntu-advantage>, 'name', 'launchpad.LimitedView')")
+
+
+def test_is_permanent():
+    assert fetch._is_permanent(_unauthorized())
+    assert fetch._is_permanent(fetch.UrllibHTTPError("http://example.com", 404, "Not Found", {}, None))
+    assert not fetch._is_permanent(fetch.UrllibHTTPError("http://example.com", 429, "Too Many", {}, None))
+    assert not fetch._is_permanent(fetch.UrllibHTTPError("http://example.com", 503, "Unavailable", {}, None))
+    assert not fetch._is_permanent(ConnectionError("reset"))
+
+
+def test_http_summary_is_one_line():
+    summary = fetch._http_summary(_unauthorized())
+    assert summary == "HTTP 401 (<Person ubuntu-advantage>, 'name', 'launchpad.LimitedView')"
+    assert fetch._http_summary(fetch.UrllibHTTPError("http://x", 404, "Not Found", {}, None)) == "HTTP 404 Not Found"
+
+
+def test_permanent_bug_error_does_not_block_last_run(tmp_path):
+    from types import SimpleNamespace
+
+    store = common.Store(str(tmp_path))
+    store.write_last_run(NOW - timedelta(days=1))
+    scanner = _scanner(store)
+    scanner.args = SimpleNamespace(seed_days=90, fudge_minutes=15)
+    scanner._targets = [SimpleNamespace(name="linux", type="package")]
+
+    class PrivateTask:
+        bug_link = "https://api.launchpad.net/devel/bugs/1"
+
+        @property
+        def bug(self):
+            raise _unauthorized()
+
+    class FakeEntry:
+        def searchTasks(self, **kwargs):
+            return [PrivateTask()]
+
+    scanner._entry_for = lambda name, type_: FakeEntry()
+
+    scanner.run()
+    assert scanner.failures == 0
+    assert scanner.skipped == 1
+    assert store.read_last_run() == NOW
+
+
+def test_permanent_target_error_still_blocks_last_run(tmp_path):
+    from types import SimpleNamespace
+
+    store = common.Store(str(tmp_path))
+    store.write_last_run(NOW - timedelta(days=1))
+    scanner = _scanner(store)
+    scanner.args = SimpleNamespace(seed_days=90, fudge_minutes=15)
+    scanner._targets = [SimpleNamespace(name="linux", type="package")]
+
+    class FakeEntry:
+        def searchTasks(self, **kwargs):
+            raise fetch.UrllibHTTPError("http://example.com", 404, "Not Found", {}, None)
+
+    scanner._entry_for = lambda name, type_: FakeEntry()
+
+    scanner.run()
+    assert scanner.failures == 1
+    assert store.read_last_run() == NOW - timedelta(days=1)
 
 
 def test_brief_shared_values():

@@ -51,7 +51,10 @@ refreshed report and state, and pushes `main` back to the Forgejo repository.
    task created in the last 24 hours are tagged `kernel-daily-bug` (and
    `linux-firmware-daily-bug` for firmware packages).
 6. Prune bug files whose newest target task is older than 90 days.
-7. Advance `last-run.json` **only if every target scanned successfully**, so a
+7. Skip bugs that fail with a permanent HTTP client error (4xx other than 429,
+   e.g. a private bug an anonymous session cannot read); re-scanning would
+   fail identically, so they are logged but do not count as failures.
+8. Advance `last-run.json` **only if every target scanned successfully**, so a
    partial failure is recovered on the next run.
 
 ### Renderer (`render-html.py`)

@@ -81,6 +81,22 @@ def _http_status(exc: BaseException) -> int | None:
     return int(code) if code is not None else None
 
 
+def _is_permanent(exc: BaseException) -> bool:
+    """Return True for HTTP client errors that no amount of re-scanning fixes."""
+    code = _http_status(exc)
+    return code is not None and 400 <= code <= 499 and code != 429
+
+
+def _http_summary(exc: BaseException) -> str:
+    """A one-line description of an HTTP error: status code and body."""
+    body = getattr(exc, "content", None)
+    if isinstance(body, bytes):
+        body = body.decode("utf-8", "replace")
+    if not body:
+        body = getattr(exc, "reason", "")
+    return " ".join(f"HTTP {_http_status(exc)} {body}".split())
+
+
 def _is_retryable(exc: BaseException) -> bool:
     """Return True if the exception should be retried."""
     # lazr and urllib HTTP errors: retry on 429 and 5xx, give up on other 4xx.
@@ -240,6 +256,7 @@ class Scanner:
         self._assignee_cache: dict[str, str] = {}
         self._processed_bugs: set[int] = set()
         self.failures = 0
+        self.skipped = 0
 
     def _entry_for(self, name: str, type_: str) -> Any:
         if type_ == "project":
@@ -336,8 +353,11 @@ class Scanner:
             self._processed_bugs.add(bug_id)
 
             # Isolate per-bug failures: one poisonous bug must not abort the
-            # rest of the target's scan. Failures still count, so the last-run
-            # stamp is not advanced and the next run re-covers the window.
+            # rest of the target's scan. Transient failures still count, so
+            # the last-run stamp is not advanced and the next run re-covers
+            # the window. Permanent client errors (e.g. 401 on a private
+            # bug) would fail identically on every run and stall the stamp
+            # forever, so they are skipped instead.
             try:
                 bug = retry(f"bug {bug_id}", lambda: task.bug)
                 tags = self._bug_tags(bug)
@@ -349,9 +369,13 @@ class Scanner:
                 self._processed_bugs.discard(bug_id)
                 log.warning("WW: Bug %s (%s) failed: %s", bug_id, name, exc)
             except (LazrHTTPError, UrllibHTTPError) as exc:
-                self.failures += 1
-                self._processed_bugs.discard(bug_id)
-                log.warning("WW: Bug %s (%s) failed: %s", bug_id, name, exc)
+                if _is_permanent(exc):
+                    self.skipped += 1
+                    log.warning("WW: Bug %s (%s) skipped: %s", bug_id, name, _http_summary(exc))
+                else:
+                    self.failures += 1
+                    self._processed_bugs.discard(bug_id)
+                    log.warning("WW: Bug %s (%s) failed: %s", bug_id, name, _http_summary(exc))
 
     def _upsert(self, bug: Any, tags: list[str]) -> None:
         """Reconcile one bug record with its current Launchpad tasks.
@@ -453,8 +477,10 @@ class Scanner:
 
         self.prune()
 
+        if self.skipped:
+            log.warning("WW: %d bug(s) skipped due to permanent errors", self.skipped)
         if self.failures:
-            log.warning("WW: %d target(s) failed; NOT advancing last-run stamp", self.failures)
+            log.warning("WW: %d failure(s); NOT advancing last-run stamp", self.failures)
         else:
             self.store.write_last_run(self.now)
             log.info("II: Advanced last-run stamp to %s", iso(self.now))
