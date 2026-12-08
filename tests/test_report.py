@@ -366,6 +366,7 @@ def _scanner(store):
     scanner._processed_bugs = set()
     scanner._tags_cache = {}
     scanner._assignee_cache = {}
+    scanner._partial_bugs = {}
     scanner._monitored_names = {"package": {"linux"}, "project": set()}
     return scanner
 
@@ -759,7 +760,7 @@ def _tagging_scanner(store):
 def test_tag_old_closed_firmware_bug(tmp_path):
     scanner = _tagging_scanner(common.Store(str(tmp_path)))
     bug = _FakeBug(1, _FakeTask("linux-firmware", status="Fix Released", days_ago=30))
-    scanner._upsert(bug, list(bug.tags))
+    scanner._upsert(bug, list(bug.tags), bug.bug_tasks[0])
     assert bug.tags == ["kernel-daily-bug", "linux-firmware-daily-bug"]
     assert bug.saved == 1
 
@@ -767,14 +768,14 @@ def test_tag_old_closed_firmware_bug(tmp_path):
 def test_tag_duplicate_bug(tmp_path):
     scanner = _tagging_scanner(common.Store(str(tmp_path)))
     bug = _FakeBug(1, _FakeTask("linux", days_ago=10), duplicate_of=2)
-    scanner._upsert(bug, list(bug.tags))
+    scanner._upsert(bug, list(bug.tags), bug.bug_tasks[0])
     assert bug.tags == ["kernel-daily-bug"]
 
 
 def test_tag_skips_write_when_already_tagged(tmp_path):
     scanner = _tagging_scanner(common.Store(str(tmp_path)))
     bug = _FakeBug(1, _FakeTask("linux-firmware"), tags=["kernel-daily-bug", "linux-firmware-daily-bug"])
-    scanner._upsert(bug, list(bug.tags))
+    scanner._upsert(bug, list(bug.tags), bug.bug_tasks[0])
     assert bug.saved == 0
 
 
@@ -783,7 +784,7 @@ def test_no_tagging_without_permission(tmp_path):
     scanner = _tagging_scanner(store)
     scanner.can_tag = False
     bug = _FakeBug(1, _FakeTask("linux"))
-    scanner._upsert(bug, list(bug.tags))
+    scanner._upsert(bug, list(bug.tags), bug.bug_tasks[0])
     assert bug.saved == 0
     assert bug.tags == []
     assert store.load_bug(1) is not None
@@ -808,6 +809,127 @@ def test_release_tracking_bug_is_ignored_entirely(tmp_path):
     assert store.load_bug(1) is None
     assert tracker.saved == 0
     assert tracker.tags == ["kernel-release-tracking-bug"]
+
+
+class _RestrictedBug(_FakeBug):
+    """A public bug whose task list Launchpad refuses (private team on a task)."""
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self.task_list_reads = 0
+
+    @property
+    def bug_tasks(self):
+        self.task_list_reads += 1
+        raise _unauthorized()
+
+    @bug_tasks.setter
+    def bug_tasks(self, value):
+        pass
+
+
+class _SearchHit:
+    """A searchTasks result: one readable task plus a lazily fetched bug."""
+
+    def __init__(self, bug, task):
+        self.bug_link = f"https://api.launchpad.net/devel/bugs/{bug.id}"
+        self.target_link = task.target_link
+        self.status = task.status
+        self.importance = task.importance
+        self.assignee_link = task.assignee_link
+        self.date_created = task.date_created
+        self._bug = bug
+        self.bug_fetches = 0
+
+    @property
+    def bug(self):
+        self.bug_fetches += 1
+        return self._bug
+
+
+def _search_scanner(store, results):
+    scanner = _tagging_scanner(store)
+
+    class FakeEntry:
+        def __init__(self, hits):
+            self.hits = hits
+
+        def searchTasks(self, **kwargs):
+            return self.hits
+
+    scanner._entry_for = lambda name, type_: FakeEntry(results[name])
+    return scanner
+
+
+def test_merge_visible_targets_keeps_unseen_entries():
+    old = [_target("linux", 5, series="noble", status="Confirmed"), _target("linux", 5, status="New")]
+    visible = [_target("linux", 5, status="Triaged")]
+    merged = fetch.merge_visible_targets(old, visible)
+    assert [(t["series"], t["status"]) for t in merged] == [("", "Triaged"), ("noble", "Confirmed")]
+
+
+def test_unreadable_task_list_falls_back_to_search_hit(tmp_path):
+    store = common.Store(str(tmp_path))
+    bug = _RestrictedBug(2183727, tags=["kernel-daily-bug"])
+    hit = _SearchHit(bug, _FakeTask("linux", status="Confirmed", days_ago=5))
+    scanner = _search_scanner(store, {"linux": [hit]})
+
+    scanner.scan_target("linux", "package", NOW - timedelta(days=1))
+    assert scanner.failures == 0
+    assert scanner.skipped == 0
+    saved = store.load_bug(2183727)
+    assert saved is not None
+    assert saved["title"] == "bug 2183727"
+    assert [(t["name"], t["status"]) for t in saved["targets"]] == [("linux", "Confirmed")]
+    # The bug already carries its only applicable tag, so nothing is written.
+    assert bug.saved == 0
+
+
+def test_unreadable_task_list_does_not_mark_stored_tasks_removed(tmp_path):
+    store = common.Store(str(tmp_path))
+    store.save_bug(_bug(1, _target("linux", 5, series="noble", status="Confirmed"), _target("linux", 5)))
+    bug = _RestrictedBug(1)
+    hit = _SearchHit(bug, _FakeTask("linux", status="Triaged", days_ago=5))
+    _search_scanner(store, {"linux": [hit]}).scan_target("linux", "package", NOW - timedelta(days=1))
+    saved = store.load_bug(1)
+    assert saved is not None
+    assert [(t["series"], t["status"]) for t in saved["targets"]] == [("", "Triaged"), ("noble", "Confirmed")]
+
+
+def test_unreadable_task_list_collects_tasks_across_targets(tmp_path):
+    store = common.Store(str(tmp_path))
+    bug = _RestrictedBug(1)
+    linux_hit = _SearchHit(bug, _FakeTask("linux", days_ago=5))
+    firmware_hit = _SearchHit(bug, _FakeTask("linux-firmware", status="Confirmed", days_ago=5))
+    scanner = _search_scanner(store, {"linux": [linux_hit], "linux-firmware": [firmware_hit]})
+
+    scanner.scan_target("linux", "package", NOW - timedelta(days=1))
+    scanner.scan_target("linux-firmware", "package", NOW - timedelta(days=1))
+    saved = store.load_bug(1)
+    assert saved is not None
+    assert [(t["name"], t["status"]) for t in saved["targets"]] == [("linux", "New"), ("linux-firmware", "Confirmed")]
+    # The bug and its refused task list are each requested only once.
+    assert linux_hit.bug_fetches == 1
+    assert firmware_hit.bug_fetches == 0
+    assert bug.task_list_reads == 1
+    # Tagging catches up as the firmware task becomes visible.
+    assert bug.tags == ["kernel-daily-bug", "linux-firmware-daily-bug"]
+
+
+def test_unreadable_bug_is_still_skipped(tmp_path):
+    store = common.Store(str(tmp_path))
+
+    class PrivateHit:
+        bug_link = "https://api.launchpad.net/devel/bugs/1"
+
+        @property
+        def bug(self):
+            raise _unauthorized()
+
+    scanner = _search_scanner(store, {"linux": [PrivateHit()]})
+    scanner.scan_target("linux", "package", NOW - timedelta(days=1))
+    assert scanner.skipped == 1
+    assert store.load_bug(1) is None
 
 
 def test_brief_shared_values():

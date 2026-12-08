@@ -47,6 +47,11 @@ refreshed report and state, and pushes `main` back to the Forgejo repository.
    and projects), `status`, `importance`, `assignee` and `date_created`.
    Tasks that no longer exist on Launchpad (bug retargeted, task deleted) are
    preserved with the synthetic status `Removed` as an audit trail.
+   Launchpad refuses the whole task list when any task references something
+   the session may not see (e.g. a private team). Such a bug is reconciled
+   from the task each target's search returned instead: those tasks are
+   refreshed, all other stored targets are kept unchanged, and nothing is
+   marked `Removed`.
 4. Duplicates: a bug with `duplicate_of` set is recorded with the master bug
    id; the renderer displays it with the artificial status `Duplicate`.
 5. When run with Launchpad credentials, every reconciled bug, including
@@ -55,9 +60,10 @@ refreshed report and state, and pushes `main` back to the Forgejo repository.
    are not written again. Release tracking bugs (`kernel-release-tracking-bug`)
    are ignored entirely: never stored and never tagged.
 6. Prune bug files whose newest target task is older than 90 days.
-7. Skip bugs that fail with a permanent HTTP client error (4xx other than 429,
-   e.g. a private bug an anonymous session cannot read); re-scanning would
-   fail identically, so they are logged but do not count as failures.
+7. Skip bugs that cannot be read at all due to a permanent HTTP client error
+   (4xx other than 429, e.g. a private bug an anonymous session cannot see);
+   re-scanning would fail identically, so they are logged but do not count
+   as failures.
 8. Advance a target's stamp **only if that target scanned without failures**,
    so a partial failure is recovered on the next run without holding back the
    other targets. `last_run` always records the start of the latest run and is

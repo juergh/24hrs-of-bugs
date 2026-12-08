@@ -233,6 +233,20 @@ def merge_targets(old_targets: list[dict[str, Any]], current: list[dict[str, Any
     return merged
 
 
+def merge_visible_targets(old_targets: list[dict[str, Any]], visible: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Merge the tasks that could be read into previously stored targets.
+
+    Used when the bug's full task list is not readable: only the visible
+    tasks are refreshed, and every other stored target is kept as it was,
+    since its absence from the visible tasks says nothing about Launchpad.
+    """
+    visible_keys = {(t["name"], t["type"], t["series"]) for t in visible}
+    merged = list(visible)
+    merged.extend(t for t in old_targets if (t["name"], t["type"], t.get("series", "")) not in visible_keys)
+    merged.sort(key=lambda t: (t["name"], t["type"], t.get("series", "")))
+    return merged
+
+
 class Scanner:
     """Drives the Launchpad scan and store upsert."""
 
@@ -274,6 +288,10 @@ class Scanner:
         # only dereferenced and processed once.
         self._tags_cache: dict[int, list[str]] = {}
         self._assignee_cache: dict[str, str] = {}
+        # Bugs whose task list is not readable by this session, keyed by
+        # bug id. Each target that finds such a bug contributes the task its
+        # search returned, so they are not marked processed after one target.
+        self._partial_bugs: dict[int, Any] = {}
         self._processed_bugs: set[int] = set()
         self.failures = 0
         self.skipped = 0
@@ -319,30 +337,28 @@ class Scanner:
         """The id of the bug this one duplicates, or None."""
         return link_id(bug.duplicate_of_link)
 
+    def _task_record(self, task: Any) -> dict[str, Any] | None:
+        """A bug task as a store target entry, or None if not monitored."""
+        target = task_target(task.target_link)
+        if target is None:
+            return None
+        name, type_, series = target
+        if name not in self._monitored_names[type_]:
+            return None
+        return {
+            "name": name,
+            "type": type_,
+            "series": series,
+            "status": task.status,
+            "importance": task.importance,
+            "assignee": self._assignee(task),
+            "date_created": iso(task.date_created.astimezone(UTC)),
+        }
+
     def _monitored_tasks(self, bug: Any) -> list[dict[str, Any]]:
         """The bug's current tasks on monitored targets, from bug.bug_tasks."""
         tasks = retry(f"bug {bug.id} tasks", lambda: list(bug.bug_tasks))
-        monitored = []
-        for task in tasks:
-            target = task_target(task.target_link)
-            if target is None:
-                continue
-            name, type_, series = target
-            if name not in self._monitored_names[type_]:
-                continue
-            assignee = self._assignee(task)
-            monitored.append(
-                {
-                    "name": name,
-                    "type": type_,
-                    "series": series,
-                    "status": task.status,
-                    "importance": task.importance,
-                    "assignee": assignee,
-                    "date_created": iso(task.date_created.astimezone(UTC)),
-                }
-            )
-        return monitored
+        return [t for t in (self._task_record(task) for task in tasks) if t is not None]
 
     def scan_target(self, name: str, type_: str, since: datetime) -> None:
         """Query one target and reconcile every in-window bug into the store."""
@@ -370,9 +386,11 @@ class Scanner:
                 log.warning("WW: Task on %s (%s) missing bug link", name, type_)
                 continue
 
-            if bug_id in self._processed_bugs:
-                continue
-            self._processed_bugs.add(bug_id)
+            partial_bug = self._partial_bugs.get(bug_id)
+            if partial_bug is None:
+                if bug_id in self._processed_bugs:
+                    continue
+                self._processed_bugs.add(bug_id)
 
             # Isolate per-bug failures: one poisonous bug must not abort the
             # rest of the target's scan. Transient failures still count, so
@@ -381,7 +399,7 @@ class Scanner:
             # bug) would fail identically on every run and stall the stamp
             # forever, so they are skipped instead.
             try:
-                bug = retry(f"bug {bug_id}", lambda: task.bug)
+                bug = partial_bug or retry(f"bug {bug_id}", lambda: task.bug)
                 tags = self._bug_tags(bug)
                 if "kernel-release-tracking-bug" in tags:
                     # Ignored entirely: never stored, never tagged.
@@ -389,7 +407,7 @@ class Scanner:
                         self.store.remove_bug(bug_id)
                         log.info("II: Removed LP: #%s (release tracking bug)", bug_id)
                     continue
-                self._upsert(bug, tags)
+                self._upsert(bug, tags, task)
             except RetryExhausted as exc:
                 self.failures += 1
                 self._processed_bugs.discard(bug_id)
@@ -406,17 +424,36 @@ class Scanner:
     def _out_of_time(self) -> bool:
         return self._deadline is not None and time.monotonic() >= self._deadline
 
-    def _upsert(self, bug: Any, tags: list[str]) -> None:
+    def _upsert(self, bug: Any, tags: list[str], found: Any) -> None:
         """Reconcile one bug record with its current Launchpad tasks.
 
         The full task list (bug.bug_tasks) is re-examined on every sighting
         so the record always reflects Launchpad reality: retargeted or
         deleted tasks are preserved with the synthetic status "Removed".
+
+        Launchpad refuses the whole task list when any task references
+        something this session may not see (e.g. a private team). The bug
+        is then reconciled from the task the search returned (found) alone,
+        without marking anything removed.
         """
         bug_id = bug.id
         record = self.store.load_bug(bug_id) or {"id": bug_id, "targets": []}
 
-        targets = merge_targets(record["targets"], self._monitored_tasks(bug))
+        partial = bug_id in self._partial_bugs
+        if not partial:
+            try:
+                current = self._monitored_tasks(bug)
+            except (LazrHTTPError, UrllibHTTPError) as exc:
+                if not _is_permanent(exc):
+                    raise
+                partial = True
+                self._partial_bugs[bug_id] = bug
+                log.info("II: Task list of LP: #%s not readable (%s)", bug_id, _http_summary(exc))
+        if partial:
+            visible = self._task_record(found)
+            targets = merge_visible_targets(record["targets"], [visible] if visible else [])
+        else:
+            targets = merge_targets(record["targets"], current)
         if not targets:
             # No monitored tasks and nothing worth preserving.
             self.store.remove_bug(bug_id)
@@ -439,7 +476,7 @@ class Scanner:
             record.pop(key, None)
 
         self.store.save_bug(record)
-        log.info("II: Upserted LP: #%s -- %s", bug_id, bug.title)
+        log.info("II: Upserted LP: #%s%s -- %s", bug_id, " (partial)" if partial else "", bug.title)
 
         if self.can_tag:
             self._tag(bug, tags, record)
