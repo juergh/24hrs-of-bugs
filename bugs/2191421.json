@@ -1,0 +1,35 @@
+{
+  "duplicate_of": null,
+  "id": 2191421,
+  "last_seen": "2026-12-09T23:01:00.916686+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-09T03:45:49.949217+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "Chris Chiu",
+      "date_created": "2026-12-09T03:45:59.740484+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "resolute",
+      "status": "In Progress",
+      "type": "package"
+    },
+    {
+      "assignee": "Chris Chiu",
+      "date_created": "2026-12-09T03:45:59.740484+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "stonking",
+      "status": "Fix Released",
+      "type": "package"
+    }
+  ],
+  "title": "Fix headphone popping on Dell QCx1255 systems"
+}

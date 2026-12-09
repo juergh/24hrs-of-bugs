@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2191443,
+  "last_seen": "2026-12-09T23:01:00.916686+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-09T09:03:15.124644+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "`NULL pointer dereference in xlate_dir() during destroy_pid_namespace_work() leaves sysctl_lock held and causes cascading CPU soft lockups`"
+}

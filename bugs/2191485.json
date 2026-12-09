@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2191485,
+  "last_seen": "2026-12-09T23:01:00.916686+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-09T18:26:49.024261+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "package linux-headers-generic 6.8.0-155.155 failed to install/upgrade: probl\u00e8mes de d\u00e9pendances - laiss\u00e9 non configur\u00e9"
+}

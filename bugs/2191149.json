@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2191149,
-  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "last_seen": "2026-12-09T23:01:00.916686+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -13,5 +13,5 @@
       "type": "package"
     }
   ],
-  "title": "[regression-update] BCM43602 Wi-Fi fails with DMA read faults on 7.0.0-48; works on 7.0.0-44 (Dell XPS 15 9550, Resolute)"
+  "title": "[regression-update] Broadcom brcmfmac Wi-Fi fails with DMA read faults on 7.0.0-48; works on 7.0.0-44"
 }

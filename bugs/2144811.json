@@ -1,0 +1,26 @@
+{
+  "duplicate_of": null,
+  "id": 2144811,
+  "last_seen": "2026-12-09T23:01:00.916686+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-03-18T18:47:36.734414+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-09T05:29:44.981435+00:00",
+      "importance": "Undecided",
+      "name": "linux-raspi",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "usb-storage quirk from kernel not being applied. Manually added quirk works"
+}

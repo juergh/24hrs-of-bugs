@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2191149,
+  "id": 2191437,
+  "last_seen": "2026-12-09T23:01:00.916686+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-09T07:59:52.323193+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "BCM43602 [14e4:43ba] on iMac18,1: brcmfmac DMA faults / firmware timeouts since 7.0.0-48, works with iommu=pt"
+}

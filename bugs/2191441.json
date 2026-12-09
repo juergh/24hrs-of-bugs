@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2191149,
+  "id": 2191441,
+  "last_seen": "2026-12-09T23:01:00.916686+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-09T08:36:26.665564+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "brcmfmac BCM4350 timeouts (brcmf_msgbuf_query_dcmd) on 7.0.0-48, works on 7.0.0-44"
+}

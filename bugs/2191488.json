@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2191488,
+  "last_seen": "2026-12-09T23:01:00.916686+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-09T19:13:07.083880+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "HDMI audio crackling and popping regression on AMD Mullins (Radeon R4/R5) after upgrade to 7.3.0-15"
+}

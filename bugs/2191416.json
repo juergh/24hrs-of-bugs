@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2191149,
+  "id": 2191416,
+  "last_seen": "2026-12-09T23:01:00.916686+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-09T02:38:51.058699+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "brcmfmac: BCM4350 hangs at association on 7.0.0-48 (IOMMU blocks firmware reads after msgbuf pktids direction change)"
+}

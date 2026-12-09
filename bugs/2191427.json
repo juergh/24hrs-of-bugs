@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2191427,
+  "last_seen": "2026-12-09T23:01:00.916686+00:00",
+  "targets": [
+    {
+      "assignee": "Leo Lin",
+      "date_created": "2026-12-09T05:12:13.746094+00:00",
+      "importance": "Undecided",
+      "name": "linux-oem-7.3",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[SRU] fwts reports errors when handling MIPI camera's IOMMU group"
+}

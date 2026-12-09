@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2191447,
+  "last_seen": "2026-12-09T23:01:00.916686+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-09T11:08:22.390017+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[REGRESSION] Linux 7.3.0-15-generic: hard freeze during boot with Nouveau on NVIDIA GM108M (GeForce MX130)"
+}

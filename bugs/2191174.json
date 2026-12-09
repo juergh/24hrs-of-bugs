@@ -1,10 +1,10 @@
 {
   "duplicate_of": null,
   "id": 2191174,
-  "last_seen": "2026-12-08T23:01:00.471684+00:00",
+  "last_seen": "2026-12-09T23:01:00.916686+00:00",
   "targets": [
     {
-      "assignee": "unassigned",
+      "assignee": "Jacob Martin",
       "date_created": "2026-12-08T00:38:27.752906+00:00",
       "importance": "Undecided",
       "name": "linux-nvidia",
@@ -13,7 +13,7 @@
       "type": "package"
     },
     {
-      "assignee": "unassigned",
+      "assignee": "Jacob Martin",
       "date_created": "2026-12-08T00:38:42.612555+00:00",
       "importance": "Undecided",
       "name": "linux-nvidia-7.3",
@@ -22,7 +22,7 @@
       "type": "package"
     },
     {
-      "assignee": "unassigned",
+      "assignee": "Jacob Martin",
       "date_created": "2026-12-08T00:40:18.280969+00:00",
       "importance": "Undecided",
       "name": "linux-nvidia-bos",

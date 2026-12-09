@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2191454,
+  "last_seen": "2026-12-09T23:01:00.916686+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-09T13:05:53.425847+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[noble] 6.8.0-147: Hyper-V guest drops coalesced TCP packets when forwarding to container veth (Ip:FragFails, frag needed mtu 1450); 6.8.0-85/-151/-155 OK"
+}
