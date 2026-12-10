@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2191525,
+  "last_seen": "2026-12-10T23:01:02.146285+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-10T04:55:55.967780+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "IPU6 webcam (OV02C10) not detected on Dell 16 Premium DA16250: HIMX1092 ipu-bridge entry blocks ISYS notifier  completion (regression in 7.3)"
+}

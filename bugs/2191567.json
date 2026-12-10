@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2191567,
+  "last_seen": "2026-12-10T23:01:02.146285+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-10T10:35:16.692816+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "mt7925e: firmware stops responding (MCU \"Message ... timeout\") while connected to iPhone Personal Hotspot; data stalls with link still up, recovery only via driver reload"
+}

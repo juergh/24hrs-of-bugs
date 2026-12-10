@@ -1,15 +1,24 @@
 {
   "duplicate_of": null,
   "id": 2190984,
-  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "last_seen": "2026-12-10T23:01:02.146285+00:00",
   "targets": [
     {
       "assignee": "unassigned",
       "date_created": "2026-12-07T01:40:45.538928+00:00",
-      "importance": "Undecided",
+      "importance": "Medium",
       "name": "linux",
       "series": "",
       "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-10T10:52:11.434327+00:00",
+      "importance": "Medium",
+      "name": "linux",
+      "series": "resolute",
+      "status": "Incomplete",
       "type": "package"
     }
   ],

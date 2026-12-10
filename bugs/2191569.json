@@ -1,0 +1,26 @@
+{
+  "duplicate_of": null,
+  "id": 2191569,
+  "last_seen": "2026-12-10T23:01:02.146285+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-10T11:00:07.735507+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "Sarah Emery",
+      "date_created": "2026-12-10T11:00:47.215013+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "noble",
+      "status": "In Progress",
+      "type": "package"
+    }
+  ],
+  "title": "riscv64: kernel panic when running BPF programs"
+}

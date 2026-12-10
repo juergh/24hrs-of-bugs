@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2177250,
-  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "last_seen": "2026-12-10T23:01:02.146285+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -35,6 +35,42 @@
       "date_created": "2026-11-27T03:03:31.121949+00:00",
       "importance": "Undecided",
       "name": "linux",
+      "series": "tenacious",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-10T08:19:38.828825+00:00",
+      "importance": "Undecided",
+      "name": "linux-oem-7.3",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-10T08:19:38.828825+00:00",
+      "importance": "Undecided",
+      "name": "linux-oem-7.3",
+      "series": "resolute",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-10T08:19:38.828825+00:00",
+      "importance": "Undecided",
+      "name": "linux-oem-7.3",
+      "series": "stonking",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-10T08:19:38.828825+00:00",
+      "importance": "Undecided",
+      "name": "linux-oem-7.3",
       "series": "tenacious",
       "status": "New",
       "type": "package"

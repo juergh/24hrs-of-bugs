@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2191356,
-  "last_seen": "2026-12-09T23:01:00.916686+00:00",
+  "last_seen": "2026-12-10T23:01:02.146285+00:00",
   "targets": [
     {
       "assignee": "Krystian Kaniewski",
@@ -9,7 +9,7 @@
       "importance": "High",
       "name": "linux-xilinx",
       "series": "",
-      "status": "In Progress",
+      "status": "Fix Committed",
       "type": "package"
     },
     {
@@ -18,7 +18,7 @@
       "importance": "High",
       "name": "linux-xilinx",
       "series": "noble",
-      "status": "In Progress",
+      "status": "Fix Committed",
       "type": "package"
     }
   ],

@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2191621,
+  "last_seen": "2026-12-10T23:01:02.146285+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-10T19:08:40.552639+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "LYAMBDA LLT173M: repeated 0xAA on i8042 AUX causes phantom pointer events near lid closure"
+}

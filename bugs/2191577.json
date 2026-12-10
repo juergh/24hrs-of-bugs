@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2191577,
+  "last_seen": "2026-12-10T23:01:02.146285+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-10T11:53:27.769173+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Dell XPS 14 DA14260: ov08x40 binned 1928x1088 mode delivers invalid frames on IPU7, crashing libcamera/WirePlumber (webcam unusable at 1080p and below)"
+}

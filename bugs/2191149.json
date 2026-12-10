@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2191149,
-  "last_seen": "2026-12-09T23:01:00.916686+00:00",
+  "last_seen": "2026-12-10T23:01:02.146285+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -10,6 +10,15 @@
       "name": "linux",
       "series": "",
       "status": "Confirmed",
+      "type": "package"
+    },
+    {
+      "assignee": "Canonical Kernel Team",
+      "date_created": "2026-12-10T17:05:18.956944+00:00",
+      "importance": "High",
+      "name": "linux",
+      "series": "resolute",
+      "status": "Fix Committed",
       "type": "package"
     }
   ],

@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2173720,
-  "last_seen": "2026-11-25T23:00:46.567039+00:00",
+  "last_seen": "2026-12-10T23:01:02.146285+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -18,7 +18,7 @@
       "importance": "Undecided",
       "name": "linux-firmware-intel-wireless",
       "series": "resolute",
-      "status": "In Progress",
+      "status": "Fix Committed",
       "type": "package"
     },
     {
@@ -27,7 +27,7 @@
       "importance": "Undecided",
       "name": "linux-firmware-intel-wireless",
       "series": "stonking",
-      "status": "Fix Committed",
+      "status": "Fix Released",
       "type": "package"
     }
   ],

@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2167683,
-  "last_seen": "2026-12-02T23:01:20.200460+00:00",
+  "last_seen": "2026-12-10T23:01:02.146285+00:00",
   "targets": [
     {
       "assignee": "You-Sheng Yang",
@@ -27,7 +27,7 @@
       "importance": "High",
       "name": "linux-firmware-intel-graphics",
       "series": "stonking",
-      "status": "Fix Committed",
+      "status": "Fix Released",
       "type": "package"
     }
   ],

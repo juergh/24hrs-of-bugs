@@ -1,17 +1,62 @@
 {
   "duplicate_of": null,
   "id": 2175352,
-  "last_seen": "2026-11-22T09:16:46.343320+00:00",
+  "last_seen": "2026-12-10T23:01:02.146285+00:00",
   "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-10T15:18:25.370212+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-10T15:18:34.352754+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "noble",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "Jacob Martin",
+      "date_created": "2026-12-10T15:18:34.352754+00:00",
+      "importance": "Medium",
+      "name": "linux",
+      "series": "resolute",
+      "status": "In Progress",
+      "type": "package"
+    },
     {
       "assignee": "unassigned",
       "date_created": "2026-11-20T14:02:53.118235+00:00",
       "importance": "Undecided",
       "name": "linux-nvidia-7.0",
       "series": "",
-      "status": "New",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "Jacob Martin",
+      "date_created": "2026-12-10T15:18:34.352754+00:00",
+      "importance": "Medium",
+      "name": "linux-nvidia-7.0",
+      "series": "noble",
+      "status": "In Progress",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-10T15:18:34.352754+00:00",
+      "importance": "Undecided",
+      "name": "linux-nvidia-7.0",
+      "series": "resolute",
+      "status": "Invalid",
       "type": "package"
     }
   ],
-  "title": "linux-nvidia-7.0: BPF selftest build fails with vxlanhdr redefinition"
+  "title": "BPF selftest build fails with vxlanhdr redefinition"
 }

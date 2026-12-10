@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2191149,
+  "id": 2191610,
+  "last_seen": "2026-12-10T23:01:02.146285+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-10T16:47:02.720166+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "brcmfmac: BCM4364 (iMac19,1) firmware crashes on connect and reports bogus BSSIDs after upgrade from 7.0.0-44 to 7.0.0-48"
+}

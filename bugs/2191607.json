@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2191607,
+  "last_seen": "2026-12-10T23:01:02.146285+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-10T16:30:42.308252+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[Dell XPS 13 9340] Regression in kernel 7.3: ov02c10 camera sensor missing /dev/v4l-subdev* node (mei_csi_notify_bound does not register subdev nodes)"
+}
