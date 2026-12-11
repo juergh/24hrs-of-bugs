@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2191149,
+  "id": 2191654,
+  "last_seen": "2026-12-11T23:01:00.877463+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-11T01:00:09.697001+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "brcmfmac: BCM4350 (MacBook10,1) firmware stops responding when connecting to WPA/WPA2 network on 26.04 (kernel 7.0)"
+}

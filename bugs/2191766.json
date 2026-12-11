@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2191766,
+  "last_seen": "2026-12-11T23:01:00.877463+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-11T16:37:25.886708+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "Confirmed",
+      "type": "package"
+    }
+  ],
+  "title": "Boot hangs in pcie_portdrv_init on Intel 4 Series root port [8086:2e11] with NVIDIA GT 1030 [10de:1d01]"
+}

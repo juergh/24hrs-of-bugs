@@ -1,0 +1,35 @@
+{
+  "duplicate_of": null,
+  "id": 2191731,
+  "last_seen": "2026-12-11T23:01:00.877463+00:00",
+  "targets": [
+    {
+      "assignee": "George Anthony Vernon",
+      "date_created": "2026-12-11T14:19:37.880572+00:00",
+      "importance": "High",
+      "name": "linux",
+      "series": "",
+      "status": "Triaged",
+      "type": "package"
+    },
+    {
+      "assignee": "George Anthony Vernon",
+      "date_created": "2026-12-11T15:22:11.994601+00:00",
+      "importance": "High",
+      "name": "linux",
+      "series": "resolute",
+      "status": "Triaged",
+      "type": "package"
+    },
+    {
+      "assignee": "George Anthony Vernon",
+      "date_created": "2026-12-11T15:22:11.994601+00:00",
+      "importance": "High",
+      "name": "linux",
+      "series": "stonking",
+      "status": "Triaged",
+      "type": "package"
+    }
+  ],
+  "title": "[UBUNTU 26.04] Kernel 7.0 from 26.04 is lacking several important KVM fixes"
+}

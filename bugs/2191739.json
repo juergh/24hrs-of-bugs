@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2191149,
+  "id": 2191739,
+  "last_seen": "2026-12-11T23:01:00.877463+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-11T14:48:10.166958+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "brcmfmac: BCM4350 (MacBook9,1) Wi-Fi firmware hangs since 7.0.0-45 - IOMMU blocks device reads of RX buffers (\"Set DMA direction for msgbuf packet IDs\")"
+}

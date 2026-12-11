@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2191671,
+  "last_seen": "2026-12-11T23:01:00.877463+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-11T05:09:45.999681+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Audio crackling and intermittent playback on HP 255 G8 with AMD Ryzen 3 3250U using kernel 7.0.0-44-generic"
+}

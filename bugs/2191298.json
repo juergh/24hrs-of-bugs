@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2191298,
-  "last_seen": "2026-12-09T23:01:00.916686+00:00",
+  "last_seen": "2026-12-11T23:01:00.877463+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -9,7 +9,7 @@
       "importance": "Undecided",
       "name": "linux-oracle",
       "series": "",
-      "status": "New",
+      "status": "Incomplete",
       "type": "package"
     }
   ],

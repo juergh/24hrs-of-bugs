@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2191781,
+  "last_seen": "2026-12-11T23:01:00.877463+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-11T19:06:33.633480+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "ASUS Zenbook Duo UX8406CA: no sound from internal speakers, CS35L41 \"Failed waiting for CS35L41_PUP_DONE_MASK: -110\""
+}

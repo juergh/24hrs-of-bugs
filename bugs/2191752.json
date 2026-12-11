@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2191752,
+  "last_seen": "2026-12-11T23:01:00.877463+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-11T15:39:15.826138+00:00",
+      "importance": "Undecided",
+      "name": "linux-signed-vmware",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "AMD xHCI controller repeatedly stops responding; desktop becomes unusable while SSH still works"
+}

@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2191680,
+  "last_seen": "2026-12-11T23:01:00.877463+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-11T06:49:01.915385+00:00",
+      "importance": "Undecided",
+      "name": "linux-oem-7.3",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Output volume slider moves the wrong way on TI TAC5572 SoundWire amplifier"
+}

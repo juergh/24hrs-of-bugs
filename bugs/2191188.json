@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2191188,
-  "last_seen": "2026-12-09T23:01:00.916686+00:00",
+  "last_seen": "2026-12-11T23:01:00.877463+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -10,6 +10,15 @@
       "name": "linux-firmware-intel-wireless",
       "series": "",
       "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "Canonical Kernel Team",
+      "date_created": "2026-12-11T12:30:38.060326+00:00",
+      "importance": "Medium",
+      "name": "linux-firmware-intel-wireless",
+      "series": "resolute",
+      "status": "Triaged",
       "type": "package"
     }
   ],

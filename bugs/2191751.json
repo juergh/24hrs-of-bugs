@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2191149,
+  "id": 2191751,
+  "last_seen": "2026-12-11T23:01:00.877463+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-11T15:35:00.426888+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "brcmfmac BCM43602 (MacBookPro12,1): scan fails with -ENOMEM/-EIO and DMAR faults on 7.0.0-48"
+}

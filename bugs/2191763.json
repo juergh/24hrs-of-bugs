@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2191763,
+  "last_seen": "2026-12-11T23:01:00.877463+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-11T16:17:33.176918+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Xid 79 \"GPU has fallen off the bus\" on kernel 7.0.0-44 and 7.0.0-48, not on 7.0.0-43"
+}

@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2191810,
+  "last_seen": "2026-12-11T23:01:00.877463+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-11T22:04:34.131104+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Poweroff not working since update to kernel 7.3.0-15"
+}

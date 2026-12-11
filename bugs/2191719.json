@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2191719,
+  "last_seen": "2026-12-11T23:01:00.877463+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-11T12:48:36.205876+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[Regression] r8169: RX packet loss on RTL8168h/8111h with kernel 7.0.0-48, working on 7.0.0-44"
+}

@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2178492,
-  "last_seen": "2026-12-02T23:01:20.200460+00:00",
+  "last_seen": "2026-12-11T23:01:00.877463+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -40,5 +40,5 @@
       "type": "package"
     }
   ],
-  "title": "TPU8 enablement for gce"
+  "title": "TPU8 enablement for gce: TPUDirect RDMA requirement"
 }

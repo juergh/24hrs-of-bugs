@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2191783,
+  "last_seen": "2026-12-11T23:01:00.877463+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-11T19:33:12.328706+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Noble 6.8: hardware-GRO TCP packets get SKB_GSO_TCP_FIXEDID in tcp4_gro_complete() and are re-segmented before KVM tap devices (bnxt_en BCM57414), collapsing VM receive throughput"
+}

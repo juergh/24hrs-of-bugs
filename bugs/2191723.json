@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2191723,
+  "last_seen": "2026-12-11T23:01:00.877463+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-11T13:22:47.618980+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "9p: silent data corruption with cache=mmap/loose/fscache on Ubuntu 24.04 (kernel 6.8.0-155)"
+}

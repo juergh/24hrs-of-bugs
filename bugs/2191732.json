@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2191732,
+  "last_seen": "2026-12-11T23:01:00.877463+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-11T14:20:28.542675+00:00",
+      "importance": "Undecided",
+      "name": "linux-nvidia",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Backport \"net/mlx5e: SHAMPO: Do not merge packets with different kTLS RX state\""
+}
