@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2191149,
+  "id": 2192127,
+  "last_seen": "2026-12-12T23:01:01.458378+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-12T18:07:32.093601+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[REGRESSION] 7.0.0-48-generic: brcmfmac BCM4350 on MacBookPro14,1 fails with DMAR fault 0x06 \u2013 upstream fix 7ed5dce55fa8"
+}
