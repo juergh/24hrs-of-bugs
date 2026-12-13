@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2191149,
+  "id": 2192353,
+  "last_seen": "2026-12-13T23:01:00.637489+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-13T20:22:45.268993+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Since upgrading from kernel 6.x to 7.0, the Broadcom BCM43602 Wi-Fi on a MacBookPro11,4 no longer works. "
+}

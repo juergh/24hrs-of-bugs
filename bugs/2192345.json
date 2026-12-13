@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2192345,
+  "last_seen": "2026-12-13T23:01:00.637489+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-13T19:03:23.663179+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "USB3 link on ThinkPad Universal USB-C Dock (40AY) never recovers after S3 resume on ThinkPad P15s Gen 2i \u2014 \"usb2-port3: Cannot enable\""
+}

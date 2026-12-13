@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2192336,
+  "last_seen": "2026-12-13T23:01:00.637489+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-13T16:02:43.571607+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "ThinkPad T490: missed taps and unintended Firefox magnification on 7.0.0-48-generic"
+}

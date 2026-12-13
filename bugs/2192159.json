@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2191149,
+  "id": 2192159,
+  "last_seen": "2026-12-13T23:01:00.637489+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-13T09:22:27.534937+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "brcmfmac BCM4350 (MacBookPro14,1): msgbuf query timeouts, no WiFi scan after upgrade from 7.0.0-44 to 7.0.0-48"
+}

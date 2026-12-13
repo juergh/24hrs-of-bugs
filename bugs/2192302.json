@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2192302,
+  "last_seen": "2026-12-13T23:01:00.637489+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-13T14:43:50.264448+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "6.8.0-155 (noble): GPF in zap_pte_range during exit_mmap wedges RCU grace period for 13h"
+}

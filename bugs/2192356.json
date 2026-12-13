@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2191149,
+  "id": 2192356,
+  "last_seen": "2026-12-13T23:01:00.637489+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-13T21:41:49.264741+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "BCM43602 Wi-Fi (MacBookPro12,1) broken on 7.0.0-48 with DMAR faults, works on 7.0.0-44 (workaround: iommu=pt)"
+}

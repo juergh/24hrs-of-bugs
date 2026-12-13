@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2191669,
-  "last_seen": "2026-12-12T23:01:01.458378+00:00",
+  "last_seen": "2026-12-13T23:01:00.637489+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -13,5 +13,5 @@
       "type": "package"
     }
   ],
-  "title": "Fi scan fails with -ENOMEM (-12) on 7.0.0-48-generic"
+  "title": "Wi-Fi scan fails with -ENOMEM (-12) on 7.0.0-48-generic"
 }

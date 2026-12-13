@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2192344,
+  "last_seen": "2026-12-13T23:01:00.637489+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-13T18:24:52.106365+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "r8169: RTL8125D receive throughput drops to ~30 Mbit/s with heavy retransmits after upgrading 7.0.0-44 to 7.0.0-48"
+}

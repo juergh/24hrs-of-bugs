@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2192343,
+  "last_seen": "2026-12-13T23:01:00.637489+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-13T17:49:22.228514+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Precision 3650: machine never resumes (hard hang) if USB keyboard/mouse input arrives during S3 suspend entry"
+}

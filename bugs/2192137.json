@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2192137,
+  "last_seen": "2026-12-13T23:01:00.637489+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-13T03:13:23.022768+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Unpatched return thunk in nvidia_modeset with NVIDIA 620.73.04 Open on Ubuntu 26.04.1 and kernel 7.0.0-48-generic"
+}
