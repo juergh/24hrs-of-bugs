@@ -1,0 +1,44 @@
+{
+  "duplicate_of": null,
+  "id": 2192640,
+  "last_seen": "2026-12-14T23:00:58.745178+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-14T22:04:53.266879+00:00",
+      "importance": "Low",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-14T22:05:10.746592+00:00",
+      "importance": "Low",
+      "name": "linux",
+      "series": "resolute",
+      "status": "Confirmed",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-14T22:05:10.746592+00:00",
+      "importance": "Low",
+      "name": "linux",
+      "series": "stonking",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-14T22:05:10.746592+00:00",
+      "importance": "Low",
+      "name": "linux",
+      "series": "tenacious",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "gnome-shell meson shell tests fail at shutdown on slower architectures"
+}

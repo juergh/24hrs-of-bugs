@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2191149,
+  "id": 2192641,
+  "last_seen": "2026-12-14T23:00:58.745178+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-14T22:21:39.856165+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Wifi Broadcom BCM43602 with Kernel 7.0.0.48"
+}

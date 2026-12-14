@@ -1,11 +1,11 @@
 {
   "duplicate_of": null,
-  "id": 2167317,
-  "last_seen": "2026-11-22T09:16:46.343320+00:00",
+  "id": 2192621,
+  "last_seen": "2026-12-14T23:00:58.745178+00:00",
   "targets": [
     {
       "assignee": "unassigned",
-      "date_created": "2026-09-15T09:27:57.363581+00:00",
+      "date_created": "2026-12-14T16:29:36.907036+00:00",
       "importance": "Undecided",
       "name": "linux",
       "series": "",
@@ -13,5 +13,5 @@
       "type": "package"
     }
   ],
-  "title": "Kenrel Panic on V100"
+  "title": "ASUS G15CE: backport nct6775 WMI board entry to Ubuntu 26.04 LTS"
 }

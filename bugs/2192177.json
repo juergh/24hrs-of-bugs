@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2192177,
+  "last_seen": "2026-12-14T23:00:58.745178+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-14T11:32:55.690948+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[regression] 50.1-0ubuntu2.6: brightness control on Intel+NVIDIA hybrid laptop changes nvidia_0 instead of intel_backlight"
+}

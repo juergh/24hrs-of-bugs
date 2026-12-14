@@ -1,0 +1,44 @@
+{
+  "duplicate_of": null,
+  "id": 2192554,
+  "last_seen": "2026-12-14T23:00:58.745178+00:00",
+  "targets": [
+    {
+      "assignee": "AaronMa",
+      "date_created": "2026-12-14T13:40:39.011728+00:00",
+      "importance": "Medium",
+      "name": "linux",
+      "series": "",
+      "status": "In Progress",
+      "type": "package"
+    },
+    {
+      "assignee": "AaronMa",
+      "date_created": "2026-12-14T13:40:40.604770+00:00",
+      "importance": "Medium",
+      "name": "linux",
+      "series": "resolute",
+      "status": "In Progress",
+      "type": "package"
+    },
+    {
+      "assignee": "AaronMa",
+      "date_created": "2026-12-14T13:39:54.500063+00:00",
+      "importance": "Medium",
+      "name": "linux-oem-7.0",
+      "series": "",
+      "status": "In Progress",
+      "type": "package"
+    },
+    {
+      "assignee": "AaronMa",
+      "date_created": "2026-12-14T13:40:40.604770+00:00",
+      "importance": "Medium",
+      "name": "linux-oem-7.0",
+      "series": "resolute",
+      "status": "In Progress",
+      "type": "package"
+    }
+  ],
+  "title": "[SRU] drm/amdgpu: Implement \"color format\" DRM property"
+}

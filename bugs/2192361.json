@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2192361,
+  "last_seen": "2026-12-14T23:00:58.745178+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-13T23:04:02.701698+00:00",
+      "importance": "Undecided",
+      "name": "linux-hwe-7.0",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "ath12k WCN7850 [17cb:1107]: repeated \"Failed to set the requested Country regulatory setting\""
+}

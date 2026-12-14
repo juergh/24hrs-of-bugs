@@ -1,0 +1,35 @@
+{
+  "duplicate_of": null,
+  "id": 2192369,
+  "last_seen": "2026-12-14T23:00:58.745178+00:00",
+  "targets": [
+    {
+      "assignee": "AaronMa",
+      "date_created": "2026-12-14T03:14:25.442885+00:00",
+      "importance": "Medium",
+      "name": "linux-firmware",
+      "series": "",
+      "status": "In Progress",
+      "type": "package"
+    },
+    {
+      "assignee": "AaronMa",
+      "date_created": "2026-12-14T03:19:12.858785+00:00",
+      "importance": "Medium",
+      "name": "linux-firmware",
+      "series": "resolute",
+      "status": "In Progress",
+      "type": "package"
+    },
+    {
+      "assignee": "AaronMa",
+      "date_created": "2026-12-14T03:19:14.845340+00:00",
+      "importance": "Medium",
+      "name": "linux-firmware",
+      "series": "stonking",
+      "status": "In Progress",
+      "type": "package"
+    }
+  ],
+  "title": "[SRU] rtl_bt: update RTL8852BU firmware to fix Bluetooth (0bda:b853)"
+}

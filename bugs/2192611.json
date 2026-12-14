@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2192611,
+  "last_seen": "2026-12-14T23:00:58.745178+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-14T14:58:12.846450+00:00",
+      "importance": "Undecided",
+      "name": "linux-aws",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "linux-aws 7.0.0-1021: AppArmor denies ptrace read between processes of the same container (cri-containerd profile), breaking NGINX reloads"
+}

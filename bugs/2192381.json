@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2178525,
+  "id": 2192381,
+  "last_seen": "2026-12-14T23:00:58.745178+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-14T07:36:01.348345+00:00",
+      "importance": "Undecided",
+      "name": "linux-hwe-7.0",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "ath12k: WCN785x scan Oops leaves SSH and ip addr unresponsive on HP EliteBook 8 G1a (Noble HWE 7.0)"
+}

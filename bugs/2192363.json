@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2192363,
+  "last_seen": "2026-12-14T23:00:58.745178+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-13T23:42:04.738717+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "intel_ipu6_isys: NULL pointer dereference in isys_runtime_pm_suspend() at boot, camera unusable until reboot (regression in 7.0, commit 312c74e6d360)"
+}

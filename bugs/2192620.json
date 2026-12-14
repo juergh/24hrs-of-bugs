@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2192620,
+  "last_seen": "2026-12-14T23:00:58.745178+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-14T16:19:14.274833+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[regression] i915 Valleyview (Bay Trail, device 0f31): constant full-screen display blackouts on 6.17 and 7.0, no issue on 6.8"
+}

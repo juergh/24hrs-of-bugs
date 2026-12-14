@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2192545,
+  "last_seen": "2026-12-14T23:00:58.745178+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-14T12:32:37.361278+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Intel Wi-Fi 7 BE201: Incorrect regulatory domain (ID) and disabled 5 GHz channel 124 on ASUS Zenbook UX3405CA"
+}

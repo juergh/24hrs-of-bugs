@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2176180,
-  "last_seen": "2026-12-12T23:01:01.458378+00:00",
+  "last_seen": "2026-12-14T23:00:58.745178+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -40,7 +40,7 @@
       "type": "package"
     },
     {
-      "assignee": "unassigned",
+      "assignee": "Chris Chiu",
       "date_created": "2026-12-10T08:21:25.772197+00:00",
       "importance": "Undecided",
       "name": "linux-oem-7.3",
