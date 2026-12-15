@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2171570,
-  "last_seen": "2026-11-22T09:16:46.343320+00:00",
+  "last_seen": "2026-12-15T23:01:04.541556+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -9,7 +9,16 @@
       "importance": "Undecided",
       "name": "linux-iot",
       "series": "",
-      "status": "New",
+      "status": "Fix Committed",
+      "type": "package"
+    },
+    {
+      "assignee": "Changwei Zou",
+      "date_created": "2026-12-15T06:20:02.058838+00:00",
+      "importance": "Undecided",
+      "name": "linux-iot",
+      "series": "resolute",
+      "status": "Fix Committed",
       "type": "package"
     }
   ],

@@ -1,14 +1,23 @@
 {
   "duplicate_of": null,
   "id": 2191783,
-  "last_seen": "2026-12-12T23:01:01.458378+00:00",
+  "last_seen": "2026-12-15T23:01:04.541556+00:00",
   "targets": [
     {
-      "assignee": "unassigned",
+      "assignee": "gerald.yang",
       "date_created": "2026-12-11T19:33:12.328706+00:00",
       "importance": "Undecided",
       "name": "linux",
       "series": "",
+      "status": "In Progress",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-15T06:00:18.304790+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "noble",
       "status": "New",
       "type": "package"
     }

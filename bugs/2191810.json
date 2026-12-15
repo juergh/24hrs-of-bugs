@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2191810,
-  "last_seen": "2026-12-12T23:01:01.458378+00:00",
+  "last_seen": "2026-12-15T23:01:04.541556+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -10,6 +10,15 @@
       "name": "linux",
       "series": "",
       "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "Canonical Kernel Team",
+      "date_created": "2026-12-15T10:46:08.807087+00:00",
+      "importance": "Medium",
+      "name": "linux",
+      "series": "stonking",
+      "status": "Triaged",
       "type": "package"
     }
   ],

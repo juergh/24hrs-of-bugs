@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2192663,
+  "last_seen": "2026-12-15T23:01:04.541556+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-15T03:45:34.732246+00:00",
+      "importance": "Undecided",
+      "name": "linux-hwe-7.0",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[Regression] 7.0.0-44: after any clean reboot or poweroff, one RTX 5060 Ti fails at the next boot with Xid 79 \"GPU has fallen off the bus\" (nvidia 615 open); fine on 7.0.0-42"
+}

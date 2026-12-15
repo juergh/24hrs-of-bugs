@@ -1,8 +1,44 @@
 {
   "duplicate_of": null,
   "id": 2173725,
-  "last_seen": "2026-12-11T23:01:00.877463+00:00",
+  "last_seen": "2026-12-15T23:01:04.541556+00:00",
   "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-15T09:54:47.977337+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-15T09:54:47.977337+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "resolute",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-15T09:54:47.977337+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "stonking",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-15T09:54:47.977337+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "tenacious",
+      "status": "New",
+      "type": "package"
+    },
     {
       "assignee": "unassigned",
       "date_created": "2026-11-09T07:28:57.557336+00:00",

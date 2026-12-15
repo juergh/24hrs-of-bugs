@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2192720,
+  "last_seen": "2026-12-15T23:01:04.541556+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-15T15:18:22.409829+00:00",
+      "importance": "Undecided",
+      "name": "linux-hwe-7.0",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "linux-hwe-7.0 7.0.0-44: oops in stop_this_handle on Ryzen 9 6900HX, CPU used RBP instead of R13 for the same instruction twice"
+}

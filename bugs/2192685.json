@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2192685,
+  "last_seen": "2026-12-15T23:01:04.541556+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-15T09:30:21.171200+00:00",
+      "importance": "Undecided",
+      "name": "linux-gcp-7.0",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "NFSv4.1/4.2 client wedged in endless SEQ_MISORDERED loop after nfsd session-slot shrink"
+}

@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2192662,
+  "last_seen": "2026-12-15T23:01:04.541556+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-15T03:43:17.268680+00:00",
+      "importance": "Undecided",
+      "name": "linux-hwe-7.0",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[Regression] 7.0.0-44: Granite Ridge iGPU (1002:13c0, gfx10.3.6) hangs (GFXOFF stalls, gfx/sdma ring timeouts, failed ring reset), freezing the system or causing a hard LOCKUP; 7.0.0-42 is stable"
+}

@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2192703,
+  "last_seen": "2026-12-15T23:01:04.541556+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-15T11:30:04.057269+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Scarlett 2i2 4th Gen firmware 2452: silent capture on Ubuntu 26.04 (scarlett2 backport request)"
+}

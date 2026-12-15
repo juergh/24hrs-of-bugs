@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2192748,
+  "last_seen": "2026-12-15T23:01:04.541556+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-15T22:20:25.322110+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "NTFS3: Permission check on uncached inode ignores stored POSIX ACL (false EACCES)"
+}

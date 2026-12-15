@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2192680,
+  "last_seen": "2026-12-15T23:01:04.541556+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-15T08:02:54.947172+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "BUG: Dentry 000000009a02c0d2{i=3b000000008c9d,n=/} still in use (2) [unmount of cifs cifs]"
+}

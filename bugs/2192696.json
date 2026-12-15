@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2192696,
+  "last_seen": "2026-12-15T23:01:04.541556+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-15T10:57:06.012402+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Dell Latitude 7350 Detachable \u2013 No internal audio \u2013 Missing RT713/RT1320/RT1713 SoundWire machine driver"
+}

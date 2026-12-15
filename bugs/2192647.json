@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2192647,
+  "last_seen": "2026-12-15T23:01:04.541556+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-15T00:33:39.124855+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "HP OmniBook 7 (103C8E12) low speaker volume \u2013 CS35L41 amplifier initialization failure \u2013 request upstream patch backport"
+}

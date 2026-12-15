@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2191149,
+  "id": 2192650,
+  "last_seen": "2026-12-15T23:01:04.541556+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-15T00:57:05.318621+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "brcmfmac: BCM43602 [14e4:43ba] firmware timeouts (brcmf_msgbuf_query_dcmd) since 7.0.0-45 \u2014 Wi-Fi unusable on iMac18,3"
+}

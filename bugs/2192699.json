@@ -1,11 +1,11 @@
 {
   "duplicate_of": null,
-  "id": 2167417,
-  "last_seen": "2026-11-22T09:16:46.343320+00:00",
+  "id": 2192699,
+  "last_seen": "2026-12-15T23:01:04.541556+00:00",
   "targets": [
     {
       "assignee": "unassigned",
-      "date_created": "2026-09-16T03:40:39.088300+00:00",
+      "date_created": "2026-12-15T11:21:35.222449+00:00",
       "importance": "Undecided",
       "name": "linux",
       "series": "",
@@ -13,5 +13,5 @@
       "type": "package"
     }
   ],
-  "title": "[amdgpu] Intermittent lines of screen corruption in GNOME 51"
+  "title": "nfs client task hangs"
 }

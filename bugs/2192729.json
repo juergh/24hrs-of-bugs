@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2192729,
+  "last_seen": "2026-12-15T23:01:04.541556+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-15T17:20:28.201096+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "No internal audio on ASUS Zenbook 14 UX3480AA (Intel Panther Lake) \u2014 sof_sdw lacks match for RT721 on link 2"
+}
