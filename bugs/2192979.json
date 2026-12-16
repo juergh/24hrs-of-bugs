@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2192979,
+  "last_seen": "2026-12-16T23:01:03.276149+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-16T22:01:53.884402+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Panasonic CF-SV1-2 (I219-LM 8086:15fb): no S0ix residency during s2idle with Wake-on-LAN disabled"
+}

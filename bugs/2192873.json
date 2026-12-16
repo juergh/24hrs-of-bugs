@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2192873,
+  "last_seen": "2026-12-16T23:01:03.276149+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-16T16:27:54.121108+00:00",
+      "importance": "Undecided",
+      "name": "linux-raspi",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "HyperPixel 4 is not supported"
+}

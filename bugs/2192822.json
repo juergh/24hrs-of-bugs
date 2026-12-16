@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2192822,
+  "last_seen": "2026-12-16T23:01:03.276149+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-16T11:09:25.177055+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Blank Screen Delay of 6 to 7 Seconds Before Ubuntu Boot Logo Appears in Ubuntu 26.04.01 LTS"
+}

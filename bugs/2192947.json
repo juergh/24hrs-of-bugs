@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2192947,
+  "last_seen": "2026-12-16T23:01:03.276149+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-16T19:14:09.047778+00:00",
+      "importance": "Undecided",
+      "name": "linux-hwe-5.15",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[SRU Focal 5.15.0-217] rtl8821ce-dkms fails to build on kernel 5.15.0-217-generic (bad exit status: 2)"
+}

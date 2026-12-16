@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2192137,
-  "last_seen": "2026-12-14T23:00:58.745178+00:00",
+  "last_seen": "2026-12-16T23:01:03.276149+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -9,6 +9,15 @@
       "importance": "Undecided",
       "name": "linux",
       "series": "",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "Jacob Martin",
+      "date_created": "2026-12-16T11:43:16.506119+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "resolute",
       "status": "New",
       "type": "package"
     }

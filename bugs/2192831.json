@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2191149,
+  "id": 2192831,
+  "last_seen": "2026-12-16T23:01:03.276149+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-16T13:14:07.308389+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "brcmfmac: BCM4350 (MacBook10,1) Wi-Fi broken since 7.0.0-45: IOMMU DMAR read faults on RX buffers after \"Set DMA direction for msgbuf packet IDs\""
+}

@@ -1,11 +1,11 @@
 {
   "duplicate_of": null,
-  "id": 2167609,
-  "last_seen": "2026-11-22T09:16:46.343320+00:00",
+  "id": 2192845,
+  "last_seen": "2026-12-16T23:01:03.276149+00:00",
   "targets": [
     {
       "assignee": "unassigned",
-      "date_created": "2026-09-17T15:13:31.392731+00:00",
+      "date_created": "2026-12-16T14:20:13.874591+00:00",
       "importance": "Undecided",
       "name": "linux",
       "series": "",
@@ -14,13 +14,13 @@
     },
     {
       "assignee": "Alice C. Munduruca",
-      "date_created": "2026-09-17T15:13:41.721819+00:00",
+      "date_created": "2026-12-16T14:20:22.326070+00:00",
       "importance": "Medium",
       "name": "linux",
       "series": "resolute",
-      "status": "Fix Committed",
+      "status": "In Progress",
       "type": "package"
     }
   ],
-  "title": "Resolute update: upstream stable patchset 2026-09-17"
+  "title": "Resolute update: upstream stable patchset 2026-12-16"
 }

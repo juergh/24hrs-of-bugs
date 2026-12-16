@@ -1,0 +1,26 @@
+{
+  "duplicate_of": null,
+  "id": 2192790,
+  "last_seen": "2026-12-16T23:01:03.276149+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-16T08:03:08.073856+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "Fix Released",
+      "type": "package"
+    },
+    {
+      "assignee": "Thormund Tay",
+      "date_created": "2026-12-16T08:03:38.737839+00:00",
+      "importance": "High",
+      "name": "linux",
+      "series": "resolute",
+      "status": "In Progress",
+      "type": "package"
+    }
+  ],
+  "title": "VM hangs at boot on ESXi when guest has enabled iommu on AMD host"
+}

@@ -1,0 +1,26 @@
+{
+  "duplicate_of": null,
+  "id": 2192860,
+  "last_seen": "2026-12-16T23:01:03.276149+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-16T15:59:23.660565+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "Confirmed",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-16T15:59:42.368340+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "noble",
+      "status": "Confirmed",
+      "type": "package"
+    }
+  ],
+  "title": "selftest net:fib_nexthops.sh \"Fdb mac without nexthop group aged out\" intermittently fails due to deferrable vxlan GC timer"
+}

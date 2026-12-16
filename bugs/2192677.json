@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2192677,
+  "last_seen": "2026-12-16T23:01:03.276149+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-15T07:08:49.283568+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "ACPI GPE42 and INT3400 thermal event storm causing systemd-udevd memory growth and desktop stuttering on Lenovo 3717"
+}

@@ -1,26 +1,26 @@
 {
   "duplicate_of": null,
   "id": 2191783,
-  "last_seen": "2026-12-15T23:01:04.541556+00:00",
+  "last_seen": "2026-12-16T23:01:03.276149+00:00",
   "targets": [
     {
-      "assignee": "gerald.yang",
+      "assignee": "unassigned",
       "date_created": "2026-12-11T19:33:12.328706+00:00",
       "importance": "Undecided",
       "name": "linux",
       "series": "",
-      "status": "In Progress",
+      "status": "Fix Released",
       "type": "package"
     },
     {
-      "assignee": "unassigned",
+      "assignee": "gerald.yang",
       "date_created": "2026-12-15T06:00:18.304790+00:00",
-      "importance": "Undecided",
+      "importance": "High",
       "name": "linux",
       "series": "noble",
-      "status": "New",
+      "status": "In Progress",
       "type": "package"
     }
   ],
-  "title": "Noble 6.8: hardware-GRO TCP packets get SKB_GSO_TCP_FIXEDID in tcp4_gro_complete() and are re-segmented before KVM tap devices (bnxt_en BCM57414), collapsing VM receive throughput"
+  "title": "hardware-GRO TCP packets get SKB_GSO_TCP_FIXEDID in tcp4_gro_complete() and are re-segmented before KVM tap devices (bnxt_en BCM57414), collapsing VM receive throughput"
 }

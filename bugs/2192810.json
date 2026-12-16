@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2191149,
+  "id": 2192810,
+  "last_seen": "2026-12-16T23:01:03.276149+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-16T09:53:20.523429+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[MacBookPro12,1] BCM43602/brcmfmac: Wi-Fi firmware hangs with dcmd timeouts on 7.0.0-48-generic (regression from 7.0.0-44-generic)"
+}

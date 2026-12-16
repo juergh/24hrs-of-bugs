@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2192775,
+  "last_seen": "2026-12-16T23:01:03.276149+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-16T03:09:42.589317+00:00",
+      "importance": "Undecided",
+      "name": "linux-raspi",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Pi 5: VL805 xHCI (1106:3483) on external PCIe fails to probe with -12 on 6.8.0-1068.72-raspi, works on 1064.68"
+}

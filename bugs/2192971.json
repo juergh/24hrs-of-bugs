@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2192971,
+  "last_seen": "2026-12-16T23:01:03.276149+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-16T20:13:32.310934+00:00",
+      "importance": "Undecided",
+      "name": "linux-restricted-modules",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "nvidia-modeset.ko (620-open): most return sites missing from .return_sites, \"Unpatched return thunk in use\" on every boot"
+}

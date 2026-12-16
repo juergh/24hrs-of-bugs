@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2191149,
+  "id": 2192805,
+  "last_seen": "2026-12-16T23:01:03.276149+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-16T09:16:58.376721+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "brcmfmac: BCM4350 [14e4:43a3] firmware crash on 7.0.0-48 (regression from 7.0.0-44) on MacBookPro13,1"
+}

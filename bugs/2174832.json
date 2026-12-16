@@ -1,12 +1,12 @@
 {
   "duplicate_of": null,
   "id": 2174832,
-  "last_seen": "2026-11-25T01:00:43.706558+00:00",
+  "last_seen": "2026-12-16T23:01:03.276149+00:00",
   "targets": [
     {
-      "assignee": "unassigned",
+      "assignee": "You-Sheng Yang",
       "date_created": "2026-11-18T13:29:19.085734+00:00",
-      "importance": "Undecided",
+      "importance": "High",
       "name": "linux",
       "series": "",
       "status": "Incomplete",
@@ -31,9 +31,9 @@
       "type": "package"
     },
     {
-      "assignee": "unassigned",
+      "assignee": "You-Sheng Yang",
       "date_created": "2026-11-18T13:30:48.489610+00:00",
-      "importance": "Undecided",
+      "importance": "High",
       "name": "linux",
       "series": "tenacious",
       "status": "Incomplete",
@@ -49,12 +49,12 @@
       "type": "package"
     },
     {
-      "assignee": "unassigned",
+      "assignee": "You-Sheng Yang",
       "date_created": "2026-11-18T13:30:48.489610+00:00",
-      "importance": "Undecided",
+      "importance": "High",
       "name": "linux-oem-7.3",
       "series": "resolute",
-      "status": "Incomplete",
+      "status": "In Progress",
       "type": "package"
     },
     {

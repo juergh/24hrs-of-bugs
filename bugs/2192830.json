@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2192830,
+  "last_seen": "2026-12-16T23:01:03.276149+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-16T13:13:57.828394+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[REGRESSION] ALSA: ALC287 speaker chirp on ThinkPad 17aa:231f"
+}

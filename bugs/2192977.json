@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2192977,
+  "last_seen": "2026-12-16T23:01:03.276149+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-16T21:35:04.855030+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "BIOS N4WET27W (1.10) on a Lenovo ThinkPad P16s Gen 5 breaks audio, wifi "
+}

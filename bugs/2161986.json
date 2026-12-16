@@ -1,0 +1,35 @@
+{
+  "duplicate_of": null,
+  "id": 2161986,
+  "last_seen": "2026-12-16T23:01:03.276149+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-16T19:04:21.184704+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "Alice C. Munduruca",
+      "date_created": "2026-12-16T19:06:04.465095+00:00",
+      "importance": "Medium",
+      "name": "linux",
+      "series": "noble",
+      "status": "In Progress",
+      "type": "package"
+    },
+    {
+      "assignee": "Alice C. Munduruca",
+      "date_created": "2026-12-16T19:06:04.465095+00:00",
+      "importance": "Medium",
+      "name": "linux",
+      "series": "resolute",
+      "status": "In Progress",
+      "type": "package"
+    }
+  ],
+  "title": "linux-aws-7.0: KEXEC_HANDOVER_ENABLE_DEFAULT=y reserves ~316MB at boot and OOM-kills 512MB EC2 instances (t3a.nano)"
+}

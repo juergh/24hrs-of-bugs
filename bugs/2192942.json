@@ -1,0 +1,35 @@
+{
+  "duplicate_of": null,
+  "id": 2192942,
+  "last_seen": "2026-12-16T23:01:03.276149+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-16T18:19:28.213623+00:00",
+      "importance": "Undecided",
+      "name": "linux-nvidia-7.0",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-16T18:19:39.516770+00:00",
+      "importance": "Undecided",
+      "name": "linux-nvidia-7.3",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-16T18:18:57.438553+00:00",
+      "importance": "Undecided",
+      "name": "linux-nvidia-bos",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[linux-nvidia]: MediaTek Power Wrap needs a kernel command line workaround on DGX Spark"
+}
