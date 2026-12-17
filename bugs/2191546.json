@@ -1,8 +1,35 @@
 {
   "duplicate_of": null,
   "id": 2191546,
-  "last_seen": "2026-12-11T23:01:00.877463+00:00",
+  "last_seen": "2026-12-17T23:04:04.696904+00:00",
   "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-17T04:49:53.439292+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-17T04:49:53.439292+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "resolute",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "Leo Lin",
+      "date_created": "2026-12-17T04:49:53.439292+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "stonking",
+      "status": "New",
+      "type": "package"
+    },
     {
       "assignee": "Leo Lin",
       "date_created": "2026-12-10T08:53:12.411283+00:00",
@@ -10,6 +37,24 @@
       "name": "linux-oem-7.3",
       "series": "",
       "status": "In Progress",
+      "type": "package"
+    },
+    {
+      "assignee": "Leo Lin",
+      "date_created": "2026-12-17T04:49:39.543973+00:00",
+      "importance": "Undecided",
+      "name": "linux-oem-7.3",
+      "series": "resolute",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-17T04:49:39.543973+00:00",
+      "importance": "Undecided",
+      "name": "linux-oem-7.3",
+      "series": "stonking",
+      "status": "Invalid",
       "type": "package"
     }
   ],

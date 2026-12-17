@@ -1,0 +1,62 @@
+{
+  "duplicate_of": null,
+  "id": 2193289,
+  "last_seen": "2026-12-17T23:04:04.696904+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-17T18:33:24.328107+00:00",
+      "importance": "Undecided",
+      "name": "linux-gcp",
+      "series": "",
+      "status": "In Progress",
+      "type": "package"
+    },
+    {
+      "assignee": "Rickey Castillo Valenzuela",
+      "date_created": "2026-12-17T18:54:02.274387+00:00",
+      "importance": "Undecided",
+      "name": "linux-gcp",
+      "series": "resolute",
+      "status": "In Progress",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-17T18:54:54.245619+00:00",
+      "importance": "Undecided",
+      "name": "linux-gcp-nvidia",
+      "series": "",
+      "status": "Fix Committed",
+      "type": "package"
+    },
+    {
+      "assignee": "Rickey Castillo Valenzuela",
+      "date_created": "2026-12-17T18:54:54.245619+00:00",
+      "importance": "Undecided",
+      "name": "linux-gcp-nvidia",
+      "series": "resolute",
+      "status": "Fix Committed",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-17T18:54:33.562979+00:00",
+      "importance": "Undecided",
+      "name": "linux-gke",
+      "series": "",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "Rickey Castillo Valenzuela",
+      "date_created": "2026-12-17T18:54:33.562979+00:00",
+      "importance": "Undecided",
+      "name": "linux-gke",
+      "series": "resolute",
+      "status": "Invalid",
+      "type": "package"
+    }
+  ],
+  "title": "Fix OOM in 64K GCP kernels"
+}

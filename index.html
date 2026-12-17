@@ -385,15 +385,15 @@ tr.k-details {
 <header class="k-head"><span class="k-logo">U</span><h1>Ubuntu kernel targets &mdash; Opened bugs</h1></header>
 <main>
 <h2>Bugs opened against Ubuntu kernel targets</h2>
-<p class="k-sub">Bugs filed against Ubuntu kernel targets on Launchpad in the last 90 days &middot; data as of 2026-12-16 23:01 UTC.</p>
+<p class="k-sub">Bugs filed against Ubuntu kernel targets on Launchpad in the last 90 days &middot; data as of 2026-12-17 23:04 UTC.</p>
 
 <div class="k-filter-box" id="k-filter-box">
   <div class="k-filter-row">
     <span class="k-filter-label">Date:</span>
     <div class="k-ranges" id="k-ranges">
-      <button type="button" class="k-range-btn is-active" data-slug="24-hours" data-days="1">24 hours <span class="k-range-count">24</span></button>
-      <button type="button" class="k-range-btn" data-slug="7-days" data-days="7">7 days <span class="k-range-count">140</span></button>
-      <button type="button" class="k-range-btn" data-slug="30-days" data-days="30">30 days <span class="k-range-count">495</span></button>
+      <button type="button" class="k-range-btn is-active" data-slug="24-hours" data-days="1">24 hours <span class="k-range-count">12</span></button>
+      <button type="button" class="k-range-btn" data-slug="7-days" data-days="7">7 days <span class="k-range-count">125</span></button>
+      <button type="button" class="k-range-btn" data-slug="30-days" data-days="30">30 days <span class="k-range-count">490</span></button>
       <button type="button" class="k-range-btn" data-slug="90-days" data-days="90">90 days <span class="k-range-count">1405</span></button>
       <span class="k-custom-range">
         <input type="date" id="k-date-from" class="k-date-input" aria-label="From date">
@@ -448,11 +448,11 @@ tr.k-details {
     <label class="k-check"><input type="checkbox" id="k-verbose-toggle"> Show task details</label>
   </div>
   <div class="k-filter-status">
-    <span id="k-filter-count">Showing 24 of 1405 bugs</span>
+    <span id="k-filter-count">Showing 12 of 1405 bugs</span>
   </div>
 </div>
 
-<table id="k-bugs-table" data-as-of="2026-12-16T23:01:03.276149+00:00">
+<table id="k-bugs-table" data-as-of="2026-12-17T23:04:04.696904+00:00">
 <colgroup>
   <col class="col-arrow">
   <col class="col-bug">
@@ -476,6 +476,336 @@ tr.k-details {
 </tr>
 </thead>
 <tbody>
+<tr class="k-bug" data-series="" data-targets="linux" data-opened="2026-12-17T21:41:03.593826+00:00" data-state="open">
+  <td class="k-toggle-cell"></td>
+  <td class="k-id"><a href="https://bugs.launchpad.net/bugs/2193304" target="_blank" rel="noopener">#2193304</a></td>
+  <td class="k-title" title="tty: set_termios() livelocks ignoring SIGKILL when the tty write lock is held by a blocked writer">tty: set_termios() livelocks ignoring SIGKILL when the tty write lock is held by a blocked writer</td>
+  <td>&mdash;</td>
+  <td>Undecided</td>
+  <td>New</td>
+  <td>unassigned</td>
+  <td class="k-targets" title="linux">linux</td>
+</tr>
+<tr class="k-bug k-expandable" data-series="resolute" data-targets="linux-gcp linux-gcp-nvidia linux-gke" data-opened="2026-12-17T18:54:54.245619+00:00" data-state="open">
+  <td class="k-toggle-cell"><button type="button" class="k-toggle" title="Toggle task details" aria-label="Toggle task details">&#9656;</button></td>
+  <td class="k-id"><a href="https://bugs.launchpad.net/bugs/2193289" target="_blank" rel="noopener">#2193289</a></td>
+  <td class="k-title" title="Fix OOM in 64K GCP kernels">Fix OOM in 64K GCP kernels</td>
+  <td><span class="k-multiple" title="resolute">multiple</span></td>
+  <td>Undecided</td>
+  <td><span class="k-multiple" title="In Progress, Fix Committed">Open</span></td>
+  <td><span class="k-multiple" title="unassigned, Rickey Castillo Valenzuela">multiple</span></td>
+  <td class="k-targets" title="linux-gcp linux-gcp-nvidia linux-gke">linux-gcp, linux-gcp-nvidia, <span class="k-target-inactive" title="No active task on this target">linux-gke</span></td>
+</tr>
+<tr class="k-details" data-state="open">
+  <td></td>
+  <td></td>
+  <td class="k-opened" title="Opened (UTC)">2026-12-17 18:33</td>
+  <td>&mdash;</td>
+  <td>Undecided</td>
+  <td>In Progress</td>
+  <td>unassigned</td>
+  <td class="k-targets">linux-gcp</td>
+</tr>
+<tr class="k-details" data-state="open">
+  <td></td>
+  <td></td>
+  <td class="k-opened" title="Opened (UTC)">2026-12-17 18:54</td>
+  <td>resolute</td>
+  <td>Undecided</td>
+  <td>In Progress</td>
+  <td>Rickey Castillo Valenzuela</td>
+  <td class="k-targets">linux-gcp</td>
+</tr>
+<tr class="k-details" data-state="open">
+  <td></td>
+  <td></td>
+  <td class="k-opened" title="Opened (UTC)">2026-12-17 18:54</td>
+  <td>&mdash;</td>
+  <td>Undecided</td>
+  <td>Fix Committed</td>
+  <td>unassigned</td>
+  <td class="k-targets">linux-gcp-nvidia</td>
+</tr>
+<tr class="k-details" data-state="open">
+  <td></td>
+  <td></td>
+  <td class="k-opened" title="Opened (UTC)">2026-12-17 18:54</td>
+  <td>resolute</td>
+  <td>Undecided</td>
+  <td>Fix Committed</td>
+  <td>Rickey Castillo Valenzuela</td>
+  <td class="k-targets">linux-gcp-nvidia</td>
+</tr>
+<tr class="k-details k-inactive" data-state="closed">
+  <td></td>
+  <td></td>
+  <td class="k-opened" title="Opened (UTC)">2026-12-17 18:54</td>
+  <td>&mdash;</td>
+  <td>Undecided</td>
+  <td>Invalid</td>
+  <td>unassigned</td>
+  <td class="k-targets">linux-gke</td>
+</tr>
+<tr class="k-details k-inactive" data-state="closed">
+  <td></td>
+  <td></td>
+  <td class="k-opened" title="Opened (UTC)">2026-12-17 18:54</td>
+  <td>resolute</td>
+  <td>Undecided</td>
+  <td>Invalid</td>
+  <td>Rickey Castillo Valenzuela</td>
+  <td class="k-targets">linux-gke</td>
+</tr>
+<tr class="k-bug" data-series="" data-targets="linux-hwe-7.0" data-opened="2026-12-17T18:34:07.340676+00:00" data-state="open">
+  <td class="k-toggle-cell"></td>
+  <td class="k-id"><a href="https://bugs.launchpad.net/bugs/2193290" target="_blank" rel="noopener">#2193290</a></td>
+  <td class="k-title" title="[Huawei MateBook D15 / Intel Comet Lake CNVi] Wi-Fi disconnects every minute on kernel 7.0.0-44 (iwlwifi Unhandled alg: 0x71b)">[Huawei MateBook D15 / Intel Comet Lake CNVi] Wi-Fi disconnects every minute on kernel 7.0.0-44 (iwlwifi Unhandled alg: 0x71b)</td>
+  <td>&mdash;</td>
+  <td>Undecided</td>
+  <td>New</td>
+  <td>unassigned</td>
+  <td class="k-targets" title="linux-hwe-7.0">linux-hwe-7.0</td>
+</tr>
+<tr class="k-bug" data-series="" data-targets="linux" data-opened="2026-12-17T18:00:28.159909+00:00" data-state="open">
+  <td class="k-toggle-cell"></td>
+  <td class="k-id"><a href="https://bugs.launchpad.net/bugs/2193284" target="_blank" rel="noopener">#2193284</a></td>
+  <td class="k-title" title="[26.10 regression] Boot hangs at Plymouth with nouveau on NVIDIA GeForce GT 520 (GF119)">[26.10 regression] Boot hangs at Plymouth with nouveau on NVIDIA GeForce GT 520 (GF119)</td>
+  <td>&mdash;</td>
+  <td>Undecided</td>
+  <td>New</td>
+  <td>unassigned</td>
+  <td class="k-targets" title="linux">linux</td>
+</tr>
+<tr class="k-bug" data-series="" data-targets="linux" data-opened="2026-12-17T16:50:12.153105+00:00" data-state="open">
+  <td class="k-toggle-cell"></td>
+  <td class="k-id"><a href="https://bugs.launchpad.net/bugs/2193275" target="_blank" rel="noopener">#2193275</a></td>
+  <td class="k-title" title="[e1000e] Intel I219-V fails to initialize on kernel 7.0.0-48 - Lenovo ThinkCentre M90n-1">[e1000e] Intel I219-V fails to initialize on kernel 7.0.0-48 - Lenovo ThinkCentre M90n-1</td>
+  <td>&mdash;</td>
+  <td>Undecided</td>
+  <td>New</td>
+  <td>unassigned</td>
+  <td class="k-targets" title="linux">linux</td>
+</tr>
+<tr class="k-bug" data-series="" data-targets="canonical-kernel-snaps" data-opened="2026-12-17T16:45:04.830606+00:00" data-state="open">
+  <td class="k-toggle-cell"></td>
+  <td class="k-id"><a href="https://bugs.launchpad.net/bugs/2193274" target="_blank" rel="noopener">#2193274</a></td>
+  <td class="k-title" title="nvidia-smi is not available natively or in containers when the NVIDIA driver comes from kernel snap components">nvidia-smi is not available natively or in containers when the NVIDIA driver comes from kernel snap components</td>
+  <td>&mdash;</td>
+  <td>Undecided</td>
+  <td>New</td>
+  <td>unassigned</td>
+  <td class="k-targets" title="canonical-kernel-snaps">canonical-kernel-snaps</td>
+</tr>
+<tr class="k-bug" data-series="" data-targets="linux" data-opened="2026-12-17T15:57:34.344634+00:00" data-state="open">
+  <td class="k-toggle-cell"></td>
+  <td class="k-id"><a href="https://bugs.launchpad.net/bugs/2193270" target="_blank" rel="noopener">#2193270</a></td>
+  <td class="k-title" title="Kernel panic in __run_timers (LIST_POISON) after workqueue.c:2354 warnings from audit_cache_work_function">Kernel panic in __run_timers (LIST_POISON) after workqueue.c:2354 warnings from audit_cache_work_function</td>
+  <td>&mdash;</td>
+  <td>Undecided</td>
+  <td>New</td>
+  <td>unassigned</td>
+  <td class="k-targets" title="linux">linux</td>
+</tr>
+<tr class="k-bug" data-series="" data-targets="linux" data-opened="2026-12-17T13:19:55.996370+00:00" data-state="open">
+  <td class="k-toggle-cell"></td>
+  <td class="k-id"><a href="https://bugs.launchpad.net/bugs/2193253" target="_blank" rel="noopener">#2193253</a></td>
+  <td class="k-title" title="Failed to put system to sleep. System resumed again: Device or resource busy">Failed to put system to sleep. System resumed again: Device or resource busy</td>
+  <td>&mdash;</td>
+  <td>Undecided</td>
+  <td>New</td>
+  <td>unassigned</td>
+  <td class="k-targets" title="linux">linux</td>
+</tr>
+<tr class="k-bug" data-series="" data-targets="linux" data-opened="2026-12-17T11:54:57.380780+00:00" data-state="open">
+  <td class="k-toggle-cell"></td>
+  <td class="k-id"><a href="https://bugs.launchpad.net/bugs/2193249" target="_blank" rel="noopener">#2193249</a></td>
+  <td class="k-title" title="thunderbolt: XDomain link to Apple Mac17,6 drops after 3-5 s; please backport f1ae606eb404">thunderbolt: XDomain link to Apple Mac17,6 drops after 3-5 s; please backport f1ae606eb404</td>
+  <td>&mdash;</td>
+  <td>Undecided</td>
+  <td>New</td>
+  <td>unassigned</td>
+  <td class="k-targets" title="linux">linux</td>
+</tr>
+<tr class="k-bug k-expandable" data-series="stonking tenacious" data-targets="linux-firmware-intel-misc" data-opened="2026-12-17T06:39:04.082966+00:00" data-state="open">
+  <td class="k-toggle-cell"><button type="button" class="k-toggle" title="Toggle task details" aria-label="Toggle task details">&#9656;</button></td>
+  <td class="k-id"><a href="https://bugs.launchpad.net/bugs/2193093" target="_blank" rel="noopener">#2193093</a></td>
+  <td class="k-title" title="Update Intel ISH firmware on Nova Lake H platforms for DELL devices">Update Intel ISH firmware on Nova Lake H platforms for DELL devices</td>
+  <td><span class="k-multiple" title="stonking, tenacious">multiple</span></td>
+  <td>High</td>
+  <td>In Progress</td>
+  <td>You-Sheng Yang</td>
+  <td class="k-targets" title="linux-firmware-intel-misc">linux-firmware-intel-misc</td>
+</tr>
+<tr class="k-details" data-state="open">
+  <td></td>
+  <td></td>
+  <td class="k-opened" title="Opened (UTC)">2026-12-17 06:38</td>
+  <td>&mdash;</td>
+  <td>High</td>
+  <td>In Progress</td>
+  <td>You-Sheng Yang</td>
+  <td class="k-targets">linux-firmware-intel-misc</td>
+</tr>
+<tr class="k-details" data-state="open">
+  <td></td>
+  <td></td>
+  <td class="k-opened" title="Opened (UTC)">2026-12-17 06:39</td>
+  <td>stonking</td>
+  <td>High</td>
+  <td>In Progress</td>
+  <td>You-Sheng Yang</td>
+  <td class="k-targets">linux-firmware-intel-misc</td>
+</tr>
+<tr class="k-details" data-state="open">
+  <td></td>
+  <td></td>
+  <td class="k-opened" title="Opened (UTC)">2026-12-17 06:39</td>
+  <td>tenacious</td>
+  <td>High</td>
+  <td>In Progress</td>
+  <td>You-Sheng Yang</td>
+  <td class="k-targets">linux-firmware-intel-misc</td>
+</tr>
+<tr class="k-bug k-expandable" data-series="resolute stonking" data-targets="linux linux-oem-7.3" data-opened="2026-12-17T04:49:53.439292+00:00" data-state="open">
+  <td class="k-toggle-cell"><button type="button" class="k-toggle" title="Toggle task details" aria-label="Toggle task details">&#9656;</button></td>
+  <td class="k-id"><a href="https://bugs.launchpad.net/bugs/2191546" target="_blank" rel="noopener">#2191546</a></td>
+  <td class="k-title" title="[SRU] Fix domain UID collision in thunderbolt module">[SRU] Fix domain UID collision in thunderbolt module</td>
+  <td><span class="k-multiple" title="resolute, stonking">multiple</span></td>
+  <td>Undecided</td>
+  <td><span class="k-multiple" title="New, In Progress">Open</span></td>
+  <td><span class="k-multiple" title="unassigned, Leo Lin">multiple</span></td>
+  <td class="k-targets" title="linux linux-oem-7.3">linux, linux-oem-7.3</td>
+</tr>
+<tr class="k-details" data-state="open">
+  <td></td>
+  <td></td>
+  <td class="k-opened" title="Opened (UTC)">2026-12-17 04:49</td>
+  <td>&mdash;</td>
+  <td>Undecided</td>
+  <td>New</td>
+  <td>unassigned</td>
+  <td class="k-targets">linux</td>
+</tr>
+<tr class="k-details" data-state="open">
+  <td></td>
+  <td></td>
+  <td class="k-opened" title="Opened (UTC)">2026-12-17 04:49</td>
+  <td>resolute</td>
+  <td>Undecided</td>
+  <td>New</td>
+  <td>unassigned</td>
+  <td class="k-targets">linux</td>
+</tr>
+<tr class="k-details" data-state="open">
+  <td></td>
+  <td></td>
+  <td class="k-opened" title="Opened (UTC)">2026-12-17 04:49</td>
+  <td>stonking</td>
+  <td>Undecided</td>
+  <td>New</td>
+  <td>Leo Lin</td>
+  <td class="k-targets">linux</td>
+</tr>
+<tr class="k-details" data-state="open">
+  <td></td>
+  <td></td>
+  <td class="k-opened" title="Opened (UTC)">2026-12-10 08:53</td>
+  <td>&mdash;</td>
+  <td>Undecided</td>
+  <td>In Progress</td>
+  <td>Leo Lin</td>
+  <td class="k-targets">linux-oem-7.3</td>
+</tr>
+<tr class="k-details" data-state="open">
+  <td></td>
+  <td></td>
+  <td class="k-opened" title="Opened (UTC)">2026-12-17 04:49</td>
+  <td>resolute</td>
+  <td>Undecided</td>
+  <td>New</td>
+  <td>Leo Lin</td>
+  <td class="k-targets">linux-oem-7.3</td>
+</tr>
+<tr class="k-details k-inactive" data-state="closed">
+  <td></td>
+  <td></td>
+  <td class="k-opened" title="Opened (UTC)">2026-12-17 04:49</td>
+  <td>stonking</td>
+  <td>Undecided</td>
+  <td>Invalid</td>
+  <td>unassigned</td>
+  <td class="k-targets">linux-oem-7.3</td>
+</tr>
+<tr class="k-bug k-expandable" data-series="resolute stonking" data-targets="linux linux-oem-7.3" data-opened="2026-12-17T04:48:55.914328+00:00" data-state="open">
+  <td class="k-toggle-cell"><button type="button" class="k-toggle" title="Toggle task details" aria-label="Toggle task details">&#9656;</button></td>
+  <td class="k-id"><a href="https://bugs.launchpad.net/bugs/2191427" target="_blank" rel="noopener">#2191427</a></td>
+  <td class="k-title" title="[SRU] fwts reports errors when handling MIPI camera&#39;s IOMMU group">[SRU] fwts reports errors when handling MIPI camera&#39;s IOMMU group</td>
+  <td><span class="k-multiple" title="resolute, stonking">multiple</span></td>
+  <td>Undecided</td>
+  <td><span class="k-multiple" title="New, In Progress">Open</span></td>
+  <td><span class="k-multiple" title="unassigned, Leo Lin">multiple</span></td>
+  <td class="k-targets" title="linux linux-oem-7.3">linux, linux-oem-7.3</td>
+</tr>
+<tr class="k-details" data-state="open">
+  <td></td>
+  <td></td>
+  <td class="k-opened" title="Opened (UTC)">2026-12-17 04:48</td>
+  <td>&mdash;</td>
+  <td>Undecided</td>
+  <td>New</td>
+  <td>unassigned</td>
+  <td class="k-targets">linux</td>
+</tr>
+<tr class="k-details" data-state="open">
+  <td></td>
+  <td></td>
+  <td class="k-opened" title="Opened (UTC)">2026-12-17 04:48</td>
+  <td>resolute</td>
+  <td>Undecided</td>
+  <td>New</td>
+  <td>unassigned</td>
+  <td class="k-targets">linux</td>
+</tr>
+<tr class="k-details" data-state="open">
+  <td></td>
+  <td></td>
+  <td class="k-opened" title="Opened (UTC)">2026-12-17 04:48</td>
+  <td>stonking</td>
+  <td>Undecided</td>
+  <td>New</td>
+  <td>Leo Lin</td>
+  <td class="k-targets">linux</td>
+</tr>
+<tr class="k-details" data-state="open">
+  <td></td>
+  <td></td>
+  <td class="k-opened" title="Opened (UTC)">2026-12-09 05:12</td>
+  <td>&mdash;</td>
+  <td>Undecided</td>
+  <td>In Progress</td>
+  <td>Leo Lin</td>
+  <td class="k-targets">linux-oem-7.3</td>
+</tr>
+<tr class="k-details" data-state="open">
+  <td></td>
+  <td></td>
+  <td class="k-opened" title="Opened (UTC)">2026-12-17 04:48</td>
+  <td>resolute</td>
+  <td>Undecided</td>
+  <td>New</td>
+  <td>Leo Lin</td>
+  <td class="k-targets">linux-oem-7.3</td>
+</tr>
+<tr class="k-details k-inactive" data-state="closed">
+  <td></td>
+  <td></td>
+  <td class="k-opened" title="Opened (UTC)">2026-12-17 04:48</td>
+  <td>stonking</td>
+  <td>Undecided</td>
+  <td>Invalid</td>
+  <td>unassigned</td>
+  <td class="k-targets">linux-oem-7.3</td>
+</tr>
 <tr class="k-bug" data-series="" data-targets="linux-gcp" data-opened="2026-12-16T22:05:27.608388+00:00" data-state="open">
   <td class="k-toggle-cell"></td>
   <td class="k-id"><a href="https://bugs.launchpad.net/bugs/2192980" target="_blank" rel="noopener">#2192980</a></td>
@@ -521,8 +851,8 @@ tr.k-details {
   <td class="k-id"><a href="https://bugs.launchpad.net/bugs/2192947" target="_blank" rel="noopener">#2192947</a></td>
   <td class="k-title" title="[SRU Focal 5.15.0-217] rtl8821ce-dkms fails to build on kernel 5.15.0-217-generic (bad exit status: 2)">[SRU Focal 5.15.0-217] rtl8821ce-dkms fails to build on kernel 5.15.0-217-generic (bad exit status: 2)</td>
   <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>New</td>
+  <td>High</td>
+  <td>Confirmed</td>
   <td>unassigned</td>
   <td class="k-targets" title="linux-hwe-5.15">linux-hwe-5.15</td>
 </tr>
@@ -662,7 +992,7 @@ tr.k-details {
   <td class="k-title" title="Resolute update: upstream stable patchset 2026-12-16">Resolute update: upstream stable patchset 2026-12-16</td>
   <td>resolute</td>
   <td>Medium</td>
-  <td>In Progress</td>
+  <td>Fix Committed</td>
   <td>Alice C. Munduruca</td>
   <td class="k-targets" title="linux">linux</td>
 </tr>
@@ -682,7 +1012,7 @@ tr.k-details {
   <td class="k-opened" title="Opened (UTC)">2026-12-16 14:20</td>
   <td>resolute</td>
   <td>Medium</td>
-  <td>In Progress</td>
+  <td>Fix Committed</td>
   <td>Alice C. Munduruca</td>
   <td class="k-targets">linux</td>
 </tr>
@@ -706,15 +1036,15 @@ tr.k-details {
   <td>unassigned</td>
   <td class="k-targets" title="linux">linux</td>
 </tr>
-<tr class="k-bug" data-series="" data-targets="linux" data-opened="2026-12-16T13:06:56.492454+00:00" data-state="open">
+<tr class="k-bug k-inactive-row" data-series="" data-targets="linux" data-opened="2026-12-16T13:06:56.492454+00:00" data-state="closed">
   <td class="k-toggle-cell"></td>
   <td class="k-id"><a href="https://bugs.launchpad.net/bugs/2192829" target="_blank" rel="noopener">#2192829</a></td>
   <td class="k-title" title="wifi speed is stuck at lower rate ">wifi speed is stuck at lower rate </td>
   <td>&mdash;</td>
   <td>Undecided</td>
-  <td>New</td>
+  <td>Invalid</td>
   <td>unassigned</td>
-  <td class="k-targets" title="linux">linux</td>
+  <td class="k-targets" title="linux"><span class="k-target-inactive" title="No active task on this target">linux</span></td>
 </tr>
 <tr class="k-bug k-expandable" data-series="resolute" data-targets="linux" data-opened="2026-12-16T11:43:16.506119+00:00" data-state="open">
   <td class="k-toggle-cell"><button type="button" class="k-toggle" title="Toggle task details" aria-label="Toggle task details">&#9656;</button></td>
@@ -722,7 +1052,7 @@ tr.k-details {
   <td class="k-title" title="Unpatched return thunk in nvidia_modeset with NVIDIA 620.73.04 Open on Ubuntu 26.04.1 and kernel 7.0.0-48-generic">Unpatched return thunk in nvidia_modeset with NVIDIA 620.73.04 Open on Ubuntu 26.04.1 and kernel 7.0.0-48-generic</td>
   <td><span class="k-multiple" title="resolute">multiple</span></td>
   <td>Undecided</td>
-  <td>New</td>
+  <td><span class="k-multiple" title="New, In Progress">Open</span></td>
   <td><span class="k-multiple" title="unassigned, Jacob Martin">multiple</span></td>
   <td class="k-targets" title="linux">linux</td>
 </tr>
@@ -742,7 +1072,7 @@ tr.k-details {
   <td class="k-opened" title="Opened (UTC)">2026-12-16 11:43</td>
   <td>resolute</td>
   <td>Undecided</td>
-  <td>New</td>
+  <td>In Progress</td>
   <td>Jacob Martin</td>
   <td class="k-targets">linux</td>
 </tr>
@@ -962,7 +1292,7 @@ tr.k-details {
   <td class="k-title" title="Stonking update: v7.3.9 upstream stable release">Stonking update: v7.3.9 upstream stable release</td>
   <td>stonking</td>
   <td>Medium</td>
-  <td>In Progress</td>
+  <td>Fix Committed</td>
   <td>Alice C. Munduruca</td>
   <td class="k-targets" title="linux">linux</td>
 </tr>
@@ -982,7 +1312,7 @@ tr.k-details {
   <td class="k-opened" title="Opened (UTC)">2026-12-15 22:06</td>
   <td>stonking</td>
   <td>Medium</td>
-  <td>In Progress</td>
+  <td>Fix Committed</td>
   <td>Alice C. Munduruca</td>
   <td class="k-targets">linux</td>
 </tr>
@@ -1243,7 +1573,7 @@ tr.k-details {
   <td><span class="k-multiple" title="resolute, stonking, tenacious">multiple</span></td>
   <td>Undecided</td>
   <td>New</td>
-  <td>unassigned</td>
+  <td><span class="k-multiple" title="unassigned, Leo Lin">multiple</span></td>
   <td class="k-targets" title="linux linux-firmware-amd-misc linux-oem-7.3">linux, <span class="k-target-inactive" title="No active task on this target">linux-firmware-amd-misc</span>, linux-oem-7.3</td>
 </tr>
 <tr class="k-details" data-state="open">
@@ -1273,7 +1603,7 @@ tr.k-details {
   <td>stonking</td>
   <td>Undecided</td>
   <td>New</td>
-  <td>unassigned</td>
+  <td>Leo Lin</td>
   <td class="k-targets">linux</td>
 </tr>
 <tr class="k-details" data-state="open">
@@ -1343,7 +1673,7 @@ tr.k-details {
   <td>resolute</td>
   <td>Undecided</td>
   <td>New</td>
-  <td>unassigned</td>
+  <td>Leo Lin</td>
   <td class="k-targets">linux-oem-7.3</td>
 </tr>
 <tr class="k-details k-inactive" data-state="closed">
@@ -1516,33 +1846,33 @@ tr.k-details {
   <td>unassigned</td>
   <td class="k-targets" title="linux">linux</td>
 </tr>
-<tr class="k-bug k-expandable" data-series="resolute" data-targets="linux-iot" data-opened="2026-12-15T06:20:02.058838+00:00" data-state="open">
+<tr class="k-bug k-expandable k-inactive-row" data-series="resolute" data-targets="linux-iot" data-opened="2026-12-15T06:20:02.058838+00:00" data-state="closed">
   <td class="k-toggle-cell"><button type="button" class="k-toggle" title="Toggle task details" aria-label="Toggle task details">&#9656;</button></td>
   <td class="k-id"><a href="https://bugs.launchpad.net/bugs/2171570" target="_blank" rel="noopener">#2171570</a></td>
   <td class="k-title" title="On the Neousys Nuvo-7000 (DMI &#34;NVS-7000&#34;), it87_wdt loads, but the board does not reset when the watchdog times out.">On the Neousys Nuvo-7000 (DMI &#34;NVS-7000&#34;), it87_wdt loads, but the board does not reset when the watchdog times out.</td>
   <td><span class="k-multiple" title="resolute">multiple</span></td>
   <td>Undecided</td>
-  <td>Fix Committed</td>
+  <td>Fix Released</td>
   <td><span class="k-multiple" title="unassigned, Changwei Zou">multiple</span></td>
-  <td class="k-targets" title="linux-iot">linux-iot</td>
+  <td class="k-targets" title="linux-iot"><span class="k-target-inactive" title="No active task on this target">linux-iot</span></td>
 </tr>
-<tr class="k-details" data-state="open">
+<tr class="k-details k-inactive" data-state="closed">
   <td></td>
   <td></td>
   <td class="k-opened" title="Opened (UTC)">2026-10-21 03:26</td>
   <td>&mdash;</td>
   <td>Undecided</td>
-  <td>Fix Committed</td>
+  <td>Fix Released</td>
   <td>unassigned</td>
   <td class="k-targets">linux-iot</td>
 </tr>
-<tr class="k-details" data-state="open">
+<tr class="k-details k-inactive" data-state="closed">
   <td></td>
   <td></td>
   <td class="k-opened" title="Opened (UTC)">2026-12-15 06:20</td>
   <td>resolute</td>
   <td>Undecided</td>
-  <td>Fix Committed</td>
+  <td>Fix Released</td>
   <td>Changwei Zou</td>
   <td class="k-targets">linux-iot</td>
 </tr>
@@ -1602,7 +1932,7 @@ tr.k-details {
   <td class="k-title" title="Resolute update: upstream stable patchset 2026-12-14">Resolute update: upstream stable patchset 2026-12-14</td>
   <td>resolute</td>
   <td>Medium</td>
-  <td>In Progress</td>
+  <td>Fix Committed</td>
   <td>Alice C. Munduruca</td>
   <td class="k-targets" title="linux">linux</td>
 </tr>
@@ -1622,7 +1952,7 @@ tr.k-details {
   <td class="k-opened" title="Opened (UTC)">2026-12-15 01:06</td>
   <td>resolute</td>
   <td>Medium</td>
-  <td>In Progress</td>
+  <td>Fix Committed</td>
   <td>Alice C. Munduruca</td>
   <td class="k-targets">linux</td>
 </tr>
@@ -2452,7 +2782,7 @@ tr.k-details {
   <td class="k-title" title="Resolute update: upstream stable patchset 2026-12-11">Resolute update: upstream stable patchset 2026-12-11</td>
   <td>resolute</td>
   <td>Medium</td>
-  <td>In Progress</td>
+  <td>Fix Committed</td>
   <td>Alice C. Munduruca</td>
   <td class="k-targets" title="linux">linux</td>
 </tr>
@@ -2472,7 +2802,7 @@ tr.k-details {
   <td class="k-opened" title="Opened (UTC)">2026-12-11 20:22</td>
   <td>resolute</td>
   <td>Medium</td>
-  <td>In Progress</td>
+  <td>Fix Committed</td>
   <td>Alice C. Munduruca</td>
   <td class="k-targets">linux</td>
 </tr>
@@ -2502,7 +2832,7 @@ tr.k-details {
   <td class="k-title" title="[UBUNTU 26.04] Kernel 7.0 from 26.04 is lacking several important KVM fixes">[UBUNTU 26.04] Kernel 7.0 from 26.04 is lacking several important KVM fixes</td>
   <td><span class="k-multiple" title="resolute, stonking">multiple</span></td>
   <td>High</td>
-  <td>Triaged</td>
+  <td><span class="k-multiple" title="Triaged, Fix Committed">Open</span></td>
   <td>George Anthony Vernon</td>
   <td class="k-targets" title="linux">linux</td>
 </tr>
@@ -2532,7 +2862,7 @@ tr.k-details {
   <td class="k-opened" title="Opened (UTC)">2026-12-11 15:22</td>
   <td>stonking</td>
   <td>High</td>
-  <td>Triaged</td>
+  <td>Fix Committed</td>
   <td>George Anthony Vernon</td>
   <td class="k-targets">linux</td>
 </tr>
@@ -3496,16 +3826,6 @@ tr.k-details {
   <td>Canonical Kernel Team</td>
   <td class="k-targets">linux</td>
 </tr>
-<tr class="k-bug" data-series="" data-targets="linux-oem-7.3" data-opened="2026-12-10T08:53:12.411283+00:00" data-state="open">
-  <td class="k-toggle-cell"></td>
-  <td class="k-id"><a href="https://bugs.launchpad.net/bugs/2191546" target="_blank" rel="noopener">#2191546</a></td>
-  <td class="k-title" title="[SRU] Fix domain UID collision in thunderbolt module">[SRU] Fix domain UID collision in thunderbolt module</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>In Progress</td>
-  <td>Leo Lin</td>
-  <td class="k-targets" title="linux-oem-7.3">linux-oem-7.3</td>
-</tr>
 <tr class="k-bug k-expandable" data-series="resolute stonking" data-targets="linux linux-oem-7.3" data-opened="2026-12-10T08:21:57.408013+00:00" data-state="open">
   <td class="k-toggle-cell"><button type="button" class="k-toggle" title="Toggle task details" aria-label="Toggle task details">&#9656;</button></td>
   <td class="k-id"><a href="https://bugs.launchpad.net/bugs/2176180" target="_blank" rel="noopener">#2176180</a></td>
@@ -4296,16 +4616,6 @@ tr.k-details {
   <td>unassigned</td>
   <td class="k-targets" title="linux"><span class="k-target-inactive" title="No active task on this target">linux</span></td>
 </tr>
-<tr class="k-bug" data-series="" data-targets="linux-oem-7.3" data-opened="2026-12-09T05:12:13.746094+00:00" data-state="open">
-  <td class="k-toggle-cell"></td>
-  <td class="k-id"><a href="https://bugs.launchpad.net/bugs/2191427" target="_blank" rel="noopener">#2191427</a></td>
-  <td class="k-title" title="[SRU] fwts reports errors when handling MIPI camera&#39;s IOMMU group">[SRU] fwts reports errors when handling MIPI camera&#39;s IOMMU group</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>In Progress</td>
-  <td>Leo Lin</td>
-  <td class="k-targets" title="linux-oem-7.3">linux-oem-7.3</td>
-</tr>
 <tr class="k-bug k-expandable" data-series="resolute stonking" data-targets="linux" data-opened="2026-12-09T03:45:59.740484+00:00" data-state="open">
   <td class="k-toggle-cell"><button type="button" class="k-toggle" title="Toggle task details" aria-label="Toggle task details">&#9656;</button></td>
   <td class="k-id"><a href="https://bugs.launchpad.net/bugs/2191421" target="_blank" rel="noopener">#2191421</a></td>
@@ -4392,7 +4702,7 @@ tr.k-details {
   <td class="k-title" title="usb: usbip: missing ISO packet bounds validation in usbip_recv_iso() and usbip_pad_iso()">usb: usbip: missing ISO packet bounds validation in usbip_recv_iso() and usbip_pad_iso()</td>
   <td><span class="k-multiple" title="bionic, focal, jammy, noble, resolute, trusty, xenial">multiple</span></td>
   <td>Undecided</td>
-  <td>New</td>
+  <td><span class="k-multiple" title="New, Fix Committed">Open</span></td>
   <td>unassigned</td>
   <td class="k-targets" title="linux">linux</td>
 </tr>
@@ -4422,7 +4732,7 @@ tr.k-details {
   <td class="k-opened" title="Opened (UTC)">2026-12-08 19:29</td>
   <td>focal</td>
   <td>Undecided</td>
-  <td>New</td>
+  <td>Fix Committed</td>
   <td>unassigned</td>
   <td class="k-targets">linux</td>
 </tr>
@@ -85722,7 +86032,7 @@ tr.k-details {
   <td class="k-title" title="Tasks can hang forever when using NFSv4 with the sec=krb5 mount option">Tasks can hang forever when using NFSv4 with the sec=krb5 mount option</td>
   <td><span class="k-multiple" title="jammy, noble">multiple</span></td>
   <td>Undecided</td>
-  <td>In Progress</td>
+  <td><span class="k-multiple" title="In Progress, Fix Committed">Open</span></td>
   <td>Jacob Martin</td>
   <td class="k-targets" title="linux">linux</td>
 </tr>
@@ -85752,7 +86062,7 @@ tr.k-details {
   <td class="k-opened" title="Opened (UTC)">2026-11-05 00:03</td>
   <td>noble</td>
   <td>Undecided</td>
-  <td>In Progress</td>
+  <td>Fix Committed</td>
   <td>Jacob Martin</td>
   <td class="k-targets">linux</td>
 </tr>
@@ -93606,15 +93916,15 @@ tr.k-details {
   <td>unassigned</td>
   <td class="k-targets" title="linux">linux</td>
 </tr>
-<tr class="k-bug" data-series="" data-targets="linux" data-opened="2026-10-06T13:49:36.893117+00:00" data-state="open">
+<tr class="k-bug k-inactive-row" data-series="" data-targets="linux" data-opened="2026-10-06T13:49:36.893117+00:00" data-state="closed">
   <td class="k-toggle-cell"></td>
   <td class="k-id"><a href="https://bugs.launchpad.net/bugs/2169715" target="_blank" rel="noopener">#2169715</a></td>
   <td class="k-title" title="ideapad-laptop battery extension causes endless BAT1 &#34;change&#34; uevent storm (~800-1500/s) on Lenovo LOQ 15IRX10 (83JE); upowerd grows to &gt;10 GB and gets OOM-killed">ideapad-laptop battery extension causes endless BAT1 &#34;change&#34; uevent storm (~800-1500/s) on Lenovo LOQ 15IRX10 (83JE); upowerd grows to &gt;10 GB and gets OOM-killed</td>
   <td>&mdash;</td>
   <td>Undecided</td>
-  <td>Incomplete</td>
+  <td>Expired</td>
   <td>unassigned</td>
-  <td class="k-targets" title="linux">linux</td>
+  <td class="k-targets" title="linux"><span class="k-target-inactive" title="No active task on this target">linux</span></td>
 </tr>
 <tr class="k-bug" data-series="" data-targets="linux" data-opened="2026-10-06T11:19:46.055681+00:00" data-state="open">
   <td class="k-toggle-cell"></td>
@@ -93786,15 +94096,15 @@ tr.k-details {
   <td>unassigned</td>
   <td class="k-targets">linux-azure</td>
 </tr>
-<tr class="k-bug" data-series="" data-targets="linux" data-opened="2026-10-05T21:29:09.507492+00:00" data-state="open">
+<tr class="k-bug k-inactive-row" data-series="" data-targets="linux" data-opened="2026-10-05T21:29:09.507492+00:00" data-state="closed">
   <td class="k-toggle-cell"></td>
   <td class="k-id"><a href="https://bugs.launchpad.net/bugs/2169634" target="_blank" rel="noopener">#2169634</a></td>
   <td class="k-title" title="KCQ enable failed / gfx_v10_0 resume failure (-110) after hibernate and s2idle suspend on Ryzen 3 7320U (Mendocino)">KCQ enable failed / gfx_v10_0 resume failure (-110) after hibernate and s2idle suspend on Ryzen 3 7320U (Mendocino)</td>
   <td>&mdash;</td>
   <td>Undecided</td>
-  <td>Incomplete</td>
+  <td>Expired</td>
   <td>unassigned</td>
-  <td class="k-targets" title="linux">linux</td>
+  <td class="k-targets" title="linux"><span class="k-target-inactive" title="No active task on this target">linux</span></td>
 </tr>
 <tr class="k-bug" data-series="" data-targets="linux" data-opened="2026-10-05T18:57:59.969528+00:00" data-state="open">
   <td class="k-toggle-cell"></td>
@@ -98486,463 +98796,13 @@ tr.k-details {
   <td>unassigned</td>
   <td class="k-targets" title="linux">linux</td>
 </tr>
-<tr class="k-bug k-expandable" data-series="" data-targets="linux-hwe-6.11 linux-hwe-6.17 linux-hwe-6.8 linux-signed-hwe-6.17" data-opened="2026-09-18T22:35:26.690159+00:00" data-state="open">
-  <td class="k-toggle-cell"><button type="button" class="k-toggle" title="Toggle task details" aria-label="Toggle task details">&#9656;</button></td>
-  <td class="k-id"><a href="https://bugs.launchpad.net/bugs/2077121" target="_blank" rel="noopener">#2077121</a></td>
-  <td class="k-title" title="tpm chip timeout at boot">tpm chip timeout at boot</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>New</td>
-  <td><span class="k-multiple" title="unassigned, Philip Cox">multiple</span></td>
-  <td class="k-targets" title="linux-hwe-6.11 linux-hwe-6.17 linux-hwe-6.8 linux-signed-hwe-6.17">linux-hwe-6.11, linux-hwe-6.17, linux-hwe-6.8, linux-signed-hwe-6.17</td>
-</tr>
-<tr class="k-details" data-state="open">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2026-09-18 22:34</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>New</td>
-  <td>unassigned</td>
-  <td class="k-targets">linux-hwe-6.11</td>
-</tr>
-<tr class="k-details" data-state="open">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2026-09-18 22:34</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>New</td>
-  <td>unassigned</td>
-  <td class="k-targets">linux-hwe-6.17</td>
-</tr>
-<tr class="k-details" data-state="open">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2024-08-15 21:45</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>New</td>
-  <td>Philip Cox</td>
-  <td class="k-targets">linux-hwe-6.8</td>
-</tr>
-<tr class="k-details" data-state="open">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2026-09-18 22:35</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>New</td>
-  <td>unassigned</td>
-  <td class="k-targets">linux-signed-hwe-6.17</td>
-</tr>
-<tr class="k-bug" data-series="" data-targets="linux" data-opened="2026-09-18T19:09:33.978330+00:00" data-state="open">
-  <td class="k-toggle-cell"></td>
-  <td class="k-id"><a href="https://bugs.launchpad.net/bugs/2167742" target="_blank" rel="noopener">#2167742</a></td>
-  <td class="k-title" title="Intel AX210 iwlwifi microcode crash with &#34;Device error - SW reset&#34; and connection drops">Intel AX210 iwlwifi microcode crash with &#34;Device error - SW reset&#34; and connection drops</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>New</td>
-  <td>unassigned</td>
-  <td class="k-targets" title="linux">linux</td>
-</tr>
-<tr class="k-bug" data-series="" data-targets="linux" data-opened="2026-09-18T17:55:22.010833+00:00" data-state="open">
-  <td class="k-toggle-cell"></td>
-  <td class="k-id"><a href="https://bugs.launchpad.net/bugs/2167740" target="_blank" rel="noopener">#2167740</a></td>
-  <td class="k-title" title="split lock detection crashed KVM virtual machine boot ">split lock detection crashed KVM virtual machine boot </td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>New</td>
-  <td>unassigned</td>
-  <td class="k-targets" title="linux">linux</td>
-</tr>
-<tr class="k-bug k-inactive-row" data-series="" data-targets="linux" data-opened="2026-09-18T17:20:11.293439+00:00" data-state="duplicate">
-  <td class="k-toggle-cell"></td>
-  <td class="k-id"><a href="https://bugs.launchpad.net/bugs/2167739" target="_blank" rel="noopener">#2167739</a></td>
-  <td class="k-title" title="Bluetooth broken 6.8.0-139-generic">Bluetooth broken 6.8.0-139-generic</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td><a class="k-duplicate" href="https://bugs.launchpad.net/bugs/2165873" target="_blank" rel="noopener" title="Duplicate of #2165873">Duplicate</a></td>
-  <td>unassigned</td>
-  <td class="k-targets" title="linux"><span class="k-target-inactive" title="No active task on this target">linux</span></td>
-</tr>
-<tr class="k-bug" data-series="" data-targets="linux-oem-6.17" data-opened="2026-09-18T15:06:54.772324+00:00" data-state="open">
-  <td class="k-toggle-cell"></td>
-  <td class="k-id"><a href="https://bugs.launchpad.net/bugs/2167728" target="_blank" rel="noopener">#2167728</a></td>
-  <td class="k-title" title="External monitor on USB-C dock stays black after unlock; mutter atomic KMS commit fails with Invalid argument">External monitor on USB-C dock stays black after unlock; mutter atomic KMS commit fails with Invalid argument</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>New</td>
-  <td>unassigned</td>
-  <td class="k-targets" title="linux-oem-6.17">linux-oem-6.17</td>
-</tr>
-<tr class="k-bug k-expandable" data-series="" data-targets="linux-firmware linux-firmware-amd-graphics linux-firmware-amd-misc linux-firmware-broadcom-wireless linux-firmware-intel-graphics linux-firmware-intel-misc linux-firmware-intel-wireless linux-firmware-marvell-prestera linux-firmware-marvell-wireless linux-firmware-mediatek linux-firmware-mellanox-spectrum linux-firmware-misc linux-firmware-netronome linux-firmware-nvidia-graphics linux-firmware-qlogic linux-firmware-qualcomm-graphics linux-firmware-qualcomm-misc linux-firmware-qualcomm-wireless linux-firmware-realtek" data-opened="2026-09-18T14:27:21.019803+00:00" data-state="open">
-  <td class="k-toggle-cell"><button type="button" class="k-toggle" title="Toggle task details" aria-label="Toggle task details">&#9656;</button></td>
-  <td class="k-id"><a href="https://bugs.launchpad.net/bugs/2167722" target="_blank" rel="noopener">#2167722</a></td>
-  <td class="k-title" title="[MIR] linux-firmware (and subpackages)">[MIR] linux-firmware (and subpackages)</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>New</td>
-  <td>Ioanna Alifieraki</td>
-  <td class="k-targets" title="linux-firmware linux-firmware-amd-graphics linux-firmware-amd-misc linux-firmware-broadcom-wireless linux-firmware-intel-graphics linux-firmware-intel-misc linux-firmware-intel-wireless linux-firmware-marvell-prestera linux-firmware-marvell-wireless linux-firmware-mediatek linux-firmware-mellanox-spectrum linux-firmware-misc linux-firmware-netronome linux-firmware-nvidia-graphics linux-firmware-qlogic linux-firmware-qualcomm-graphics linux-firmware-qualcomm-misc linux-firmware-qualcomm-wireless linux-firmware-realtek">linux-firmware, linux-firmware-amd-graphics, linux-firmware-amd-misc, linux-firmware-broadcom-wireless, linux-firmware-intel-graphics, linux-firmware-intel-misc, linux-firmware-intel-wireless, linux-firmware-marvell-prestera, linux-firmware-marvell-wireless, linux-firmware-mediatek, linux-firmware-mellanox-spectrum, linux-firmware-misc, linux-firmware-netronome, linux-firmware-nvidia-graphics, linux-firmware-qlogic, linux-firmware-qualcomm-graphics, linux-firmware-qualcomm-misc, linux-firmware-qualcomm-wireless, linux-firmware-realtek</td>
-</tr>
-<tr class="k-details" data-state="open">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2026-09-18 14:15</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>New</td>
-  <td>Ioanna Alifieraki</td>
-  <td class="k-targets">linux-firmware</td>
-</tr>
-<tr class="k-details" data-state="open">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2026-09-18 14:25</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>New</td>
-  <td>Ioanna Alifieraki</td>
-  <td class="k-targets">linux-firmware-amd-graphics</td>
-</tr>
-<tr class="k-details" data-state="open">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2026-09-18 14:26</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>New</td>
-  <td>Ioanna Alifieraki</td>
-  <td class="k-targets">linux-firmware-amd-misc</td>
-</tr>
-<tr class="k-details" data-state="open">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2026-09-18 14:27</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>New</td>
-  <td>Ioanna Alifieraki</td>
-  <td class="k-targets">linux-firmware-broadcom-wireless</td>
-</tr>
-<tr class="k-details" data-state="open">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2026-09-18 14:27</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>New</td>
-  <td>Ioanna Alifieraki</td>
-  <td class="k-targets">linux-firmware-intel-graphics</td>
-</tr>
-<tr class="k-details" data-state="open">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2026-09-18 14:27</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>New</td>
-  <td>Ioanna Alifieraki</td>
-  <td class="k-targets">linux-firmware-intel-misc</td>
-</tr>
-<tr class="k-details" data-state="open">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2026-09-18 14:27</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>New</td>
-  <td>Ioanna Alifieraki</td>
-  <td class="k-targets">linux-firmware-intel-wireless</td>
-</tr>
-<tr class="k-details" data-state="open">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2026-09-18 14:27</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>New</td>
-  <td>Ioanna Alifieraki</td>
-  <td class="k-targets">linux-firmware-marvell-prestera</td>
-</tr>
-<tr class="k-details" data-state="open">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2026-09-18 14:27</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>New</td>
-  <td>Ioanna Alifieraki</td>
-  <td class="k-targets">linux-firmware-marvell-wireless</td>
-</tr>
-<tr class="k-details" data-state="open">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2026-09-18 14:27</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>New</td>
-  <td>Ioanna Alifieraki</td>
-  <td class="k-targets">linux-firmware-mediatek</td>
-</tr>
-<tr class="k-details" data-state="open">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2026-09-18 14:27</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>New</td>
-  <td>Ioanna Alifieraki</td>
-  <td class="k-targets">linux-firmware-mellanox-spectrum</td>
-</tr>
-<tr class="k-details" data-state="open">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2026-09-18 14:27</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>New</td>
-  <td>Ioanna Alifieraki</td>
-  <td class="k-targets">linux-firmware-misc</td>
-</tr>
-<tr class="k-details" data-state="open">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2026-09-18 14:27</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>New</td>
-  <td>Ioanna Alifieraki</td>
-  <td class="k-targets">linux-firmware-netronome</td>
-</tr>
-<tr class="k-details" data-state="open">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2026-09-18 14:27</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>New</td>
-  <td>Ioanna Alifieraki</td>
-  <td class="k-targets">linux-firmware-nvidia-graphics</td>
-</tr>
-<tr class="k-details" data-state="open">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2026-09-18 14:27</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>New</td>
-  <td>Ioanna Alifieraki</td>
-  <td class="k-targets">linux-firmware-qlogic</td>
-</tr>
-<tr class="k-details" data-state="open">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2026-09-18 14:27</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>New</td>
-  <td>Ioanna Alifieraki</td>
-  <td class="k-targets">linux-firmware-qualcomm-graphics</td>
-</tr>
-<tr class="k-details" data-state="open">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2026-09-18 14:27</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>New</td>
-  <td>Ioanna Alifieraki</td>
-  <td class="k-targets">linux-firmware-qualcomm-misc</td>
-</tr>
-<tr class="k-details" data-state="open">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2026-09-18 14:27</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>New</td>
-  <td>Ioanna Alifieraki</td>
-  <td class="k-targets">linux-firmware-qualcomm-wireless</td>
-</tr>
-<tr class="k-details" data-state="open">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2026-09-18 14:27</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>New</td>
-  <td>Ioanna Alifieraki</td>
-  <td class="k-targets">linux-firmware-realtek</td>
-</tr>
-<tr class="k-bug k-expandable" data-series="resolute stonking" data-targets="linux linux-oem-7.0" data-opened="2026-09-18T10:18:11.628963+00:00" data-state="open">
-  <td class="k-toggle-cell"><button type="button" class="k-toggle" title="Toggle task details" aria-label="Toggle task details">&#9656;</button></td>
-  <td class="k-id"><a href="https://bugs.launchpad.net/bugs/2167689" target="_blank" rel="noopener">#2167689</a></td>
-  <td class="k-title" title="Support TI TAC5xx2 audio codec on Intel NVL platform">Support TI TAC5xx2 audio codec on Intel NVL platform</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>New</td>
-  <td>unassigned</td>
-  <td class="k-targets" title="linux linux-oem-7.0"><span class="k-target-inactive" title="No active task on this target">linux</span>, linux-oem-7.0</td>
-</tr>
-<tr class="k-details k-inactive" data-state="closed">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2026-09-18 10:17</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>Fix Released</td>
-  <td>unassigned</td>
-  <td class="k-targets">linux</td>
-</tr>
-<tr class="k-details k-inactive" data-state="closed">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2026-09-18 10:18</td>
-  <td>resolute</td>
-  <td>Undecided</td>
-  <td>Invalid</td>
-  <td>unassigned</td>
-  <td class="k-targets">linux</td>
-</tr>
-<tr class="k-details k-inactive" data-state="closed">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2026-09-18 10:18</td>
-  <td>stonking</td>
-  <td>Undecided</td>
-  <td>Fix Released</td>
-  <td>unassigned</td>
-  <td class="k-targets">linux</td>
-</tr>
-<tr class="k-details" data-state="open">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2026-09-18 10:18</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>New</td>
-  <td>unassigned</td>
-  <td class="k-targets">linux-oem-7.0</td>
-</tr>
-<tr class="k-details k-inactive" data-state="closed">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2026-09-18 10:18</td>
-  <td>resolute</td>
-  <td>Undecided</td>
-  <td>Won&#39;t Fix</td>
-  <td>unassigned</td>
-  <td class="k-targets">linux-oem-7.0</td>
-</tr>
-<tr class="k-details k-inactive" data-state="closed">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2026-09-18 10:18</td>
-  <td>stonking</td>
-  <td>Undecided</td>
-  <td>Won&#39;t Fix</td>
-  <td>unassigned</td>
-  <td class="k-targets">linux-oem-7.0</td>
-</tr>
-<tr class="k-bug k-expandable" data-series="resolute stonking" data-targets="linux-firmware-intel-graphics" data-opened="2026-09-18T09:03:44.733079+00:00" data-state="open">
-  <td class="k-toggle-cell"><button type="button" class="k-toggle" title="Toggle task details" aria-label="Toggle task details">&#9656;</button></td>
-  <td class="k-id"><a href="https://bugs.launchpad.net/bugs/2167683" target="_blank" rel="noopener">#2167683</a></td>
-  <td class="k-title" title="Enable GPU support for Intel Nova Lake platforms">Enable GPU support for Intel Nova Lake platforms</td>
-  <td>resolute</td>
-  <td>High</td>
-  <td>In Progress</td>
-  <td>You-Sheng Yang</td>
-  <td class="k-targets" title="linux-firmware-intel-graphics">linux-firmware-intel-graphics</td>
-</tr>
-<tr class="k-details k-inactive" data-state="closed">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2026-09-18 08:55</td>
-  <td>&mdash;</td>
-  <td>High</td>
-  <td>Fix Released</td>
-  <td>You-Sheng Yang</td>
-  <td class="k-targets">linux-firmware-intel-graphics</td>
-</tr>
-<tr class="k-details" data-state="open">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2026-09-18 09:03</td>
-  <td>resolute</td>
-  <td>High</td>
-  <td>In Progress</td>
-  <td>You-Sheng Yang</td>
-  <td class="k-targets">linux-firmware-intel-graphics</td>
-</tr>
-<tr class="k-details k-inactive" data-state="closed">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2026-09-18 09:03</td>
-  <td>stonking</td>
-  <td>High</td>
-  <td>Fix Released</td>
-  <td>You-Sheng Yang</td>
-  <td class="k-targets">linux-firmware-intel-graphics</td>
-</tr>
-<tr class="k-bug k-inactive-row" data-series="" data-targets="linux" data-opened="2026-09-18T07:00:48.551654+00:00" data-state="duplicate">
-  <td class="k-toggle-cell"></td>
-  <td class="k-id"><a href="https://bugs.launchpad.net/bugs/2167679" target="_blank" rel="noopener">#2167679</a></td>
-  <td class="k-title" title="btmtk: NULL pointer dereference in usb_autopm_get_interface during MT7921 firmware setup on 6.8.0-139">btmtk: NULL pointer dereference in usb_autopm_get_interface during MT7921 firmware setup on 6.8.0-139</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td><a class="k-duplicate" href="https://bugs.launchpad.net/bugs/2165873" target="_blank" rel="noopener" title="Duplicate of #2165873">Duplicate</a></td>
-  <td>unassigned</td>
-  <td class="k-targets" title="linux"><span class="k-target-inactive" title="No active task on this target">linux</span></td>
-</tr>
-<tr class="k-bug k-expandable" data-series="resolute stonking" data-targets="linux-firmware-amd-graphics" data-opened="2026-09-18T03:39:59.859518+00:00" data-state="open">
-  <td class="k-toggle-cell"><button type="button" class="k-toggle" title="Toggle task details" aria-label="Toggle task details">&#9656;</button></td>
-  <td class="k-id"><a href="https://bugs.launchpad.net/bugs/2167668" target="_blank" rel="noopener">#2167668</a></td>
-  <td class="k-title" title="Add firmware for AMD gfx1170/gfx1171">Add firmware for AMD gfx1170/gfx1171</td>
-  <td><span class="k-multiple" title="resolute, stonking">multiple</span></td>
-  <td>Undecided</td>
-  <td>In Progress</td>
-  <td>unassigned</td>
-  <td class="k-targets" title="linux-firmware-amd-graphics">linux-firmware-amd-graphics</td>
-</tr>
-<tr class="k-details k-inactive" data-state="closed">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2026-09-18 03:39</td>
-  <td>&mdash;</td>
-  <td>Undecided</td>
-  <td>Fix Released</td>
-  <td>unassigned</td>
-  <td class="k-targets">linux-firmware-amd-graphics</td>
-</tr>
-<tr class="k-details" data-state="open">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2026-09-18 03:39</td>
-  <td>resolute</td>
-  <td>Undecided</td>
-  <td>In Progress</td>
-  <td>unassigned</td>
-  <td class="k-targets">linux-firmware-amd-graphics</td>
-</tr>
-<tr class="k-details" data-state="open">
-  <td></td>
-  <td></td>
-  <td class="k-opened" title="Opened (UTC)">2026-09-18 03:39</td>
-  <td>stonking</td>
-  <td>Undecided</td>
-  <td>In Progress</td>
-  <td>unassigned</td>
-  <td class="k-targets">linux-firmware-amd-graphics</td>
-</tr>
 <tr id="k-no-matches" style="display: none;">
   <td colspan="8" class="k-match-none">No bugs match the current filters.</td>
 </tr>
 </tbody>
 </table>
 </main>
-<footer>Generated 2026-12-16 23:10 UTC &middot; data from <a href="https://bugs.launchpad.net/" target="_blank" rel="noopener">Launchpad</a></footer>
+<footer>Generated 2026-12-17 23:13 UTC &middot; data from <a href="https://bugs.launchpad.net/" target="_blank" rel="noopener">Launchpad</a></footer>
 <script>
 (function () {
   const table = document.getElementById('k-bugs-table');

@@ -1,0 +1,35 @@
+{
+  "duplicate_of": null,
+  "id": 2193093,
+  "last_seen": "2026-12-17T23:04:04.696904+00:00",
+  "targets": [
+    {
+      "assignee": "You-Sheng Yang",
+      "date_created": "2026-12-17T06:38:34.680531+00:00",
+      "importance": "High",
+      "name": "linux-firmware-intel-misc",
+      "series": "",
+      "status": "In Progress",
+      "type": "package"
+    },
+    {
+      "assignee": "You-Sheng Yang",
+      "date_created": "2026-12-17T06:39:04.082966+00:00",
+      "importance": "High",
+      "name": "linux-firmware-intel-misc",
+      "series": "stonking",
+      "status": "In Progress",
+      "type": "package"
+    },
+    {
+      "assignee": "You-Sheng Yang",
+      "date_created": "2026-12-17T06:39:04.082966+00:00",
+      "importance": "High",
+      "name": "linux-firmware-intel-misc",
+      "series": "tenacious",
+      "status": "In Progress",
+      "type": "package"
+    }
+  ],
+  "title": "Update Intel ISH firmware on Nova Lake H platforms for DELL devices"
+}

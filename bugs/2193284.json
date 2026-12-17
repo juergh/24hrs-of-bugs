@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193284,
+  "last_seen": "2026-12-17T23:04:04.696904+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-17T18:00:28.159909+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[26.10 regression] Boot hangs at Plymouth with nouveau on NVIDIA GeForce GT 520 (GF119)"
+}

@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193274,
+  "last_seen": "2026-12-17T23:04:04.696904+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-17T16:45:04.830606+00:00",
+      "importance": "Undecided",
+      "name": "canonical-kernel-snaps",
+      "series": "",
+      "status": "New",
+      "type": "project"
+    }
+  ],
+  "title": "nvidia-smi is not available natively or in containers when the NVIDIA driver comes from kernel snap components"
+}

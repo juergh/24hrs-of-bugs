@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193270,
+  "last_seen": "2026-12-17T23:04:04.696904+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-17T15:57:34.344634+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Kernel panic in __run_timers (LIST_POISON) after workqueue.c:2354 warnings from audit_cache_work_function"
+}

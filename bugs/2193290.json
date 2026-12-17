@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193290,
+  "last_seen": "2026-12-17T23:04:04.696904+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-17T18:34:07.340676+00:00",
+      "importance": "Undecided",
+      "name": "linux-hwe-7.0",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[Huawei MateBook D15 / Intel Comet Lake CNVi] Wi-Fi disconnects every minute on kernel 7.0.0-44 (iwlwifi Unhandled alg: 0x71b)"
+}

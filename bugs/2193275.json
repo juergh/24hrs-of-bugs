@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193275,
+  "last_seen": "2026-12-17T23:04:04.696904+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-17T16:50:12.153105+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[e1000e] Intel I219-V fails to initialize on kernel 7.0.0-48 - Lenovo ThinkCentre M90n-1"
+}

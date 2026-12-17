@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193249,
+  "last_seen": "2026-12-17T23:04:04.696904+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-17T11:54:57.380780+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "thunderbolt: XDomain link to Apple Mac17,6 drops after 3-5 s; please backport f1ae606eb404"
+}

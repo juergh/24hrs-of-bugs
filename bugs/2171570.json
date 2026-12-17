@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2171570,
-  "last_seen": "2026-12-15T23:01:04.541556+00:00",
+  "last_seen": "2026-12-17T23:04:04.696904+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -9,7 +9,7 @@
       "importance": "Undecided",
       "name": "linux-iot",
       "series": "",
-      "status": "Fix Committed",
+      "status": "Fix Released",
       "type": "package"
     },
     {
@@ -18,7 +18,7 @@
       "importance": "Undecided",
       "name": "linux-iot",
       "series": "resolute",
-      "status": "Fix Committed",
+      "status": "Fix Released",
       "type": "package"
     }
   ],

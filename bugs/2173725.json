@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2173725,
-  "last_seen": "2026-12-15T23:01:04.541556+00:00",
+  "last_seen": "2026-12-17T23:04:04.696904+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -22,7 +22,7 @@
       "type": "package"
     },
     {
-      "assignee": "unassigned",
+      "assignee": "Leo Lin",
       "date_created": "2026-12-15T09:54:47.977337+00:00",
       "importance": "Undecided",
       "name": "linux",
@@ -85,7 +85,7 @@
       "type": "package"
     },
     {
-      "assignee": "unassigned",
+      "assignee": "Leo Lin",
       "date_created": "2026-11-17T05:50:49.006251+00:00",
       "importance": "Undecided",
       "name": "linux-oem-7.3",
