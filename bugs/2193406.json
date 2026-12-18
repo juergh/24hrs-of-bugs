@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193406,
+  "last_seen": "2026-12-18T23:01:02.457992+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-18T16:58:58.430378+00:00",
+      "importance": "Undecided",
+      "name": "linux-hwe-7.0",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[Renoir/Lucienne DCN 2.1] Intermittent black internal eDP panel at boot on HWE 7.0: \"DMCUB error\" then \"enabling link 0 failed: 15\""
+}

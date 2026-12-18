@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193399,
+  "last_seen": "2026-12-18T23:01:02.457992+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-18T15:56:26.402359+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "MT7921 (mt7921e) fails to resume from s2idle on ASUS Vivobook S16 S3607AA (Panther Lake), error -5, system hangs"
+}

@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2178528,
-  "last_seen": "2026-12-02T23:01:20.200460+00:00",
+  "last_seen": "2026-12-18T23:01:02.457992+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -18,7 +18,7 @@
       "importance": "Medium",
       "name": "linux-bluefield",
       "series": "noble",
-      "status": "In Progress",
+      "status": "Fix Committed",
       "type": "package"
     }
   ],

@@ -1,11 +1,11 @@
 {
   "duplicate_of": null,
-  "id": 2167769,
-  "last_seen": "2026-11-22T09:16:46.343320+00:00",
+  "id": 2193423,
+  "last_seen": "2026-12-18T23:01:02.457992+00:00",
   "targets": [
     {
       "assignee": "unassigned",
-      "date_created": "2026-09-19T16:26:27.243057+00:00",
+      "date_created": "2026-12-18T18:01:38.391178+00:00",
       "importance": "Undecided",
       "name": "linux",
       "series": "",
@@ -13,5 +13,5 @@
       "type": "package"
     }
   ],
-  "title": "Adaptador: Mercusys MA530 (Bluetooth 5.4 Nano USB), chip Realtek RTL8761BUV"
+  "title": "net: qrtr: ns: Increase the maximum lookup count"
 }

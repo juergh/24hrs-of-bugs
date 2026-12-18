@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193427,
+  "last_seen": "2026-12-18T23:01:02.457992+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-18T18:29:55.981738+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "GPF in __run_timers (LIST_POISON2) after repeated WARNING at workqueue.c:2354 (__queue_work via delayed_work_timer_fn)"
+}

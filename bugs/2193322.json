@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2191149,
+  "id": 2193322,
+  "last_seen": "2026-12-18T23:01:02.457992+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-18T01:49:38.415452+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "brcmfmac: BCM43602 Wi-Fi fails on 7.0.0-48 (\"Failed to reserve space in commonring\"), works on 7.0.0-44"
+}
