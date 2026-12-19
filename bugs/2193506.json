@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193506,
+  "last_seen": "2026-12-19T23:00:58.960981+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-19T21:20:00.151030+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "ALSA: hda/tas2781: very quiet speakers on ASUS Vivobook 16 Flip TP3607SA, please backport ba39a3144885"
+}

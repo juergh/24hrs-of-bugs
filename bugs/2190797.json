@@ -1,8 +1,26 @@
 {
   "duplicate_of": null,
   "id": 2190797,
-  "last_seen": "2026-12-08T14:20:30.580317+00:00",
+  "last_seen": "2026-12-19T23:00:58.960981+00:00",
   "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-19T02:10:38.133112+00:00",
+      "importance": "Undecided",
+      "name": "linux-nvidia-7.3",
+      "series": "",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-19T02:10:39.872594+00:00",
+      "importance": "Undecided",
+      "name": "linux-nvidia-7.3",
+      "series": "resolute",
+      "status": "Fix Committed",
+      "type": "package"
+    },
     {
       "assignee": "unassigned",
       "date_created": "2026-12-04T05:31:24.679659+00:00",

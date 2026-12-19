@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193475,
+  "last_seen": "2026-12-19T23:00:58.960981+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-19T13:24:09.614921+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "AMDGPU regression: Unsupported screen format RA24 causes severe KDE Plasma Wayland freezes on Radeon RX 9070 with kernel 7.3.0-15-generic"
+}

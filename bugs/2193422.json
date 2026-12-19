@@ -1,7 +1,7 @@
 {
-  "duplicate_of": 2193423,
+  "duplicate_of": null,
   "id": 2193422,
-  "last_seen": "2026-12-18T23:01:02.457992+00:00",
+  "last_seen": "2026-12-19T23:00:58.960981+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -13,5 +13,5 @@
       "type": "package"
     }
   ],
-  "title": "net: qrtr: ns: Increase the maximum lookup count"
+  "title": "net: qrtr: ns: Lookup limit of 128 breaks service discovery on large AIC200 deployments"
 }

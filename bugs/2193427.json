@@ -1,10 +1,10 @@
 {
   "duplicate_of": null,
   "id": 2193427,
-  "last_seen": "2026-12-18T23:01:02.457992+00:00",
+  "last_seen": "2026-12-19T23:00:58.960981+00:00",
   "targets": [
     {
-      "assignee": "unassigned",
+      "assignee": "F\u00e1bio Mendes",
       "date_created": "2026-12-18T18:29:55.981738+00:00",
       "importance": "Undecided",
       "name": "linux",

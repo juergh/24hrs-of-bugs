@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193485,
+  "last_seen": "2026-12-19T23:00:58.960981+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-19T15:37:45.599904+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[FA707NU] Intermittent black-screen hard reboots on Kubuntu with truncated journald logs (suspected PM/EC/PD interaction)"
+}

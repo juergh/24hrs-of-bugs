@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193507,
+  "last_seen": "2026-12-19T23:00:58.960981+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-19T21:30:08.714499+00:00",
+      "importance": "Undecided",
+      "name": "linux-firmware",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Missing vendor/product specific ISH firmware for ASUS Vivobook 16 Flip TP3607SA (Lunar Lake)"
+}

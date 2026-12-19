@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193474,
+  "last_seen": "2026-12-19T23:00:58.960981+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-19T13:06:35.346494+00:00",
+      "importance": "Undecided",
+      "name": "linux-oem-7.3",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[SRU] MSI Raider 16 HX B2WI (MS-2651): no internal speakers/mic on Arrow Lake (RT713 + dual RT1320), please backport 51dc835b59ca"
+}

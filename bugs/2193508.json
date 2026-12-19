@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193508,
+  "last_seen": "2026-12-19T23:00:58.960981+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-19T21:35:27.809498+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "intel-hid: no tablet-mode switch on ASUS Vivobook 16 Flip TP3607SA, no auto-rotation (needs enable_sw_tablet_mode=2)"
+}

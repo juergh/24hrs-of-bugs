@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2191149,
+  "id": 2193495,
+  "last_seen": "2026-12-19T23:00:58.960981+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-19T17:27:45.005943+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "brcmfmac (BCM43602 14e4:43ba) fails with msgbuf timeouts and commonring ENOMEM (-12) on kernel 7.0.0-48-generic (iMac18,3)"
+}

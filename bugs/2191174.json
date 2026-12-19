@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2191174,
-  "last_seen": "2026-12-09T23:01:00.916686+00:00",
+  "last_seen": "2026-12-19T23:00:58.960981+00:00",
   "targets": [
     {
       "assignee": "Jacob Martin",
@@ -18,7 +18,16 @@
       "importance": "Undecided",
       "name": "linux-nvidia-7.3",
       "series": "",
-      "status": "New",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-19T02:10:20.151718+00:00",
+      "importance": "Undecided",
+      "name": "linux-nvidia-7.3",
+      "series": "resolute",
+      "status": "Fix Committed",
       "type": "package"
     },
     {

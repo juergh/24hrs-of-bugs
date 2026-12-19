@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193478,
+  "last_seen": "2026-12-19T23:00:58.960981+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-19T14:09:34.121866+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "squashfs is back to one decompressor per mount since 6.2 (regression of LP: #1980861)"
+}
