@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193586,
+  "last_seen": "2026-12-20T23:01:00.842162+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-20T17:45:04.576345+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "mozjs140: JIT and WebAssembly disabled on riscv64 \u2013 gnome-shell/gjs runs interpreter-only"
+}

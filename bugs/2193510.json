@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193510,
+  "last_seen": "2026-12-20T23:01:00.842162+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-19T23:50:35.523215+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[Dell Inspiron 14 Plus 7441 / X1E80100] DPU \"unable to find appropriate mixers\" with eDP + 2 external DP monitors at boot"
+}

@@ -1,11 +1,11 @@
 {
   "duplicate_of": null,
-  "id": 2167833,
-  "last_seen": "2026-11-22T09:16:46.343320+00:00",
+  "id": 2193551,
+  "last_seen": "2026-12-20T23:01:00.842162+00:00",
   "targets": [
     {
       "assignee": "unassigned",
-      "date_created": "2026-09-21T09:48:51.128015+00:00",
+      "date_created": "2026-12-20T07:58:35.684018+00:00",
       "importance": "Undecided",
       "name": "linux",
       "series": "",
@@ -13,5 +13,5 @@
       "type": "package"
     }
   ],
-  "title": " ath12k_wifi7 WCN785x drops traffic when firmware assigns peer_id 0"
+  "title": "[riscv64] texmaker package missing on Ubuntu-26.10 for SpacemiT K3"
 }

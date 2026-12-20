@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193517,
+  "last_seen": "2026-12-20T23:01:00.842162+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-20T01:49:12.245939+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "carl9170: use-after-free oops in hwrng_unregister() when unplugging adapter after failed device restart"
+}

@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193549,
+  "last_seen": "2026-12-20T23:01:00.842162+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-20T07:54:02.529847+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[riscv64] Firefox snap runs without JIT on SpacemiT K3 \u2013 WebAssembly unavailable"
+}

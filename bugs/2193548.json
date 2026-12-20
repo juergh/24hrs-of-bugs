@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193548,
+  "last_seen": "2026-12-20T23:01:00.842162+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-20T07:50:55.924198+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[SpacemiT K3 Pico-ITX] UFS not detected: massive PA/DL errors, ufshcd_async_scan failed: -19"
+}

@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193591,
+  "last_seen": "2026-12-20T23:01:00.842162+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-20T19:27:47.013667+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Oops in memcpy via copy_file_range() -> ext4_buffered_write_iter; later unlink/getdents hang in D state and suspend fails (7.3.0-15-generic)"
+}

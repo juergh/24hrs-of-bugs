@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2191149,
+  "id": 2193569,
+  "last_seen": "2026-12-20T23:01:00.842162+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-20T15:13:28.821000+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "brcmfmac BCM4350 regression in 7.0.0-48: firmware timeouts and dead commonring, works on 7.0.0-44"
+}

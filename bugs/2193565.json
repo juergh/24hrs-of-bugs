@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193565,
+  "last_seen": "2026-12-20T23:01:00.842162+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-20T14:16:11.519468+00:00",
+      "importance": "Undecided",
+      "name": "linux-gcp-7.0",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "                 linux-gcp-7.0: gve hardware GRO discards received TCP payload (missing gso_segs); please pick ea4c1176871f, 0c7025fd24db, bda3c8381653"
+}

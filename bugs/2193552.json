@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193552,
+  "last_seen": "2026-12-20T23:01:00.842162+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-20T08:20:53.503896+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[0489:e10a] WCN785x Bluetooth fails USB enumeration on MSI MAG X870 TOMAHAWK WIFI across warm boots (-110, -71)"
+}

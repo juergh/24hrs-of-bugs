@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193566,
+  "last_seen": "2026-12-20T23:01:00.842162+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-20T14:39:33.836618+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "ASUS TUF Gaming F16 FX608JHR BIOS 312 fails to wake by power button or keyboard from s2idle"
+}
