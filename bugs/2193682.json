@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193682,
+  "last_seen": "2026-12-21T23:01:02.565428+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-21T20:09:21.928750+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "intel_pstate: Kernel 7.x enables HWP on Broadwell-EP (Xeon E5-2696 v4): bogus 25.5 GHz max / 15.1 GHz base, and scaling_max_freq=3.7 GHz throttles cores to 800 MHz"
+}

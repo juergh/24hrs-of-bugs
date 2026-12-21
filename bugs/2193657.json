@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2191149,
+  "id": 2193657,
+  "last_seen": "2026-12-21T23:01:02.565428+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-21T14:47:11.353264+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "brcmfmac (BCM43602, MacBookPro12,1): firmware unresponsive on kernel 7.0.0-48, all scans fail with -5/-12, Wi-Fi cannot associate; works on 7.0.0-38"
+}

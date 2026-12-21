@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193646,
+  "last_seen": "2026-12-21T23:01:02.565428+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-21T12:34:26.004083+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[Regression] 7.0.0-44: Intel AX200 iwlwifi \"Queue N is stuck\" + Microcode SW error loop (stable on 7.0.0-43)"
+}

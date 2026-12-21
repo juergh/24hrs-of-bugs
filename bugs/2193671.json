@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193671,
+  "last_seen": "2026-12-21T23:01:02.565428+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-21T17:19:21.554191+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "linux 7.0.0-57 (resolute-proposed): AppArmor denies connect(AF_UNSPEC) for the wg profile, so \"wg setconf\" with a ListenPort aborts in glibc getaddrinfo"
+}

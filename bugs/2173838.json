@@ -1,10 +1,10 @@
 {
   "duplicate_of": null,
   "id": 2173838,
-  "last_seen": "2026-12-09T23:01:00.916686+00:00",
+  "last_seen": "2026-12-21T23:01:02.565428+00:00",
   "targets": [
     {
-      "assignee": "unassigned",
+      "assignee": "Chris Chiu",
       "date_created": "2026-11-10T06:53:22.109455+00:00",
       "importance": "Undecided",
       "name": "linux",
@@ -31,7 +31,7 @@
       "type": "package"
     },
     {
-      "assignee": "unassigned",
+      "assignee": "Chris Chiu",
       "date_created": "2026-11-10T06:54:52.000294+00:00",
       "importance": "Undecided",
       "name": "linux",
@@ -49,7 +49,7 @@
       "type": "package"
     },
     {
-      "assignee": "unassigned",
+      "assignee": "Chris Chiu",
       "date_created": "2026-11-17T14:44:34.842863+00:00",
       "importance": "Undecided",
       "name": "linux-firmware-amd-misc",
@@ -85,7 +85,7 @@
       "type": "package"
     },
     {
-      "assignee": "unassigned",
+      "assignee": "Chris Chiu",
       "date_created": "2026-11-10T06:54:52.000294+00:00",
       "importance": "Undecided",
       "name": "linux-firmware-misc",
@@ -121,7 +121,7 @@
       "type": "package"
     },
     {
-      "assignee": "unassigned",
+      "assignee": "Chris Chiu",
       "date_created": "2026-11-10T06:54:52.000294+00:00",
       "importance": "Undecided",
       "name": "linux-oem-7.3",

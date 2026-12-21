@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193629,
+  "last_seen": "2026-12-21T23:01:02.565428+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-21T08:51:12.965937+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[Lenovo ThinkPad L14 Gen 5] Built-in keyboard unresponsive at LUKS password prompt after BIOS 1.30 (R2HET51W) update"
+}

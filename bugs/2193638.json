@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193638,
+  "last_seen": "2026-12-21T23:01:02.565428+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-21T11:38:00.597864+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Lenovo LOQ 15ARP9 resumes from s2idle with black screen; NVIDIA GPU lost during resume"
+}
