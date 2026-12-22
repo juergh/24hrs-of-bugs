@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193693,
+  "last_seen": "2026-12-22T23:01:02.114629+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-22T01:16:11.332126+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "amdgpu: \"ring gfx timeout\" ~3.4 s after user kwin_wayland session start on Cezanne; none before 7.0.0-38"
+}

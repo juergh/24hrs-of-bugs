@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2191149,
+  "id": 2193714,
+  "last_seen": "2026-12-22T23:01:02.114629+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-22T06:42:36.534314+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "brcmfmac: BCM43602 firmware timeouts and DMAR \"PTE Read access is not set\" since 7.0.0-45 (regression from 7.0.0-44)"
+}

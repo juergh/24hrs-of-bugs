@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193766,
+  "last_seen": "2026-12-22T23:01:02.114629+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-22T14:46:01.660859+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "intel-ipu7 probe fails on 7.0.0-56: driver is in initramfs but firmware ipu7ptl_fw.bin is not (ThinkPad X1 Carbon Gen 14 camera regression from 7.0.0-48)"
+}

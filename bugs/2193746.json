@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193746,
+  "last_seen": "2026-12-22T23:01:02.114629+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-22T12:08:02.125776+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "ext4: kernel oops (folio_put on ERR_PTR) in ext4_mb_load_buddy_gfp() under memcg OOM - noble 6.8.0-136+ missing upstream fix c6a6c9694aad"
+}

@@ -1,0 +1,26 @@
+{
+  "duplicate_of": null,
+  "id": 2193771,
+  "last_seen": "2026-12-22T23:01:02.114629+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-22T15:45:58.235647+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-22T15:46:21.669926+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "resolute",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "resolute/linux: arm-smmu-v3-iommufd: build failure with CONFIG_ARM_SMMU_V3_IOMMUFD - ARM_SMMU_FEAT_DS undeclared"
+}

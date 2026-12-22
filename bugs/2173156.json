@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2173156,
+  "last_seen": "2026-12-22T23:01:02.114629+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-11-05T16:50:45.529987+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[Ubuntu Noble 6.8] posix-clock: CVE-2024-50195 fix reintroduced \u2014 NULL deref on clock device removal"
+}

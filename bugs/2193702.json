@@ -1,11 +1,11 @@
 {
   "duplicate_of": null,
-  "id": 2168026,
-  "last_seen": "2026-11-22T09:16:46.343320+00:00",
+  "id": 2193702,
+  "last_seen": "2026-12-22T23:01:02.114629+00:00",
   "targets": [
     {
       "assignee": "unassigned",
-      "date_created": "2026-09-23T10:13:25.276773+00:00",
+      "date_created": "2026-12-22T02:54:18.117696+00:00",
       "importance": "Undecided",
       "name": "linux",
       "series": "",
@@ -13,14 +13,14 @@
       "type": "package"
     },
     {
-      "assignee": "Manuel Diewald",
-      "date_created": "2026-09-23T10:13:58.062622+00:00",
+      "assignee": "Bethany Jamison",
+      "date_created": "2026-12-22T02:54:27.999540+00:00",
       "importance": "Medium",
       "name": "linux",
       "series": "noble",
-      "status": "Fix Released",
+      "status": "In Progress",
       "type": "package"
     }
   ],
-  "title": "Noble update: upstream stable patchset 2026-09-23"
+  "title": "Noble update: upstream stable patchset 2026-12-21"
 }

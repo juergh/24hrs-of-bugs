@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2178348,
+  "last_seen": "2026-12-22T23:01:02.114629+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-11-29T05:29:47.110387+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Title: [Kubuntu 26.10] AMDGPU DCN32 display flickering regression \u2013 request for upstream revert backport"
+}

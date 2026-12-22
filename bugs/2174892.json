@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2174892,
-  "last_seen": "2026-12-17T23:04:04.696904+00:00",
+  "last_seen": "2026-12-22T23:01:02.114629+00:00",
   "targets": [
     {
       "assignee": "Rickey Castillo Valenzuela",
@@ -18,7 +18,7 @@
       "importance": "Undecided",
       "name": "linux-gcp",
       "series": "resolute",
-      "status": "Fix Committed",
+      "status": "Fix Released",
       "type": "package"
     }
   ],

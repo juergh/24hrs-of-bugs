@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193750,
+  "last_seen": "2026-12-22T23:01:02.114629+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-22T12:57:22.746134+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "Confirmed",
+      "type": "package"
+    }
+  ],
+  "title": "firefox thunderbird crash"
+}

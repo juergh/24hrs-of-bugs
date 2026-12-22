@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2191149,
+  "id": 2193689,
+  "last_seen": "2026-12-22T23:01:02.114629+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-22T00:19:19.246965+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "brcmfmac: BCM4366 (14e4:43c3) firmware stops responding on association with AMD IOMMU since \"wifi: brcmfmac: Set DMA direction for msgbuf packet IDs\""
+}
