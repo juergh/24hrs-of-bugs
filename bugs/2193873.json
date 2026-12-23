@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193873,
+  "last_seen": "2026-12-23T23:00:59.658432+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-23T14:13:13.348352+00:00",
+      "importance": "Undecided",
+      "name": "linux-raspi",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[Raspberry Pi 5] Unreclaimable slab memory leak in dmaengine-unmap-2 via dw_axi_dmac (1f00188000.dma) during md RAID5 writes leading to OOM"
+}

@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193849,
+  "last_seen": "2026-12-23T23:00:59.658432+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-23T09:52:48.371633+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "test_maps in ubuntu_bpf failed on jammy 5.15.0-218.228 (Failed socket update SOCK_DGRAM '0:10')"
+}

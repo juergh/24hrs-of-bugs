@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2169457,
+  "last_seen": "2026-12-23T23:00:59.658432+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-10-04T10:47:31.597358+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Crash"
+}

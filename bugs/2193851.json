@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2193993,
+  "id": 2193851,
+  "last_seen": "2026-12-23T23:00:59.658432+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-23T10:13:33.250859+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Kernel 6.8.0-163 regression: Nouveau initialization failure and shutdown hang on NVIDIA GeForce MX250"
+}

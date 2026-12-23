@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2193963,
+  "id": 2193969,
+  "last_seen": "2026-12-23T23:00:59.658432+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-23T17:26:56.468986+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "package linux-headers-6.8.0-149-generic 6.8.0-149.149 failed to install/upgrade: installed linux-headers-6.8.0-149-generic package post-installation script subprocess returned error exit status 1"
+}

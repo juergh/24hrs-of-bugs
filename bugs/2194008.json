@@ -1,0 +1,26 @@
+{
+  "duplicate_of": null,
+  "id": 2194008,
+  "last_seen": "2026-12-23T23:00:59.658432+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-23T20:22:35.528778+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "Manuel Diewald",
+      "date_created": "2026-12-23T20:22:41.666755+00:00",
+      "importance": "Medium",
+      "name": "linux",
+      "series": "stonking",
+      "status": "In Progress",
+      "type": "package"
+    }
+  ],
+  "title": "Stonking update: v7.3.11 upstream stable release"
+}

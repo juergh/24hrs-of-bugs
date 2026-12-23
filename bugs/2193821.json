@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2193821,
-  "last_seen": "2026-12-22T23:01:02.114629+00:00",
+  "last_seen": "2026-12-23T23:00:59.658432+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -9,9 +9,9 @@
       "importance": "Undecided",
       "name": "linux",
       "series": "",
-      "status": "New",
+      "status": "Confirmed",
       "type": "package"
     }
   ],
-  "title": "[regression] AppArmor bwrap/unpriv_bwrap denies connect(AF_UNSPEC) on linux 7.3.0-23-generic, crashing glibc getaddrinfo() in Flatpak apps"
+  "title": "[regression] AppArmor denies connect(AF_UNSPEC) on linux 7.3.0-23-generic, crashing glibc getaddrinfo() in Flatpak and Snap apps"
 }

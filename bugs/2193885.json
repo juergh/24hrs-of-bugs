@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193885,
+  "last_seen": "2026-12-23T23:00:59.658432+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-23T14:21:16.779458+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Firefox-based browsers crashing on launch after upgrade to kernel 7.3.0-23-generic"
+}

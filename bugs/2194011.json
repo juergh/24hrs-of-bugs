@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194011,
+  "last_seen": "2026-12-23T23:00:59.658432+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-23T21:02:42.282944+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Unexpected full-system reboot during Wi-Fi testing - Lenovo Yoga Pro 7 14AKP10"
+}

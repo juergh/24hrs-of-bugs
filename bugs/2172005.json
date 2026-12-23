@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2172005,
-  "last_seen": "2026-12-15T23:01:04.541556+00:00",
+  "last_seen": "2026-12-23T23:00:59.658432+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -18,7 +18,7 @@
       "importance": "Undecided",
       "name": "linux-nvidia",
       "series": "resolute",
-      "status": "Fix Committed",
+      "status": "Fix Released",
       "type": "package"
     },
     {

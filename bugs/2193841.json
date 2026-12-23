@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2193841,
+  "last_seen": "2026-12-23T23:00:59.658432+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-23T07:42:54.788352+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Intel AX210 Bluetooth [8087:0032]: recurring \"Hardware error 0x0a\", exception info retrieval fails (-16)"
+}

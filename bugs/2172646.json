@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2172646,
-  "last_seen": "2026-11-22T09:16:46.343320+00:00",
+  "last_seen": "2026-12-23T23:00:59.658432+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -18,7 +18,7 @@
       "importance": "Undecided",
       "name": "linux-xilinx-zynqmp",
       "series": "jammy",
-      "status": "Fix Committed",
+      "status": "Fix Released",
       "type": "package"
     }
   ],
