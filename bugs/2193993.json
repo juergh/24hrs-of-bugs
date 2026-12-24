@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2193993,
-  "last_seen": "2026-12-23T23:00:59.658432+00:00",
+  "last_seen": "2026-12-24T23:01:00.707335+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -13,5 +13,5 @@
       "type": "package"
     }
   ],
-  "title": "Kernel 6.8.0-163 Causes Boot/Shutdown hangs on Optimus laptops using nouveau"
+  "title": "Kernels 6.8.0-163 and 7.0.0-56/57 Cause Boot/Shutdown hangs on Optimus laptops using nouveau"
 }

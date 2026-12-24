@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2191668,
-  "last_seen": "2026-12-12T23:01:01.458378+00:00",
+  "last_seen": "2026-12-24T23:01:00.707335+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -54,7 +54,7 @@
       "importance": "Undecided",
       "name": "linux-oem-7.3",
       "series": "resolute",
-      "status": "In Progress",
+      "status": "Fix Committed",
       "type": "package"
     },
     {

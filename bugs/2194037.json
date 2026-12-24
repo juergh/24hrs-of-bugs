@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194037,
+  "last_seen": "2026-12-24T23:01:00.707335+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-24T07:26:08.581963+00:00",
+      "importance": "Undecided",
+      "name": "linux-hwe-7.0",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[Intel Meteor Lake / drm/xe] `mcr_lock` semaphore timeout (`ret == -110`) after `s2idle` resume on Ubuntu 24.04 HWE kernel `7.0.0-56-generic` (ThinkPad T14 Gen 5, PCI ID `8086:7d55`)."
+}

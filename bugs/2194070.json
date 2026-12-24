@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194070,
+  "last_seen": "2026-12-24T23:01:00.707335+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-24T12:23:48.516032+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "nvme: WD PC SN5000S (15b7:5036, fw HPS1N5A) on HP EliteBook 8 G1i: controller stops completing I/O, \"timeout, reset controller\", ~30 s system freeze"
+}

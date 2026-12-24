@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2193993,
+  "id": 2194040,
+  "last_seen": "2026-12-24T23:01:00.707335+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-24T08:26:55.310750+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "I am using Linux Mint 22.3 Cinnamon, based on Ubuntu 24.04."
+}

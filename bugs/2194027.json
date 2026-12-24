@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194027,
+  "last_seen": "2026-12-24T23:01:00.707335+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-24T03:04:29.580106+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "7.3.0-23-generic fails to boot on Athlon 3000G (TUF B450M-PLUS GAMING), 7.3.0-15 works"
+}

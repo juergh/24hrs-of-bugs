@@ -1,11 +1,11 @@
 {
   "duplicate_of": null,
-  "id": 2168581,
-  "last_seen": "2026-11-22T09:16:46.343320+00:00",
+  "id": 2194071,
+  "last_seen": "2026-12-24T23:01:00.707335+00:00",
   "targets": [
     {
       "assignee": "unassigned",
-      "date_created": "2026-09-25T22:12:41.578093+00:00",
+      "date_created": "2026-12-24T12:26:58.402828+00:00",
       "importance": "Undecided",
       "name": "linux",
       "series": "",
@@ -13,5 +13,5 @@
       "type": "package"
     }
   ],
-  "title": "Kernel 7.3.0-5 / -6: ZFS not working properly"
+  "title": "Error en kernel 7.3.0-23-generic (64 bits)"
 }
