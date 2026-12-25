@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194144,
+  "last_seen": "2026-12-25T23:01:03.015112+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-25T08:13:30.673012+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "amdgpu: ring gfx timeout on ROG Zephyrus G14 GA401IV after update to 7.0.0-56"
+}

@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194157,
+  "last_seen": "2026-12-25T23:01:03.015112+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-25T11:11:33.680760+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[i915][UHD 770] GPU hang in Xwayland followed by hard lockups in qi_submit_sync and i915 GEM cleanup on 7.0.0-56-generic"
+}

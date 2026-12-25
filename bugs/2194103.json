@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194103,
+  "last_seen": "2026-12-25T23:01:03.015112+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-25T00:11:18.552043+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Dell 14 Premium DA14250: built-in camera missing on 7.3, intel_cvs lacks quirk for 2ac1:20d1 (please backport 7c68f23334a6)"
+}

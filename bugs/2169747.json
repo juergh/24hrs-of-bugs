@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2169747,
-  "last_seen": "2026-11-22T09:16:46.343320+00:00",
+  "last_seen": "2026-12-25T23:01:03.015112+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -13,5 +13,5 @@
       "type": "package"
     }
   ],
-  "title": "amdgpu: RX 6700 memory clock stuck at 96 MHz under load until display refresh rate is toggled"
+  "title": "amdgpu: RX 6700 memory clock stuck below maximum (96/456/675 MHz) under load until display refresh rate is toggled"
 }

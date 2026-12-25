@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2193993,
+  "id": 2194199,
+  "last_seen": "2026-12-25T23:01:03.015112+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-25T20:04:15.407977+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Kernel 7.0.0-56 causes shutdown hang on Lenovo G580 and triggers Nouveau GF117 kernel Oops"
+}

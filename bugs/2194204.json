@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2193993,
+  "id": 2194204,
+  "last_seen": "2026-12-25T23:01:03.015112+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-25T21:50:07.942884+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Kernel 7.0.0-56: nouveau divide error on GT 720M (GF117), boot and poweroff hangs (7.0.0-44 is fine)"
+}

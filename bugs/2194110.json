@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194110,
+  "last_seen": "2026-12-25T23:01:03.015112+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-25T05:36:09.946105+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "No HDR on internal eDP panels on pre-ICL i915 (HDR_OUTPUT_METADATA missing) \u2014 backport 5 upstream drm/i915 commits"
+}

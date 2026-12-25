@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194182,
+  "last_seen": "2026-12-25T23:01:03.015112+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-25T15:32:17.451979+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "HP ZBook Studio 16 G10: system freeze from ACPI EC query deadlock (AML lock inversion ECMX/GBAP), needs ec_max_queries=1 quirk"
+}

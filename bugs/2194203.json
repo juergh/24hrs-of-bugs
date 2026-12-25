@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2173927,
+  "id": 2194203,
+  "last_seen": "2026-12-25T23:01:03.015112+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-25T21:42:22.505519+00:00",
+      "importance": "Undecided",
+      "name": "linux-firmware",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Dell XPS 13 DX13260: add CS35L56 firmware for 10280e53"
+}

@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2193993,
+  "id": 2194164,
+  "last_seen": "2026-12-25T23:01:03.015112+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-25T12:38:33.927754+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Title: Boot hangs with kernel 6.8.0-163-generic on NVIDIA GeForce 940MX (Nouveau regression)"
+}
