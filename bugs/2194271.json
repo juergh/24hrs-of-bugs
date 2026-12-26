@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194271,
+  "last_seen": "2026-12-26T23:01:02.241004+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-26T21:17:38.173057+00:00",
+      "importance": "Undecided",
+      "name": "linux-hwe-7.0",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[24.04 HWE][amdgpu][Radeon 780M] dcn31_program_compbuf_size REG_WAIT timeout when disabling eDP with external display active"
+}

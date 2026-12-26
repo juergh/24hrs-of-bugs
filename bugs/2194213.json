@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194213,
+  "last_seen": "2026-12-26T23:01:02.241004+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-26T03:34:58.935481+00:00",
+      "importance": "Undecided",
+      "name": "linux-hwe-7.0",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Intel I226-V loses PCIe MMIO accessibility on 7.0.0-56-generic; PCI removal and rescan restores operation"
+}

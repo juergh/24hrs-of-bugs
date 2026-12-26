@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194262,
+  "last_seen": "2026-12-26T23:01:02.241004+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-26T19:25:59.160941+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Framework Laptop 13 Pro: thunderbolt double-registers tb_pci_notifier_fn causing NULL pointer dereference in notifier_call_chain"
+}

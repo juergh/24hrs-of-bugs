@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194229,
+  "last_seen": "2026-12-26T23:01:02.241004+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-26T11:19:38.121929+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Title: Hibernation never writes image on Dell Latitude 5420, kernel 7.0.0-44: aborts after \"Normal pages needed\""
+}

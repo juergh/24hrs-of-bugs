@@ -1,11 +1,11 @@
 {
   "duplicate_of": null,
-  "id": 2168673,
-  "last_seen": "2026-11-22T09:16:46.343320+00:00",
+  "id": 2194208,
+  "last_seen": "2026-12-26T23:01:02.241004+00:00",
   "targets": [
     {
       "assignee": "unassigned",
-      "date_created": "2026-09-27T15:17:40.385311+00:00",
+      "date_created": "2026-12-26T00:53:49.188481+00:00",
       "importance": "Undecided",
       "name": "linux",
       "series": "",
@@ -13,5 +13,5 @@
       "type": "package"
     }
   ],
-  "title": "Poweroff hangs at the final stage "
+  "title": "Bluetooth earbuds causing screen freeze during calls"
 }

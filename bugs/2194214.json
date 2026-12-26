@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194214,
+  "last_seen": "2026-12-26T23:01:02.241004+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-26T04:47:00.804916+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "amdgpu/amdkfd: RX 7900 XTX (gfx11) stuck at 100% GPU busy (~100 W) while idle with high-priority compute queues - please backport upstream fix 590e26626106 + a6ea3f9ec21e"
+}
