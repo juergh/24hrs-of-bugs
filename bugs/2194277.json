@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194277,
+  "last_seen": "2026-12-27T23:01:03.407567+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-26T23:15:21.828345+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "ixgbe: kernel panic in ixgbe_check_mdd_event() on Intel X550 without VFs (6.17 and newer, resolute 7.0)"
+}

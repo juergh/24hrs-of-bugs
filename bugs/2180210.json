@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2180210,
-  "last_seen": "2026-12-25T23:01:03.015112+00:00",
+  "last_seen": "2026-12-27T23:01:03.407567+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -27,7 +27,7 @@
       "importance": "Undecided",
       "name": "linux",
       "series": "stonking",
-      "status": "New",
+      "status": "In Progress",
       "type": "package"
     },
     {
@@ -45,7 +45,7 @@
       "importance": "Undecided",
       "name": "linux-oem-7.3",
       "series": "resolute",
-      "status": "New",
+      "status": "In Progress",
       "type": "package"
     },
     {
@@ -58,5 +58,5 @@
       "type": "package"
     }
   ],
-  "title": "Unable connecting to network thru WLAN"
+  "title": "Unable connecting to network thru WLAN 8086:d340 (Intel Nova Lake)"
 }

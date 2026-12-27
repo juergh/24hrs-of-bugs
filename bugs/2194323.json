@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194323,
+  "last_seen": "2026-12-27T23:01:03.407567+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-27T21:32:19.451251+00:00",
+      "importance": "Undecided",
+      "name": "linux-signed-oem-7.3",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[Lunar Lake / IPU7 / OV08x40] Camera sensor disappears after hibernation on ThinkPad X1 2-in-1 Gen 10"
+}

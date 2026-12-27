@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194290,
+  "last_seen": "2026-12-27T23:01:03.407567+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-27T08:26:05.972438+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "msm: atomic commit fails with EINVAL (\"switching CRTC directly\") when USB-C/DP monitor attached at boot on Yoga Slim 7x (X1E80100)"
+}

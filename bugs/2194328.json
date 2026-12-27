@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194328,
+  "last_seen": "2026-12-27T23:01:03.407567+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-27T22:32:56.937432+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "e1000e: Intel I219-LM PHY initialization fails after Lenovo M90n BIOS update (M2AKT49A)"
+}

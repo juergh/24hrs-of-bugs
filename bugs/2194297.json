@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2193993,
+  "id": 2194297,
+  "last_seen": "2026-12-27T23:01:03.407567+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-27T11:01:27.005586+00:00",
+      "importance": "Undecided",
+      "name": "linux-hwe-7.0",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Possible kernel regression: boot and shutdown freezes with Linux 7.0.0-56 on old HP laptop with NVIDIA GeForce 820M"
+}

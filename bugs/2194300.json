@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2193993,
+  "id": 2194300,
+  "last_seen": "2026-12-27T23:01:03.407567+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-27T12:35:32.150410+00:00",
+      "importance": "Undecided",
+      "name": "linux-hwe-6.8",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "ThinkPad T540p does not start with 6.8.0-163-generic with nouveau"
+}

@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2193993,
+  "id": 2194285,
+  "last_seen": "2026-12-27T23:01:03.407567+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-27T05:55:36.045727+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[Dell Inspiron 5523] System hangs at final \"Powering off.\" / \"Rebooting.\" stage on kernel 7.0.0-56-generic (regression from 7.0.0-48-generic)"
+}

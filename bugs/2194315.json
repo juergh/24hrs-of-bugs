@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194315,
+  "last_seen": "2026-12-27T23:01:03.407567+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-27T17:27:04.180640+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Thunderbolt retimer and enclosure disappear on Intel 8086:7ec2 before GPU loss and desktop hang"
+}
