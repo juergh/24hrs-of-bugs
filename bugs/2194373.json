@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194373,
+  "last_seen": "2026-12-28T23:01:04.599911+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-28T10:07:09.586961+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "AppArmor denies UDP connect for bwrap/unpriv_bwrap on 7.3.0-23-generic (Flatpak Zen browser fails to start)"
+}

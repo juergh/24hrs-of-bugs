@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194336,
+  "last_seen": "2026-12-28T23:01:04.599911+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-28T01:16:03.097947+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "7.0.0-44: ThinkPad T14 Gen 3 HKEY/BAT0 notify flood leaves 11,000+ kacpi_notify workers blocked; slow reboot"
+}

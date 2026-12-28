@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2193993,
+  "id": 2194338,
+  "last_seen": "2026-12-28T23:01:04.599911+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-28T01:52:59.149651+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Kernel regression: shutdown and reboot hang on 7.0.0-56-generic, with Nouveau kernel Oops"
+}

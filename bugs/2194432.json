@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194432,
+  "last_seen": "2026-12-28T23:01:04.599911+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-28T22:49:07.016651+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "AMDGPU RX 6600 XT \u2013 repeated runtime resume cycles approximately every 7 seconds preceding complete system freeze"
+}

@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194397,
+  "last_seen": "2026-12-28T23:01:04.599911+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-28T15:06:26.970862+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "ThinkPad X1 Carbon Gen 8: internal keyboard silently drops 5 / 6 / - / = after resume (no i8042 IRQ, no evdev events)"
+}

@@ -1,0 +1,26 @@
+{
+  "duplicate_of": null,
+  "id": 2194425,
+  "last_seen": "2026-12-28T23:01:04.599911+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-28T21:41:53.401279+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "Bethany Jamison",
+      "date_created": "2026-12-28T21:42:02.397228+00:00",
+      "importance": "Medium",
+      "name": "linux",
+      "series": "resolute",
+      "status": "In Progress",
+      "type": "package"
+    }
+  ],
+  "title": "Resolute update: upstream stable patchset 2026-12-28"
+}

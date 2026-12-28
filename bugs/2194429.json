@@ -1,11 +1,11 @@
 {
   "duplicate_of": null,
-  "id": 2168871,
-  "last_seen": "2026-11-22T09:16:46.343320+00:00",
+  "id": 2194429,
+  "last_seen": "2026-12-28T23:01:04.599911+00:00",
   "targets": [
     {
       "assignee": "unassigned",
-      "date_created": "2026-09-29T15:17:13.951839+00:00",
+      "date_created": "2026-12-28T22:27:00.564453+00:00",
       "importance": "Undecided",
       "name": "linux",
       "series": "",
@@ -14,7 +14,7 @@
     },
     {
       "assignee": "unassigned",
-      "date_created": "2026-09-29T15:19:45.027468+00:00",
+      "date_created": "2026-12-28T22:27:18.127016+00:00",
       "importance": "Undecided",
       "name": "linux",
       "series": "jammy",
@@ -22,5 +22,5 @@
       "type": "package"
     }
   ],
-  "title": "Unable to connect to wireless access point after suspend"
+  "title": "jammy-v6.1.190: ksmbd accepts only one connection"
 }

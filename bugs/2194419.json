@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2193993,
+  "id": 2194419,
+  "last_seen": "2026-12-28T23:01:04.599911+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-28T19:47:11.558681+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[Regression] nouveau MMIO read FAULT [PRIVRING] and DMAR DMA Read fault on ASUS X540LJ (GeForce 920M) starting in 7.0.0-56-generic"
+}

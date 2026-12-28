@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2193993,
+  "id": 2194341,
+  "last_seen": "2026-12-28T23:01:04.599911+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-28T02:26:29.089273+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "7.0.0-56: boot hangs with nouveau on GM107 (PRIVRING/DMAR faults); 7.0.0-48 works"
+}

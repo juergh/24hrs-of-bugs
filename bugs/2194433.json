@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194433,
+  "last_seen": "2026-12-28T23:01:04.599911+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-28T22:53:35.870128+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "jammy-v6.1.190: btrfs, two rename exchanges deadlock in the tree log (xfstests btrfs/232, btrfs/007)"
+}

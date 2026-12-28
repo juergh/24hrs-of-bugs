@@ -1,0 +1,62 @@
+{
+  "duplicate_of": null,
+  "id": 2194361,
+  "last_seen": "2026-12-28T23:01:04.599911+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-28T07:35:04.071659+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-28T07:36:37.308519+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "resolute",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "ChunAnWu",
+      "date_created": "2026-12-28T07:36:37.308519+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "stonking",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-28T07:36:26.712989+00:00",
+      "importance": "Undecided",
+      "name": "linux-oem",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "ChunAnWu",
+      "date_created": "2026-12-28T07:36:37.308519+00:00",
+      "importance": "Undecided",
+      "name": "linux-oem",
+      "series": "resolute",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-28T07:36:37.308519+00:00",
+      "importance": "Undecided",
+      "name": "linux-oem",
+      "series": "stonking",
+      "status": "Invalid",
+      "type": "package"
+    }
+  ],
+  "title": "TiL_MaL_Ubuntu26.04_SUT occur connection failed and cannot surf when hot plug wired network"
+}

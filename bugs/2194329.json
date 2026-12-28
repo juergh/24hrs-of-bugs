@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2191149,
+  "id": 2194329,
+  "last_seen": "2026-12-28T23:01:04.599911+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-27T23:14:20.176852+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Summary: Wi-Fi (brcmfmac) broken on Apple MacBook10,1 (BCM4350) after upgrade from 7.0.0-38-generic to 7.0.0-48-generic -- \"Failed to reserve space in commonring\" / scan error -12"
+}

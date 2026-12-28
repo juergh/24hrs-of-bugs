@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194367,
+  "last_seen": "2026-12-28T23:01:04.599911+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-28T08:46:59.060707+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Ubuntu 26.04.x OS cert: NVIDIA Rubin gpu-burn failed (for Dell PowerEdge XE9880L)"
+}
