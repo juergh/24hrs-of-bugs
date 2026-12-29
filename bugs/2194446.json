@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194446,
+  "last_seen": "2026-12-29T23:01:01.656682+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-29T00:30:54.369524+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "xhci: large bulk reads hang when a transfer ring grows by more than one segment (6.8, fixed upstream in 6.11)"
+}

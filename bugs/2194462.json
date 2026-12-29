@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194462,
+  "last_seen": "2026-12-29T23:01:01.656682+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-29T08:03:33.710039+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Logitech Brio 505 (046d:0919) disconnects when audio capture starts on AMD 600 Series chipset xHCI; needs USB_QUIRK_NO_LPM"
+}

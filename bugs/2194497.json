@@ -1,0 +1,26 @@
+{
+  "duplicate_of": null,
+  "id": 2194497,
+  "last_seen": "2026-12-29T23:01:01.656682+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-29T11:58:52.968904+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "Javier Carrasco",
+      "date_created": "2026-12-29T11:59:03.865824+00:00",
+      "importance": "Medium",
+      "name": "linux",
+      "series": "jammy",
+      "status": "In Progress",
+      "type": "package"
+    }
+  ],
+  "title": "Jammy update: v6.1.193 upstream stable release"
+}

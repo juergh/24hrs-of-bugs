@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194505,
+  "last_seen": "2026-12-29T23:01:01.656682+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-29T14:12:00.759861+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "tpm_crb fails with EBUSY on Fujitsu LIFEBOOK U938/S (FMVU14003), delaying boot by 90 seconds"
+}

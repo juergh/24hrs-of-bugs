@@ -1,0 +1,26 @@
+{
+  "duplicate_of": null,
+  "id": 2194496,
+  "last_seen": "2026-12-29T23:01:01.656682+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-29T11:56:56.535322+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "Fix Released",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-29T12:21:36.161539+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "resolute",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Forwarded TCP traffic from docker bridge stalls on gVNIC (HW-GRO) on n/gcp-7.0 7.0.0-1023.25~24.04.1"
+}

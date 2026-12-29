@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194531,
+  "last_seen": "2026-12-29T23:01:01.656682+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-29T20:38:46.595884+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Intermittent hard freezes and kernel panics on ThinkPad P14s Gen 5 \u2013 invalid opcode in psi_group_change (7.0.0-56)"
+}

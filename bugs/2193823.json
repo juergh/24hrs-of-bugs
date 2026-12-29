@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2193823,
-  "last_seen": "2026-12-24T23:01:00.707335+00:00",
+  "last_seen": "2026-12-29T23:01:01.656682+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -13,5 +13,5 @@
       "type": "package"
     }
   ],
-  "title": "iwlwifi 9560: firmware keeps crashing on 7.0.0-48, no crashes on -38 or -44"
+  "title": "iwlwifi 9560: firmware keeps crashing on 7.0.0-44, -48 and -56"
 }

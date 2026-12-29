@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194491,
+  "last_seen": "2026-12-29T23:01:01.656682+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-29T10:45:13.454186+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[HP Spectre x360 14-ea0xxx] hp-wmi platform_profile returns EINVAL \u2014 request backport of upstream commit 129cd9be33ef"
+}

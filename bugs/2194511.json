@@ -1,11 +1,11 @@
 {
   "duplicate_of": null,
-  "id": 2168920,
-  "last_seen": "2026-11-22T09:16:46.343320+00:00",
+  "id": 2194511,
+  "last_seen": "2026-12-29T23:01:01.656682+00:00",
   "targets": [
     {
       "assignee": "unassigned",
-      "date_created": "2026-09-29T23:04:23.502120+00:00",
+      "date_created": "2026-12-29T15:22:10.747962+00:00",
       "importance": "Undecided",
       "name": "linux",
       "series": "",
@@ -13,5 +13,5 @@
       "type": "package"
     }
   ],
-  "title": "LTS update fails on mysql_native_password check"
+  "title": "Backlight's keyboard cannot turn off after upgrading to ubuntu resolute"
 }

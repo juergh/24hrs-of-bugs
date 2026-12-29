@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2191476,
-  "last_seen": "2026-12-10T23:01:02.146285+00:00",
+  "last_seen": "2026-12-29T23:01:01.656682+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -18,7 +18,7 @@
       "importance": "Medium",
       "name": "linux",
       "series": "stonking",
-      "status": "In Progress",
+      "status": "Fix Released",
       "type": "package"
     }
   ],
