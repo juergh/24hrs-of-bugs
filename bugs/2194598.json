@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194598,
+  "last_seen": "2026-12-30T23:01:03.691231+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-30T05:24:57.082336+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[Regression] NFS/RDMA READDIR stalls for ~60s on Ubuntu 6.8.0-163 server, 6.8.0-138 works"
+}

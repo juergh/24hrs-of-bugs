@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194596,
+  "last_seen": "2026-12-30T23:01:03.691231+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-30T04:53:59.701954+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "jitterentropy self-test fails with error 9 and panics at boot on jammy linux-aws-fips 5.15.0-1128.135+fips1 on r7a.4xlarge (AMD EPYC)"
+}

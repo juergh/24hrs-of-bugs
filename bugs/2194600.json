@@ -1,0 +1,26 @@
+{
+  "duplicate_of": null,
+  "id": 2194600,
+  "last_seen": "2026-12-30T23:01:03.691231+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-30T05:44:53.613387+00:00",
+      "importance": "High",
+      "name": "linux-hwe-7.0",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-30T05:44:55.358242+00:00",
+      "importance": "Undecided",
+      "name": "linux-hwe-7.0",
+      "series": "noble",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[SRU] ThinkPad X1 2-in-1 Gen 10 / X1 Carbon Gen 13: intel_cvs NULL pointer dereference in cvs_ctrl_data_fwupd_show()"
+}

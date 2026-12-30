@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194631,
+  "last_seen": "2026-12-30T23:01:03.691231+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-30T13:23:01.757760+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[Dell OptiPlex 5080 Micro] dell-smm-hwmon reports constant 126\u00b0C on temp8 despite normal hardware diagnostics"
+}

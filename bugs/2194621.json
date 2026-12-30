@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194621,
+  "last_seen": "2026-12-30T23:01:03.691231+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-30T10:05:02.248086+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "ice: \"Bad page state\" refcount:-1 and kernel panics under heavy jumbo-frame RX on 6.8.0-147 and 6.8.0-155 (E810)"
+}

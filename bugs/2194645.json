@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194645,
+  "last_seen": "2026-12-30T23:01:03.691231+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-30T15:27:01.343653+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Internal speakers silent on Dell 24 All-in-One EC24260 (sof-soundwire) \u2013 headphones work"
+}

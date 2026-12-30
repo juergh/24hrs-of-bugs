@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194620,
+  "last_seen": "2026-12-30T23:01:03.691231+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-30T08:32:33.420872+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[Regression] NULL pointer dereference in xhci_urb_enqueue() on resume (CVE-2026-156731), fix missing in resolute 7.0"
+}

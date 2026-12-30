@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2193993,
+  "id": 2194687,
+  "last_seen": "2026-12-30T23:01:03.691231+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-30T22:05:23.256148+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[Regression] Ubuntu 26.04 LTS boot hang with kernel 7.0.0-56 on Lenovo C50-30 (NVIDIA GF117M, nouveau)"
+}

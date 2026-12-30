@@ -1,0 +1,26 @@
+{
+  "duplicate_of": null,
+  "id": 2194693,
+  "last_seen": "2026-12-30T23:01:03.691231+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-30T22:41:34.549771+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "Bethany Jamison",
+      "date_created": "2026-12-30T22:41:42.815004+00:00",
+      "importance": "Medium",
+      "name": "linux",
+      "series": "jammy",
+      "status": "In Progress",
+      "type": "package"
+    }
+  ],
+  "title": "Jammy update: upstream stable patchset 2026-12-30"
+}

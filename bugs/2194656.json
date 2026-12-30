@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194656,
+  "last_seen": "2026-12-30T23:01:03.691231+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-30T18:54:38.586540+00:00",
+      "importance": "Undecided",
+      "name": "linux-oem-7.0",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "wifi: rtw89: 8852be: device not ready after s2idle resume (ASUS Vivobook S 14 S3407CA)"
+}

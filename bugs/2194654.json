@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194654,
+  "last_seen": "2026-12-30T23:01:03.691231+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-30T18:38:02.895881+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "cifs: writes with O_DSYNC/O_SYNC smaller than a page zero the rest of the page (data loss, linux 7.0.0-56)"
+}

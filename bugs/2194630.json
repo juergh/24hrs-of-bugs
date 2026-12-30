@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194630,
+  "last_seen": "2026-12-30T23:01:03.691231+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-30T12:50:42.674086+00:00",
+      "importance": "Undecided",
+      "name": "linux-signed-hwe-7.3",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "This change appears to cause a regression on the ASUS ProArt PX13 HN7306EAC: both speakers now play only the left channel. Upstream restores the stereo split in 5310547c148b and 29993a4d8c8d. "
+}

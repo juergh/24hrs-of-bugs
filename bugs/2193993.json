@@ -1,13 +1,31 @@
 {
   "duplicate_of": null,
   "id": 2193993,
-  "last_seen": "2026-12-28T23:01:04.599911+00:00",
+  "last_seen": "2026-12-30T23:01:03.691231+00:00",
   "targets": [
     {
       "assignee": "unassigned",
       "date_created": "2026-12-23T18:36:54.466553+00:00",
       "importance": "Undecided",
       "name": "linux",
+      "series": "",
+      "status": "Fix Committed",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-30T14:16:13.277892+00:00",
+      "importance": "Undecided",
+      "name": "linux-hwe-6.8",
+      "series": "",
+      "status": "Confirmed",
+      "type": "package"
+    },
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-30T14:16:01.201636+00:00",
+      "importance": "Undecided",
+      "name": "linux-hwe-7.0",
       "series": "",
       "status": "Confirmed",
       "type": "package"
