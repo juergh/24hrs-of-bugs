@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194706,
+  "last_seen": "2026-12-31T23:01:03.818259+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-31T03:08:31.380451+00:00",
+      "importance": "Undecided",
+      "name": "linux-firmware-intel-graphics",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "ipu firmware is missing in the initramfs"
+}

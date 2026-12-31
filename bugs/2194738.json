@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194738,
+  "last_seen": "2026-12-31T23:01:03.818259+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-31T12:54:00.512161+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "Invalid",
+      "type": "package"
+    }
+  ],
+  "title": "Doesn't work with wifi usb Realtek RTL8188FTV"
+}

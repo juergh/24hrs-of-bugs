@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194784,
+  "last_seen": "2026-12-31T23:01:03.818259+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-31T18:01:53.404055+00:00",
+      "importance": "Undecided",
+      "name": "linux-hwe-7.0",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Regression in 7.0.0-56-generic vs 7.0.0-44-generic: spontaneous hard reset (AMD data fabric sync flood, reset reason 0x08000800) on ThinkPad P16s Gen 4 AMD"
+}

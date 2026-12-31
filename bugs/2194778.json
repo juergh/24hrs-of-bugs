@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2115148,
+  "id": 2194778,
+  "last_seen": "2026-12-31T23:01:03.818259+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2026-12-31T16:59:06.073533+00:00",
+      "importance": "Undecided",
+      "name": "linux-restricted-modules-hwe-7.0",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "linux-modules-nvidia-580-*-generic postinst fails without linux-headers"
+}
