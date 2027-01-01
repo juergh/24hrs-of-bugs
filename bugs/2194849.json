@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194849,
+  "last_seen": "2027-01-01T23:01:05.056320+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2027-01-01T16:32:12.803870+00:00",
+      "importance": "Undecided",
+      "name": "linux-hwe-7.0",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "RTL8168b/8111b works on 7.0.0-38, receives no packets on 7.0.0-56."
+}

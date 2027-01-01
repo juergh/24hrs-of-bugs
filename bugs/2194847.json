@@ -1,11 +1,11 @@
 {
   "duplicate_of": null,
-  "id": 2169414,
-  "last_seen": "2026-11-22T09:16:46.343320+00:00",
+  "id": 2194847,
+  "last_seen": "2027-01-01T23:01:05.056320+00:00",
   "targets": [
     {
       "assignee": "unassigned",
-      "date_created": "2026-10-03T13:15:21.552099+00:00",
+      "date_created": "2027-01-01T16:24:08.613358+00:00",
       "importance": "Undecided",
       "name": "linux",
       "series": "",
@@ -13,5 +13,5 @@
       "type": "package"
     }
   ],
-  "title": "Oops in path_is_under from complete_walk (RCU race with dying dentries)"
+  "title": "Back button of mouse stopped working in firefox"
 }

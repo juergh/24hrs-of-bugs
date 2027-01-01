@@ -1,7 +1,7 @@
 {
   "duplicate_of": null,
   "id": 2178582,
-  "last_seen": "2026-12-29T23:01:01.656682+00:00",
+  "last_seen": "2027-01-01T23:01:05.056320+00:00",
   "targets": [
     {
       "assignee": "unassigned",
@@ -18,7 +18,7 @@
       "importance": "Medium",
       "name": "linux",
       "series": "noble",
-      "status": "In Progress",
+      "status": "Fix Committed",
       "type": "package"
     }
   ],

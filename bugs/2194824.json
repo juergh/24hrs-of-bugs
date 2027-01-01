@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194824,
+  "last_seen": "2027-01-01T23:01:05.056320+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2027-01-01T11:24:04.053957+00:00",
+      "importance": "Undecided",
+      "name": "linux-oem-7.0",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "No audio device on Intel RPL with RT722 SoundWire codec on link 0"
+}

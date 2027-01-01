@@ -1,0 +1,26 @@
+{
+  "duplicate_of": null,
+  "id": 2194814,
+  "last_seen": "2027-01-01T23:01:05.056320+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2027-01-01T06:26:37.375215+00:00",
+      "importance": "Undecided",
+      "name": "linux-oem-7.3",
+      "series": "",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "AceLan Kao",
+      "date_created": "2027-01-01T06:26:48.571650+00:00",
+      "importance": "Undecided",
+      "name": "linux-oem-7.3",
+      "series": "resolute",
+      "status": "In Progress",
+      "type": "package"
+    }
+  ],
+  "title": "System wakes early from suspend on systems with a Realtek PCIe card reader"
+}

@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194846,
+  "last_seen": "2027-01-01T23:01:05.056320+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2027-01-01T16:10:54.529839+00:00",
+      "importance": "Undecided",
+      "name": "lowlatency-kernel",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Upgrading Ubuntu Studio 24.04.5 to 26.04.1 pulls in linux-nvidia-bos kernel via lowlatency-kernel"
+}

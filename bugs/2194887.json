@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194887,
+  "last_seen": "2027-01-01T23:01:05.056320+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2027-01-01T21:55:20.163336+00:00",
+      "importance": "Undecided",
+      "name": "linux-oem-7.0",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "IVSC/IPU6 camera: stream-on fails with -22 when restarted within ~0.1 s of a stop, then stays dead until reboot (Latitude 7440, hi556)"
+}

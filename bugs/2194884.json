@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194884,
+  "last_seen": "2027-01-01T23:01:05.056320+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2027-01-01T21:34:27.801074+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Bluetooth LE regression on 7.0.0-56-generic: MX Master 2S fails with HCI 0x3e on Apple Broadcom 05ac:8290 (works on 6.8)"
+}

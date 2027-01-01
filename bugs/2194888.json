@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194888,
+  "last_seen": "2027-01-01T23:01:05.056320+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2027-01-01T22:05:44.646936+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Noueau kernel Oops and boot/shutdown freezes after upgrade to Ubuntu 26.04 LTS on GeForce MX250"
+}

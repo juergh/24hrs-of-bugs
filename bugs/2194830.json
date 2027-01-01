@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2193993,
+  "id": 2194830,
+  "last_seen": "2027-01-01T23:01:05.056320+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2027-01-01T12:52:41.774794+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "Boot freeze with nouveau on kernel 7.0.0-56-generic (Dell Latitude 5490 / NVIDIA GeForce MX130)"
+}

@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194862,
+  "last_seen": "2027-01-01T23:01:05.056320+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2027-01-01T19:42:42.134896+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "System fails to complete s2idle suspend and hangs on resume (MSI MAG X670E TOMAHAWK WIFI + Ryzen 7 8700G + headless RTX 3060)"
+}

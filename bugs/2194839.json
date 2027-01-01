@@ -1,0 +1,26 @@
+{
+  "duplicate_of": null,
+  "id": 2194839,
+  "last_seen": "2027-01-01T23:01:05.056320+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2027-01-01T14:55:05.113375+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "Invalid",
+      "type": "package"
+    },
+    {
+      "assignee": "Javier Carrasco",
+      "date_created": "2027-01-01T14:55:13.736718+00:00",
+      "importance": "Medium",
+      "name": "linux",
+      "series": "noble",
+      "status": "Fix Committed",
+      "type": "package"
+    }
+  ],
+  "title": "Noble update: upstream stable patchset 2027-01-01-2"
+}

@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194803,
+  "last_seen": "2027-01-01T23:01:05.056320+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2027-01-01T01:42:55.265497+00:00",
+      "importance": "Undecided",
+      "name": "linux-nvidia-7.0",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "`mlnx-ofed-kernel-dkms` version 25.10.3.2.4.1 fails to build with noble:nvidia-7.0 based on resolute generic 7.0.0-60.60 kernel"
+}

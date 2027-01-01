@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2150314,
+  "id": 2194823,
+  "last_seen": "2027-01-01T23:01:05.056320+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2027-01-01T11:05:30.882872+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "ASUS Vivobook S14 M3407KA: battery state flaps, repeated power-unplug sound"
+}

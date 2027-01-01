@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194829,
+  "last_seen": "2027-01-01T23:01:05.056320+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2027-01-01T12:51:57.700255+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[Regression] r8169 RTL8127 network failure with kernel 7.3.0-27-generic, works with 7.3.0-23-generic"
+}

@@ -1,0 +1,17 @@
+{
+  "duplicate_of": 2115148,
+  "id": 2194860,
+  "last_seen": "2027-01-01T23:01:05.056320+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2027-01-01T19:11:43.505518+00:00",
+      "importance": "Undecided",
+      "name": "linux-restricted-modules-hwe-7.0",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "nvidia-595-7.0.0-56-generic 7.0.0-56.56~24.04.1+1 failed to install/upgrade: installed linux-modules-nvidia-595-7.0.0-56-generic package post-installation returned error exit status 1"
+}

@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194838,
+  "last_seen": "2027-01-01T23:01:05.056320+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2027-01-01T14:33:00.608448+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "[SKL] NULL pointer dereference in handle_plane_fault() / intel_pipe_fault_irq_handler() during i915 probe on 7.0.0"
+}

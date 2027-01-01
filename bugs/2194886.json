@@ -1,0 +1,17 @@
+{
+  "duplicate_of": null,
+  "id": 2194886,
+  "last_seen": "2027-01-01T23:01:05.056320+00:00",
+  "targets": [
+    {
+      "assignee": "unassigned",
+      "date_created": "2027-01-01T21:37:23.142749+00:00",
+      "importance": "Undecided",
+      "name": "linux",
+      "series": "",
+      "status": "New",
+      "type": "package"
+    }
+  ],
+  "title": "ucsi_acpi: endless \"bogus connector number in CCI: 2\" on Acer Aspire A14-52MT"
+}
